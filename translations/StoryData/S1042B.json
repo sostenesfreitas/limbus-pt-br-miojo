@@ -1,0 +1,621 @@
+﻿{
+    "dataList": [
+        {
+            "id": 0,
+            "model": "뫼르소",
+            "content": "Olho para cima."
+        },
+        {
+            "id": 1,
+            "model": "뫼르소",
+            "content": "Tal como no dia em que matei minha mãe, a luz do sol ocupa o ponto mais alto."
+        },
+        {
+            "id": 2,
+            "place": "???",
+            "model": "뫼르소",
+            "content": "Ouço um grito diferente de tudo o que já ouvi."
+        },
+        {
+            "id": 3,
+            "model": "뫼르소",
+            "content": "Era como o urro de um animal."
+        },
+        {
+            "id": 4,
+            "model": "뫼르소엄마아픔",
+            "content": "Não consigo ficar sozinha em lugar nenhum! Eu nunca pude ficar sozinha!\nEsta voz… ela não para! Não para de olhar para mim!!!"
+        },
+        {
+            "id": 5,
+            "model": "뫼르소엄마아픔",
+            "content": "Aah… esta luz do sol que arde… é tão horrivelmente quente…"
+        },
+        {
+            "id": 6,
+            "model": "뫼르소엄마아픔",
+            "content": "Nem que fosse por um instante… ao menos no meu quarto escuro… acreditei que podia ficar sozinha… Que ninguém ali me dava atenção…! Que ninguém… me lançava o olhar…"
+        },
+        {
+            "id": 7,
+            "model": "뫼르소엄마아픔",
+            "content": "Hnngh… Mesmo agora… mesmo agora eu sinto…! Este sol que me olha… que me segue!! Esta voz!! Desde o dia em que atravessei aquele dia longo e escuro… e aquela noite longa e clara… Aah…"
+        },
+        {
+            "id": 8,
+            "model": "뫼르소엄마아픔",
+            "content": "Ela… me compreende… Ela me… <i>AAAAAARGH!!!</i> Está me pregando… está batendo em mim com um martelo!!!"
+        },
+        {
+            "id": 9,
+            "model": "뫼르소엄마아픔",
+            "content": "Um olhar… um olhar está entrando em mim…? Então era isso… era esta pessoa… Não olhe para mim!! Não me siga!!"
+        },
+        {
+            "id": 10,
+            "model": "뫼르소",
+            "content": "Minha mãe sai do quarto empurrando a porta como se fosse arrebentá-la."
+        },
+        {
+            "id": 11,
+            "model": "뫼르소",
+            "content": "Do corpo dela, que se debate em fúria… algo irrompe."
+        },
+        {
+            "id": 12,
+            "model": "뫼르소엄마뒤틀림1",
+            "content": "Meursault…! Eu… eu estou olhando para mim, estou <i>virando</i> aquilo que olha para mim…!"
+        },
+        {
+            "id": 13,
+            "model": "뫼르소엄마뒤틀림1",
+            "content": "Aah… será que este é o meu fim? Sim, eu me esforcei, filho… fiz tudo o que pude…"
+        },
+        {
+            "id": 14,
+            "model": "뫼르소엄마뒤틀림1",
+            "content": "Só neste tempinho tão curto… eu conseguia respirar… Agora não posso mais. Eu nunca pude…"
+        },
+        {
+            "id": 15,
+            "model": "뫼르소엄마뒤틀림1",
+            "content": "Não posso fugir, não posso respirar, Meursault…!"
+        },
+        {
+            "id": 16,
+            "model": "뫼르소",
+            "content": "Mãe…"
+        },
+        {
+            "id": 17,
+            "model": "뫼르소엄마뒤틀림2",
+            "content": "Não…! Meursault…! Meu filho!!!"
+        },
+        {
+            "id": 18,
+            "model": "뫼르소엄마뒤틀림2",
+            "content": "Antes que eu machuque você, antes que eu… arranque os seus dois olhos…"
+        },
+        {
+            "id": 19,
+            "model": "뫼르소엄마뒤틀림2",
+            "content": "Desse jeito, acho que vou acabar matando você de verdade!!"
+        },
+        {
+            "id": 20,
+            "model": "뫼르소엄마뒤틀림2",
+            "content": "Enquanto este amor de mãe, que nasceu sem me pedir licença… enquanto a culpa e o pecado de não conseguir proteger você, meu filho, ainda me sufocam… <i>me mate, rápido!!</i>"
+        },
+        {
+            "id": 21,
+            "model": "뫼르소엄마뒤틀림2",
+            "content": "É isso. Eu não escolhi sentir nada disto… É só porque nasci humana, porque acabei nascendo… que o corpo… que o cérebro resolve pensar assim por conta própria!"
+        },
+        {
+            "id": 22,
+            "model": "뫼르소엄마뒤틀림2",
+            "content": "Aaaargh!! Chega, chega… Estes olhos estão me pregando! Eu estou… olhando para mim…! Não… não me compreenda, por favor…"
+        },
+        {
+            "id": 23,
+            "model": "뫼르소엄마뒤틀림2",
+            "content": "Me deixe… me deixe respirar… Não consigo mais viver… Não consigo viver sabendo que alguém está olhando para mim…"
+        },
+        {
+            "id": 24,
+            "model": "뫼르소엄마뒤틀림2",
+            "content": "Meursault… me permita… pregar você, só por um momento, no papel de filho…! Se ao menos você for humano, se tiver nascido de mim…! <i>Me mate!</i>"
+        },
+        {
+            "id": 25,
+            "model": "뫼르소엄마뒤틀림2",
+            "content": "Como é dever de um filho… mate… a sua mamãe… Meursault…"
+        },
+        {
+            "id": 26,
+            "place": -1,
+            "model": "뫼르소",
+            "content": "Não ouvi som de choro, mas julguei que minha mãe estava chorando."
+        },
+        {
+            "id": 27,
+            "model": "뫼르소",
+            "content": "…Será mesmo? Ela grita, ela urra… mas isso basta para definir que ela está <i>chorando</i>?"
+        },
+        {
+            "id": 28,
+            "model": "뫼르소",
+            "content": "Minha mãe, iluminada pelo sol… por um instante, parece até estar rindo. Parece até estar se libertando. Então…"
+        },
+        {
+            "id": 29,
+            "model": "뫼르소",
+            "content": "Os pensamentos se acumulam. Do coração, brota a culpa contra um cérebro que julga por conta própria."
+        },
+        {
+            "id": 30,
+            "model": "뫼르소",
+            "content": "Minha mãe dá um passo, e mais outro, em minha direção."
+        },
+        {
+            "id": 31,
+            "model": "뫼르소",
+            "content": "A cada passo, ela se afasta da forma humana… não, não devo definir o que é humano. Minha mãe teme o olhar. Não devo pregá-la. Não julgar… parar de julgar."
+        },
+        {
+            "id": 32,
+            "place": "???",
+            "model": "뫼르소엄마뒤틀림1",
+            "content": "Não pense, Meursault! Mate! Mate o pensamento, <i>me mate!!</i>"
+        },
+        {
+            "id": 33,
+            "place": -1,
+            "model": "뫼르소",
+            "content": "As correntes presas ao teto, as mesmas que minha mãe e eu sempre olhávamos, caem."
+        },
+        {
+            "id": 34,
+            "model": "뫼르소",
+            "content": "Mesmo com as correntes enroladas no corpo, minha mãe continua a andar, em agonia."
+        },
+        {
+            "id": 35,
+            "model": "뫼르소",
+            "content": "As mãos dela vêm até mim. Minha mãe aperta o meu pescoço. Da garganta comprimida, escapa um fio de ar."
+        },
+        {
+            "id": 36,
+            "place": "???",
+            "model": "뫼르소엄마뒤틀림1",
+            "content": "Pare de julgar… e aja. É isso que vai… proteger você…"
+        },
+        {
+            "id": 37,
+            "place": -1,
+            "model": "뫼르소",
+            "content": "......."
+        },
+        {
+            "id": 38,
+            "model": "뫼르소",
+            "content": "Puxei as correntes enroladas no corpo da minha mãe."
+        },
+        {
+            "id": 39,
+            "model": "뫼르소",
+            "content": "O ser que não tem a aparência da minha mãe, mas que eu havia definido como minha mãe, se debate."
+        },
+        {
+            "id": 40,
+            "model": "뫼르소",
+            "content": "Minha mãe se debate."
+        },
+        {
+            "id": 41,
+            "model": "뫼르소",
+            "content": "Como filho, para que ela não sofra, ajo para matar minha mãe."
+        },
+        {
+            "id": 42,
+            "model": "뫼르소엄마",
+            "content": "Kh… Kgh…"
+        },
+        {
+            "id": 43,
+            "model": "뫼르소",
+            "content": "Puxo as correntes com toda a força. Ouço os sons de dor da minha mãe."
+        },
+        {
+            "id": 44,
+            "model": "뫼르소",
+            "content": "A mãe que não tem a aparência da minha mãe se debate para me matar."
+        },
+        {
+            "id": 45,
+            "model": "뫼르소",
+            "content": "A mãe que tinha a aparência da minha mãe gritou para que eu a matasse. Será que o desejo dela era a própria morte, ou…"
+        },
+        {
+            "id": 46,
+            "model": "뫼르소",
+            "content": "Não julgo. Apenas faço conforme ouvi: puxo as correntes, puxo, e puxo de novo."
+        },
+        {
+            "id": 47,
+            "model": "뫼르소",
+            "content": "Sinto um olhar. O olhar que minha mãe temia. Ele continua olhando para alguém.\n<i>Está olhando para mim.</i>"
+        },
+        {
+            "id": 48,
+            "model": "뫼르소",
+            "content": "Tenho medo. A mãe que não tem a aparência da minha mãe não tem sequer a aparência que se define como humana, portanto não poderá ir trabalhar. Não poderá ter vida social. Logo, o ser chamado minha mãe desapareceu, e é como se algo novo tivesse nascido.\n"
+        },
+        {
+            "id": 49,
+            "model": "뫼르소",
+            "content": "Se é assim, talvez aquele ser não seja minha mãe."
+        },
+        {
+            "id": 50,
+            "model": "뫼르소",
+            "content": "Mas o pecado, a culpa, vêm em ondas. O sentimento de que minha mãe falou, pregado em nós desde o nascimento, sobe sem que eu possa detê-lo."
+        },
+        {
+            "id": 51,
+            "model": "뫼르소",
+            "content": "Se é assim, aquele ser é…"
+        },
+        {
+            "id": 52,
+            "model": "뫼르소",
+            "content": "Paro de julgar. Não penso. Até que nada mais tenha interesse em mim, até que venha o silêncio, sem saber quanto tempo isso leva, puxo as correntes."
+        },
+        {
+            "id": 53,
+            "model": "과거뫼르소",
+            "content": "......."
+        },
+        {
+            "id": 54,
+            "model": "과거뫼르소",
+            "content": "......."
+        },
+        {
+            "id": 55,
+            "model": "뫼르소",
+            "content": "As correntes se romperam."
+        },
+        {
+            "id": 56,
+            "model": "뫼르소",
+            "content": "A mãe que não tem a aparência da minha mãe, minha mãe, aquilo que foi minha mãe, está estirada no chão e não se move."
+        },
+        {
+            "id": 57,
+            "model": "뫼르소",
+            "content": "E então… a cortina se abre."
+        },
+        {
+            "id": 58,
+            "model": "뫼르소",
+            "content": "A luz do sol se derrama, e a Voz…"
+        },
+        {
+            "id": 59,
+            "model": "뫼르소",
+            "content": "Uma luz abrasadora cobre minhas pálpebras.\nSussurro. Calor. Ternura. Vertigem."
+        },
+        {
+            "id": 60,
+            "model": "뫼르소",
+            "content": "A existência é desagradável. A liberdade é assustadora, e o significado desmorona com facilidade."
+        },
+        {
+            "id": 61,
+            "model": "뫼르소",
+            "content": "Se é assim, nesta vida, o que serve de prova de mim?"
+        },
+        {
+            "id": 62,
+            "model": "뫼르소",
+            "content": "A memória? A experiência?"
+        },
+        {
+            "id": 63,
+            "model": "뫼르소",
+            "content": "Nenhuma delas. O que eu pensei e escolhi…"
+        },
+        {
+            "id": 64,
+            "model": "뫼르소",
+            "content": "…é o agora."
+        },
+        {
+            "id": 65,
+            "model": "뫼르소",
+            "content": "Eu sinto o instante… sinto o <i>agora</i>."
+        },
+        {
+            "id": 66,
+            "place": "Passado, Tribunal da N Corp.",
+            "model": "판사",
+            "content": "Réu Meursault, quando foi que o senhor matou sua mãe?"
+        },
+        {
+            "id": 67,
+            "model": "뫼르소",
+            "content": "Quando dei por mim, já estava diante do tribunal. Quando foi que minha mãe parou de respirar? As palmas das minhas mãos estavam rasgadas, e o sangue que escorria havia coagulado."
+        },
+        {
+            "id": 68,
+            "model": "뫼르소",
+            "content": "Eu não conseguia perceber o tempo, e com minha mãe não era diferente. Ela queria, com certeza e com desespero, que sua respiração cessasse."
+        },
+        {
+            "id": 69,
+            "model": "뫼르소",
+            "content": "Mas eles continuam querendo saber. Quando foi que minha mãe parou de respirar."
+        },
+        {
+            "id": 70,
+            "model": "뫼르소",
+            "content": "O que morreu estava definido como minha mãe, mas já era algo que não era mais ela."
+        },
+        {
+            "id": 71,
+            "model": "뫼르소",
+            "content": "As correntes podem ter se rompido pouco depois da morte dela, ou muito tempo depois. Ou talvez ela já estivesse morta antes disso."
+        },
+        {
+            "id": 72,
+            "model": "과거뫼르소",
+            "content": "Hoje, matei minha mãe. Ou talvez tenha sido ontem."
+        },
+        {
+            "id": 73,
+            "model": "뫼르소",
+            "content": "Eles se enfureceram com a minha resposta. Disseram que eu dava uma resposta tão vaga e imprecisa por não compreender direito o peso do que havia feito."
+        },
+        {
+            "id": 74,
+            "model": "과거뫼르소",
+            "content": "......."
+        },
+        {
+            "id": 75,
+            "model": "뫼르소",
+            "content": "Não respondi. Porque eles já estavam me pregando, e eu havia decidido permanecer atado."
+        },
+        {
+            "id": 76,
+            "model": "판사",
+            "content": "Réu Meursault, por que o senhor matou sua mãe?"
+        },
+        {
+            "id": 77,
+            "model": "뫼르소",
+            "content": "Não tenho como saber. Pelo contrário, eu gostaria que alguém me dissesse."
+        },
+        {
+            "id": 78,
+            "model": "뫼르소",
+            "content": "Eu matei minha mãe? Achei que tinha matado aquilo que deixara de ser minha mãe."
+        },
+        {
+            "id": 79,
+            "model": "뫼르소",
+            "content": "Ela sempre temeu o olhar e, sabendo que jamais escaparia dele, sofria a ponto de querer morrer."
+        },
+        {
+            "id": 80,
+            "model": "뫼르소",
+            "content": "Aquela luz do sol fez dela algo que não tinha forma humana, e eu apertei o pescoço dessa mãe até levá-la ao estado chamado morte."
+        },
+        {
+            "id": 81,
+            "model": "과거뫼르소",
+            "content": "......."
+        },
+        {
+            "id": 82,
+            "model": "판사",
+            "content": "<i>Responda!</i>"
+        },
+        {
+            "id": 83,
+            "model": "뫼르소",
+            "content": "Um berro capaz de rasgar os tímpanos golpeia meus ouvidos sem piedade."
+        },
+        {
+            "id": 84,
+            "model": "뫼르소",
+            "content": "O olhar dos olhos voltados para mim, da segunda fileira da esquerda à décima quinta da direita."
+        },
+        {
+            "id": 85,
+            "model": "뫼르소",
+            "content": "Tristeza, medo, repulsa e insultos que jorram de oitenta e nove dedos indicadores e oitenta e seis gargantas."
+        },
+        {
+            "id": 86,
+            "model": "뫼르소",
+            "content": "Perguntas feitas de massas de emoções apertam cada vez mais a minha garganta."
+        },
+        {
+            "id": 87,
+            "model": "뫼르소",
+            "content": "É que eu só…"
+        },
+        {
+            "id": 88,
+            "model": "과거뫼르소",
+            "content": "A luz do sol… ofuscava…"
+        },
+        {
+            "id": 89,
+            "model": "뫼르소",
+            "content": "Foi só que a luz do sol ofuscava."
+        },
+        {
+            "id": 90,
+            "model": "판사",
+            "content": "......."
+        },
+        {
+            "id": 91,
+            "model": "뫼르소",
+            "content": "O tribunal ficou em silêncio. A luz do sol ainda sussurra para mim."
+        },
+        {
+            "id": 92,
+            "model": "뫼르소",
+            "content": "Como fazia com minha mãe."
+        },
+        {
+            "id": 93,
+            "model": "뫼르소",
+            "content": "Tudo o que aquela luz do sol dizia… era quente e, ao mesmo tempo, ardia a ponto de cegar…"
+        },
+        {
+            "id": 94,
+            "model": "뫼르소",
+            "content": "E, com a dor de cabeça, veio o medo, e eu estremeci."
+        },
+        {
+            "id": 95,
+            "model": "뫼르소",
+            "content": "E desisti de pôr em palavras tudo o que eu pensava."
+        },
+        {
+            "id": 96,
+            "model": "뫼르소",
+            "content": "Porque eu sabia que não era no meu pensamento que eles estavam interessados."
+        },
+        {
+            "id": 97,
+            "model": "판사",
+            "content": "Profiro a sentença. Ao réu Meursault…"
+        },
+        {
+            "id": 98,
+            "model": "뫼르소",
+            "content": "Eu apenas sentia vertigem."
+        },
+        {
+            "id": 99,
+            "model": "뫼르소",
+            "content": "Eu me atrevo a julgar, ajo de bom grado e, se estiver errado, corrijo e sigo em frente."
+        },
+        {
+            "id": 100,
+            "model": "뫼르소",
+            "content": "Como não havia como saber o que era certo, eu tinha medo de dizer o que pensava e de agir."
+        },
+        {
+            "id": 101,
+            "model": "뫼르소",
+            "content": "Um mundo em que nada é certo não tem respostas, e o <i>agora</i> em que fui simplesmente lançado me dava medo…"
+        },
+        {
+            "id": 102,
+            "place": -1,
+            "model": "뫼르소",
+            "content": "Mas, mesmo com medo, estendo a mão aos poucos e caminho."
+        },
+        {
+            "id": 103,
+            "model": "뫼르소",
+            "content": "Estendo a mão para o sol."
+        },
+        {
+            "id": 104,
+            "model": "잔느변신2",
+            "content": "Ma puce… assim como foi no tribunal… no fim, você vai acabar pregado e deixado para trás outra vez."
+        },
+        {
+            "id": 105,
+            "model": "뫼르소",
+            "content": "Não importa. Isso também é liberdade deles."
+        },
+        {
+            "id": 106,
+            "model": "뫼르소",
+            "content": "Mas, se eu achar que me compreenderam mal…"
+        },
+        {
+            "id": 107,
+            "model": "뫼르소",
+            "content": "Vou falar de novo."
+        },
+        {
+            "id": 108,
+            "model": "잔느변신2",
+            "content": "Mesmo que voltem a entender errado?"
+        },
+        {
+            "id": 109,
+            "model": "뫼르소",
+            "content": "Mesmo assim, falarei de novo."
+        },
+        {
+            "id": 110,
+            "model": "뫼르소",
+            "content": "Não importa quantas vezes eu erre, quantas vezes seja mal compreendido."
+        },
+        {
+            "id": 111,
+            "model": "뫼르소",
+            "content": "Mesmo que a premissa seja falsa, mesmo que tudo não passe de ilusão."
+        },
+        {
+            "id": 112,
+            "model": "뫼르소",
+            "content": "Vou julgar conforme o que sinto e falar sem hesitar."
+        },
+        {
+            "id": 113,
+            "model": "잔느변신2",
+            "content": "Então essa é a sua resposta, ma puce."
+        },
+        {
+            "id": 114,
+            "model": "카르멘",
+            "content": "Então essa é a sua resposta, Meur."
+        },
+        {
+            "id": 115,
+            "model": "뫼르소",
+            "content": "Por isso, agora…"
+        },
+        {
+            "id": 116,
+            "model": "뫼르소",
+            "teller": "Monólogo",
+            "content": "Esta luz do sol, terna, mas irresponsável, que se interessa por tudo o que existe…"
+        },
+        {
+            "id": 117,
+            "model": "뫼르소",
+            "teller": "Monólogo",
+            "content": "Esta luz que me persegue…"
+        },
+        {
+            "id": 118,
+            "model": "뫼르소",
+            "teller": "Monólogo",
+            "content": "É barulhenta."
+        },
+        {
+            "id": 119,
+            "model": "뫼르소",
+            "teller": "Monólogo",
+            "content": "Por isso…"
+        },
+        {
+            "id": 120,
+            "model": "뫼르소",
+            "content": "Cala a boca."
+        }
+    ]
+}

@@ -1,0 +1,84 @@
+﻿{
+    "dataList": [
+        {
+            "key": "ItemFilterBuffetUpgrade",
+            "text": "Aprimorar Pwie"
+        },
+        {
+            "key": "Setting_Tab_Key",
+            "text": "Configurar Teclas"
+        },
+        {
+            "key": "KeyDesc_PlayerMoveUp",
+            "text": "Mover para cima"
+        },
+        {
+            "key": "KeyDesc_PlayerMoveDown",
+            "text": "Mover para baixo"
+        },
+        {
+            "key": "KeyDesc_PlayerMoveLeft",
+            "text": "Mover para a esquerda"
+        },
+        {
+            "key": "KeyDesc_PlayerMoveRight",
+            "text": "Mover para a direita"
+        },
+        {
+            "key": "KeyDesc_PlayerFieldAttack",
+            "text": "Atacar"
+        },
+        {
+            "key": "KeyDesc_PlayerGuard",
+            "text": "Defender"
+        },
+        {
+            "key": "KeyDesc_PlayerDodge",
+            "text": "Esquivar"
+        },
+        {
+            "key": "KeyDesc_PlayerRun",
+            "text": "Correr"
+        },
+        {
+            "key": "KeyDesc_PlayerQuestNavigationToggle",
+            "text": "Seta de navegação da missão"
+        },
+        {
+            "key": "KeyDesc_PlayerLanternToggle",
+            "text": "Lanterna ON/OFF"
+        },
+        {
+            "key": "KeyDesc_PlayerAutoAttackToggle",
+            "text": "Ataque automático"
+        },
+        {
+            "key": "KeyDesc_PlayerSuicide",
+            "text": "Voltar à Fonte"
+        },
+        {
+            "key": "KeyDesc_UiToggleInventoryTab",
+            "text": "Inventário"
+        },
+        {
+            "key": "KeyDesc_UiToggleQuestTab",
+            "text": "Diário: Missões"
+        },
+        {
+            "key": "KeyDesc_UiToggleManualTab",
+            "text": "Manual de atalhos"
+        },
+        {
+            "key": "KeyDesc_UiToggleSystemLog",
+            "text": "Registro completo"
+        },
+        {
+            "key": "KeyBind_InvalidKey",
+            "text": "Esta tecla não pode ser usada."
+        },
+        {
+            "key": "MoveToKeyBind",
+            "text": "Ir para Configurar Teclas"
+        }
+    ]
+}

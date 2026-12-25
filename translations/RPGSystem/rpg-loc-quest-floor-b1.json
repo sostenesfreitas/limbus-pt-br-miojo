@@ -1,0 +1,130 @@
+﻿{
+    "dataList": [
+        {
+            "key": "Q-1000",
+            "title": "A1 : 지하 1층으로",
+            "steps": [
+                {
+                    "index": 0,
+                    "goalDescription1": "Entrar no Pavilhão de Alimentos do Subsolo 1"
+                },
+                {
+                    "index": 1,
+                    "goalDescription1": "Conversa na entrada do Pavilhão de Alimentos"
+                }
+            ]
+        },
+        {
+            "key": "Q-1001",
+            "title": "Ir ao Subsolo 2",
+            "description": "Conseguimos o Casulo Dourado que Boucher preparou para nós. Agora precisamos achar um jeito de descer ao Subsolo 2.\n\nVamos pelo caminho que havia na parte de baixo do corredor por onde passamos.",
+            "steps": [
+                {
+                    "index": 0,
+                    "goalDescription1": "Ir ao Subsolo 2"
+                }
+            ]
+        },
+        {
+            "key": "Q-1002",
+            "title": "Procurar uma escada rolante que desça",
+            "description": "Chegamos a um lugar repleto de escadas rolantes. Vamos investigá-las e descobrir qual delas leva ao Subsolo 2.",
+            "steps": [
+                {
+                    "index": 0,
+                    "goalDescription1": "Investigar as escadas rolantes"
+                }
+            ]
+        },
+        {
+            "key": "Q-1003",
+            "title": "Ir à Praça de Alimentação",
+            "description": "Descemos ao Subsolo 1. A paisagem daqui parece bem diferente da das lojas lá de cima.\nPara encontrar o casulo, acho melhor ir à tal Praça de Alimentação. Vamos aonde há uma casca de caracol desenhada no chão.",
+            "steps": [
+                {
+                    "index": 0,
+                    "goalDescription1": "Ir à Praça de Alimentação"
+                }
+            ]
+        },
+        {
+            "key": "Q-1004",
+            "title": "Perseguir a Sous-chef",
+            "description": "Conhecemos uma tal de Sous-chef. Ela disse que viu o Casulo Dourado no depósito de um tal de Boucher.\nVamos perseguir a Sous-chef, que fugiu, e arrancar mais informações sobre o Casulo Dourado.",
+            "steps": [
+                {
+                    "index": 0,
+                    "goalDescription1": "Perseguir a Sous-chef"
+                }
+            ]
+        },
+        {
+            "key": "Q-1005",
+            "title": "Ir até Boucher",
+            "description": "A Sous-chef nos contou sobre o Gerente do Subsolo 1, um tal de Boucher. Vamos até ele perguntar como conseguir o Casulo Dourado.",
+            "steps": [
+                {
+                    "index": 0,
+                    "goalDescription1": "Ir até Boucher"
+                }
+            ]
+        },
+        {
+            "key": "Q-1006",
+            "title": "Trazer a Ruminação da Presa",
+            "description": "Para conseguir o Casulo Dourado de Boucher, temos que trazer uma carne chamada Ruminação da Presa.\n\nVamos pegar a Ruminação da Presa, que está pendurada em algum lugar da Seção de Carnes Frescas, e entregá-la a Boucher.",
+            "steps": [
+                {
+                    "index": 0,
+                    "goalDescription1": "Trazer a Ruminação da Presa"
+                }
+            ]
+        },
+        {
+            "key": "Q-1008",
+            "title": "Voltar à sala das escadas rolantes",
+            "description": "",
+            "steps": [
+                {
+                    "index": 0,
+                    "goalDescription1": "Voltar à sala das escadas rolantes"
+                },
+                {
+                    "index": 1,
+                    "goalDescription1": "에스컬레이터실 복귀 대화"
+                }
+            ]
+        },
+        {
+            "key": "Q-1009",
+            "title": "Definir a escada rolante",
+            "description": "Pelo que Jeanne disse, parece que não se trata de achar uma escada rolante que desça, e sim de definir a escada rolante. Uma escada de mão, uma colina ou um sapato.\n\nQual dessas definições devo dizer a Meursault?",
+            "steps": [
+                {
+                    "index": 0,
+                    "goalDescription1": "Definir a escada rolante como escada de mão, colina ou sapato"
+                }
+            ]
+        },
+        {
+            "key": "Q-1010",
+            "title": "Acionar a escada rolante",
+            "steps": [
+                {
+                    "index": 0,
+                    "goalDescription1": ""
+                }
+            ]
+        },
+        {
+            "key": "Q-1011",
+            "title": "Descer pela escada rolante",
+            "steps": [
+                {
+                    "index": 0,
+                    "goalDescription1": ""
+                }
+            ]
+        }
+    ]
+}

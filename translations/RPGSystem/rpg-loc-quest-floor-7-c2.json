@@ -1,0 +1,29 @@
+﻿{
+    "dataList": [
+        {
+            "key": "Q7001_C2",
+            "title": "Sala Iluminada",
+            "description": "Meursault rolou a pedra até o topo, e a pedra rola de novo para baixo. E o lugar a que enfim chegamos é… o topo do Grand Magasin.",
+            "steps": [
+                {
+                    "index": 0,
+                    "goalDescription1": "Seguir em frente."
+                },
+                {
+                    "index": 1,
+                    "goalDescription1": "E sentar-se."
+                }
+            ]
+        },
+        {
+            "key": "Q7002_C2",
+            "title": "???",
+            "steps": [
+                {
+                    "index": 0,
+                    "goalDescription1": "???"
+                }
+            ]
+        }
+    ]
+}

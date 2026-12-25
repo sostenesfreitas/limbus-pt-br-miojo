@@ -1,0 +1,675 @@
+﻿{
+    "dataList": [
+        {
+            "id": 0,
+            "place": "???",
+            "content": "As costas curvadas do Carcereiro se endireitam pouco a pouco…"
+        },
+        {
+            "id": 1,
+            "content": "e a luz gélida vai se tingindo de um dourado resplandecente."
+        },
+        {
+            "id": 2
+        },
+        {
+            "id": 3,
+            "model": "신부거인",
+            "content": "…Nem sei há quanto tempo não endireitava as costas no Grand Magasin."
+        },
+        {
+            "id": 4,
+            "model": "단테",
+            "content": "<O clima mudou.>"
+        },
+        {
+            "id": 5,
+            "model": "신부거인",
+            "content": "Haa… O pecador Meursault… o Gerente da Limbus Company, Dante… e os seus companheiros, se não me engano."
+        },
+        {
+            "id": 6,
+            "model": "단테",
+            "content": "<.......>"
+        },
+        {
+            "id": 7,
+            "model": "파우스트",
+            "content": "Quem… é você?"
+        },
+        {
+            "id": 8,
+            "model": "신부거인",
+            "content": "Ah… Demorei a me apresentar. Sou a Voz do Deus Negro que os Noir seguem… o Carcereiro que vigia os condenados à Pena de Sisyphe… e um dos Gigantes do Grand Magasin Sisyphe."
+        },
+        {
+            "id": 9,
+            "model": "신부거인",
+            "content": "Não, em vez disso, melhor eu dar logo um cartão de visita. Tomem."
+        },
+        {
+            "id": 10,
+            "content": "O Carcereiro… ou aquele que o fora, fez um gesto leve, e um cartão de visita desceu esvoaçando até nós."
+        },
+        {
+            "id": 11,
+            "content": "No cartão, de aparência absolutamente comum, lia-se o cargo de Gigante do Grand Magasin Sisyphe, da N Corp.… e um nome."
+        },
+        {
+            "id": 12,
+            "model": "뫼르소",
+            "content": "…Padre Maurice."
+        },
+        {
+            "id": 13,
+            "model": "신부거인",
+            "content": "Pode me chamar só de Padre. Sua mãe também me chamava assim."
+        },
+        {
+            "id": 14,
+            "model": "단테",
+            "content": "<.......>"
+        },
+        {
+            "id": 15,
+            "model": "오티스",
+            "content": "Você não mostraria sua verdadeira aparência sem motivo… Veio nos dar um aviso?"
+        },
+        {
+            "id": 16,
+            "model": "신부거인",
+            "content": "A fase dos avisos já passou faz tempo, não acha?"
+        },
+        {
+            "id": 17,
+            "model": "신부거인",
+            "content": "Vocês também não têm cara de quem desiste só porque a gente mata e manda de volta…"
+        },
+        {
+            "id": 18,
+            "model": "신부거인",
+            "content": "E, não sei se é porque o Sistema Sisyphe pifou depois das Noites Brancas e dos Dias Negros… mas surgiram dores de cabeça como vocês, que escapam às regras."
+        },
+        {
+            "id": 19,
+            "model": "신부거인",
+            "content": "Por isso vim trancar vocês em algum canto. Para sempre."
+        },
+        {
+            "id": 20,
+            "model": "싱클레어",
+            "content": "Para… sempre?"
+        },
+        {
+            "id": 21,
+            "model": "신부거인",
+            "content": "Quem foi condenado à Pena de Sisyphe devia seguir à risca a disciplina deste lugar e passar a vida se penitenciando, e ainda seria pouco…"
+        },
+        {
+            "id": 22,
+            "model": "신부거인",
+            "content": "mas, se insiste em violar a disciplina e em agir como bem entende… \"como não hei de duvidar da sinceridade do pecador…!\"  Enfim, é isso."
+        },
+        {
+            "id": 23,
+            "model": "홍루",
+            "content": "É porque violamos a disciplina e tentamos sair do Grand Magasin com o Meursault, não é?"
+        },
+        {
+            "id": 24,
+            "model": "신부거인",
+            "content": "Heh. Na verdade, pouco me importa que vocês saiam daqui com o pecador. Se é que isso é possível."
+        },
+        {
+            "id": 25,
+            "model": "신부거인",
+            "content": "Mas, no momento em que vocês começam a contrariar o destino… e até o Sistema Sisyphe… a qualidade e a produção da Massa de Experiência feita no Grand Magasin Sisyphe sofrem um problema gravíssimo."
+        },
+        {
+            "id": 26,
+            "model": "신부거인",
+            "content": "Não têm medo? De ver ruírem a disciplina e as verdades que a N Corp. ergueu."
+        },
+        {
+            "id": 27,
+            "model": "신부거인",
+            "content": "Onde a disciplina ruir, só restará a barbárie."
+        },
+        {
+            "id": 28,
+            "model": "신부거인",
+            "content": "E aí a N Corp. voltará a ser como antes: vai cravar pregos no cérebro de cada morador, de cada beco e de cada Ninho, para arrancar a experiência na fonte."
+        },
+        {
+            "id": 29,
+            "model": "싱클레어",
+            "content": "......."
+        },
+        {
+            "id": 30,
+            "model": "신부거인",
+            "content": "Portanto… nos termos da disciplina do Sistema Sisyphe, coloco em isolamento Meursault, assassino de Gigante."
+        },
+        {
+            "id": 31,
+            "model": "신부거인",
+            "content": "…A gente se vê quando você se arrepender."
+        },
+        {
+            "id": 32,
+            "model": "단테",
+            "content": "<E-espera…!>"
+        },
+        {
+            "id": 33,
+            "model": "그레고르",
+            "content": "Ei, ei…?"
+        },
+        {
+            "id": 34,
+            "model": "뫼르소엄마",
+            "content": "Feche a porta do quarto, Meursault. Que não entre um raio de sol. Que não entre um só olhar."
+        },
+        {
+            "id": 35,
+            "model": "신부거인",
+            "content": "<color=#7d7d7d>Lembre-se… do pecado que você cometeu com essas mãos.</color>"
+        },
+        {
+            "id": 36,
+            "model": "뫼르소엄마",
+            "content": "Kh… Kgh…"
+        },
+        {
+            "id": 37,
+            "model": "뫼르소",
+            "content": "......."
+        },
+        {
+            "id": 38,
+            "model": "뫼르소",
+            "content": "Eu matei minha mãe."
+        },
+        {
+            "id": 39,
+            "model": "신부거인",
+            "content": "<color=#7d7d7d>Um erro de juventude… Não é o tipo de caso que se embrulhe com essas palavras, concorda?\nPor mais boa vontade que se tenha. O senso comum diz que há algo de errado.</color>"
+        },
+        {
+            "id": 40,
+            "model": "신부거인",
+            "content": "<color=#7d7d7d>Por causa do que você fez, a N Corp. sofreu consequências literalmente irreversíveis.</color>"
+        },
+        {
+            "id": 41,
+            "model": "신부거인",
+            "content": "<color=#7d7d7d>Todos se espantaram com a sua desumanidade… Matar a própria mãe de forma tão impiedosa.</color>"
+        },
+        {
+            "id": 42,
+            "model": "신부거인",
+            "content": "<color=#7d7d7d>O que o aprisiona não será a cadeia… nem o Grand Magasin Sisyphe.</color>"
+        },
+        {
+            "id": 43,
+            "model": "신부거인",
+            "content": "<color=#7d7d7d>Um pecador só pode ser aprisionado pelo próprio pecado.\nO certo não seria ficar preso aqui, encarar os seus pecados sem omitir nenhum, lamentar e se arrepender?</color>"
+        },
+        {
+            "id": 44,
+            "model": "뫼르소",
+            "content": "Minha mãe costuma voltar para casa por volta das 19h10; eu volto um pouco mais cedo, às 18h."
+        },
+        {
+            "id": 45,
+            "model": "뫼르소",
+            "content": "Como chego primeiro, fecho todas as janelas que deixei abertas para arejar a casa."
+        },
+        {
+            "id": 46,
+            "model": "뫼르소",
+            "content": "Em seguida, escondo a paisagem lá fora com as cortinas pretas."
+        },
+        {
+            "id": 47,
+            "model": "과거뫼르소",
+            "content": "Bem-vinda de volta, mãe."
+        },
+        {
+            "id": 48,
+            "model": "뫼르소엄마안경",
+            "content": "…Fechou as janelas e as cortinas, todas elas?"
+        },
+        {
+            "id": 49,
+            "model": "과거뫼르소",
+            "content": "Fechei."
+        },
+        {
+            "id": 50,
+            "model": "뫼르소",
+            "content": "Minha mãe temia o mundo, o olhar dos outros."
+        },
+        {
+            "id": 51,
+            "model": "뫼르소",
+            "content": "Só saía de óculos escuros e, ao caminhar pela rua, ia sempre de cabeça baixa, fitando apenas o chão."
+        },
+        {
+            "id": 52,
+            "model": "뫼르소",
+            "content": "19h30. Janto com minha mãe."
+        },
+        {
+            "id": 53,
+            "model": "뫼르소엄마",
+            "teller": "Mãe",
+            "content": "Lembre-se bem daqueles olhos. Eles não devem me olhar por maldade, mas…"
+        },
+        {
+            "id": 54,
+            "model": "뫼르소엄마",
+            "teller": "Mãe",
+            "content": "quando um olhar nos captura… cravam-se pregos, e ficamos fixados no cérebro daquela pessoa."
+        },
+        {
+            "id": 55,
+            "model": "뫼르소엄마",
+            "teller": "Mãe",
+            "content": "A minha existência… é roubada assim, fixada e lembrada como eles bem entenderem."
+        },
+        {
+            "id": 56,
+            "model": "뫼르소엄마",
+            "teller": "Mãe",
+            "content": "Aah, que horror… Só de pensar é um horror tão grande que não aguento."
+        },
+        {
+            "id": 57,
+            "model": "뫼르소",
+            "content": "Minha mãe desabafa sobre tudo o que a fez sofrer no cotidiano, ao longo do dia."
+        },
+        {
+            "id": 58,
+            "model": "뫼르소엄마",
+            "teller": "Mãe",
+            "content": "Quando o olhar de alguém nos aprisiona… nós… não temos escolha senão ficar fixados ali."
+        },
+        {
+            "id": 59,
+            "model": "뫼르소엄마",
+            "teller": "Mãe",
+            "content": "Toda aquela gente que passou por nós hoje… deve estar em casa, jantando Experiências Enlatadas, como nós… E, quando você, taxidermizado na memória de uma dessas pessoas, de repente lhe voltar à mente… você será obrigado a existir. De uma forma que nem sequer desejou…"
+        },
+        {
+            "id": 60,
+            "model": "뫼르소엄마",
+            "teller": "Mãe",
+            "content": "Tenho medo… Mas eu queria que ao menos você não tivesse, Meursault… Aah… Será que isso é possível…"
+        },
+        {
+            "id": 61,
+            "model": "뫼르소",
+            "content": "Como sempre, o desespero de minha mãe termina em palavras dirigidas a si mesma."
+        },
+        {
+            "id": 62,
+            "model": "뫼르소",
+            "content": "Escuto com atenção tudo o que ela diz, mas a nada respondo."
+        },
+        {
+            "id": 63,
+            "model": "뫼르소",
+            "content": "Apenas, como faz a família, como faz um filho… preparo a refeição e como Experiências Enlatadas com ela."
+        },
+        {
+            "id": 64,
+            "model": "뫼르소",
+            "content": "Dentro da lata não há desespero nem medo."
+        },
+        {
+            "id": 65,
+            "model": "뫼르소",
+            "content": "Minha mãe e eu passamos uma noite tranquila, aconchegante e harmoniosa."
+        },
+        {
+            "id": 66,
+            "model": "뫼르소",
+            "content": "No ponto mais visível da sala, minha mãe pendurou uma corrente longa e pesada."
+        },
+        {
+            "id": 67,
+            "model": "뫼르소",
+            "content": "Era o símbolo e o marco que podia aliviar o meu medo e o de minha mãe… o nosso medo."
+        },
+        {
+            "id": 68,
+            "model": "뫼르소엄마",
+            "teller": "Mãe",
+            "content": "Meursault, olhando para esta corrente aqui em casa, a mamãe sempre se lembra de tomar cuidado."
+        },
+        {
+            "id": 69,
+            "model": "뫼르소엄마",
+            "teller": "Mãe",
+            "content": "Você sente a existência das pessoas lá fora, não sente? Pessoas que olham aqui para dentro sem nem saber que estão olhando."
+        },
+        {
+            "id": 70,
+            "model": "뫼르소엄마",
+            "teller": "Mãe",
+            "content": "A mamãe… viveu a vida inteira com o corpo todo apertado por essa sensação."
+        },
+        {
+            "id": 71,
+            "model": "뫼르소엄마",
+            "teller": "Mãe",
+            "content": "Por isso, onde quer que haja gente, eu tenho medo."
+        },
+        {
+            "id": 72,
+            "model": "뫼르소엄마",
+            "teller": "Mãe",
+            "content": "Lembram-se de mim como bem entendem, esperam o que bem entendem, e então tudo desanda…"
+        },
+        {
+            "id": 73,
+            "model": "뫼르소엄마",
+            "teller": "Mãe",
+            "content": "Tudo isso me pesa e me apavora."
+        },
+        {
+            "id": 74,
+            "model": "뫼르소엄마",
+            "teller": "Mãe",
+            "content": "É como se cada um amarrasse à força uma corrente no meu corpo, e depois me arrancassem todos os membros."
+        },
+        {
+            "id": 75,
+            "model": "뫼르소",
+            "content": "Minha mãe sofria. Sentia a dor de lhe arrancarem, sem deixar nenhum, membros que não tinham sido arrancados."
+        },
+        {
+            "id": 76,
+            "model": "과거뫼르소",
+            "content": "......."
+        },
+        {
+            "id": 77,
+            "model": "과거뫼르소",
+            "content": "Então… como se suporta a dor de ser dilacerado, mãe?"
+        },
+        {
+            "id": 78,
+            "model": "뫼르소",
+            "content": "Diante da pergunta, o rosto de minha mãe se encheu de alívio e, como quem contempla algo sagrado, a única coisa capaz de nos salvar…"
+        },
+        {
+            "id": 79,
+            "model": "뫼르소",
+            "content": "ela apontou para a corrente pendurada em casa."
+        },
+        {
+            "id": 80,
+            "model": "뫼르소엄마",
+            "teller": "Mãe",
+            "content": "Você se cobre com a sua corrente antes que as correntes dos outros o prendam."
+        },
+        {
+            "id": 81,
+            "model": "뫼르소엄마",
+            "teller": "Mãe",
+            "content": "Envolto em correntes, não se pode mover… mas ao menos se pode não sentir dor."
+        },
+        {
+            "id": 82,
+            "model": "뫼르소엄마",
+            "teller": "Mãe",
+            "content": "Porque elas serão a armadura que recebe a dor no lugar da sua pele…"
+        },
+        {
+            "id": 83,
+            "model": "뫼르소엄마",
+            "teller": "Mãe",
+            "content": "Dizem que só pregos e martelos fixam as coisas. Mas, para mim, não é assim. Uma corrente também pode prender e fixar. É nisso que eu acredito."
+        },
+        {
+            "id": 84,
+            "model": "뫼르소",
+            "content": "Devia estar mais perto de \"é nisso que eu <i>preciso</i> acreditar\". Tamanho era o desespero que minha mãe aparentava."
+        },
+        {
+            "id": 85,
+            "model": "신부거인",
+            "content": "<color=#7d7d7d>…Continua a encarar. O medo do pecador.</color>"
+        },
+        {
+            "id": 86,
+            "model": "뫼르소엄마",
+            "teller": "Mãe",
+            "content": "A porta…"
+        },
+        {
+            "id": 87,
+            "model": "뫼르소엄마",
+            "teller": "Mãe",
+            "content": "Feche a porta do quarto, Meursault. Que não entre um raio de sol. Que não entre um só olhar. Que ninguém entre, que ninguém me veja."
+        },
+        {
+            "id": 88,
+            "model": "뫼르소",
+            "content": "Havia um tempo que minha mãe nunca deixava de reservar para si. O tempo de entrar sozinha no quarto e fechar a porta."
+        },
+        {
+            "id": 89,
+            "model": "뫼르소",
+            "content": "Eu não sabia o que ela fazia lá dentro. Mas ficar observando, com minha mãe lá dentro, era algo que me dava medo."
+        },
+        {
+            "id": 90,
+            "model": "뫼르소",
+            "content": "Depois que meu pai partiu, esse tempo se alongou. Minha mãe dizia que só conseguia suportar a vida se tivesse, sem falta, o seu tempo a sós no quarto."
+        },
+        {
+            "id": 91,
+            "model": "뫼르소",
+            "content": "E, durante esse tempo, ninguém podia entrar. Sem exceção."
+        },
+        {
+            "id": 92,
+            "model": "뫼르소",
+            "content": "......."
+        },
+        {
+            "id": 93,
+            "model": "신부거인",
+            "content": "<color=#7d7d7d>…Continua a encarar. O pavor do pecador.</color>"
+        },
+        {
+            "id": 94,
+            "model": "뫼르소",
+            "content": "O que minha mãe faz lá dentro? O que lhe permite resistir em meio a tanto sofrimento?"
+        },
+        {
+            "id": 95,
+            "model": "뫼르소",
+            "content": "Não era curiosidade."
+        },
+        {
+            "id": 96,
+            "model": "뫼르소",
+            "content": "Era preocupação,"
+        },
+        {
+            "id": 97,
+            "model": "뫼르소",
+            "content": "era medo."
+        },
+        {
+            "id": 98,
+            "model": "뫼르소",
+            "content": "Eu precisava da certeza, do alívio de saber que nada de mal acontecia com minha mãe lá dentro."
+        },
+        {
+            "id": 99,
+            "model": "뫼르소",
+            "content": "Por isso…"
+        },
+        {
+            "id": 100,
+            "model": "뫼르소엄마아픔",
+            "teller": "Mãe",
+            "content": "Por quê? <i>Por quê?!!!</i>"
+        },
+        {
+            "id": 101,
+            "model": "뫼르소엄마아픔",
+            "teller": "Mãe",
+            "content": "Que medo! Eu tenho tanto medo!!"
+        },
+        {
+            "id": 102,
+            "place": "???",
+            "model": "뫼르소",
+            "content": "Desde aquele incidente, procurei não olhar mais para minha mãe."
+        },
+        {
+            "id": 103,
+            "model": "뫼르소",
+            "content": "Eu precisava continuar protegendo aquele repouso, que era só dela."
+        },
+        {
+            "id": 104,
+            "model": "뫼르소",
+            "content": "Do contrário, eu me tornaria o prego, o martelo e a corrente, e a estrangularia."
+        },
+        {
+            "id": 105,
+            "model": "뫼르소",
+            "content": "E isso aconteceria quer eu quisesse, quer não."
+        },
+        {
+            "id": 106,
+            "model": "뫼르소엄마",
+            "teller": "Mãe",
+            "content": "Feche… a porta do quarto… Meursault…"
+        },
+        {
+            "id": 107,
+            "model": "뫼르소",
+            "content": "Estou acorrentado à minha mãe."
+        },
+        {
+            "id": 108,
+            "model": "뫼르소",
+            "content": "Ela me deu à luz sob o conceito de mãe, e isso confere aos nossos corpos uma identidade genética."
+        },
+        {
+            "id": 109,
+            "model": "뫼르소",
+            "content": "Daí a noção de que ela e eu devemos agir como se algo solene e sublime nos ligasse. Essa moral, a de que pais e filhos devem naturalmente ser assim, há muito nos acorrentou um ao outro."
+        },
+        {
+            "id": 110,
+            "model": "뫼르소",
+            "content": "Nascemos num mundo em que é preciso sentir desse modo,"
+        },
+        {
+            "id": 111,
+            "model": "뫼르소",
+            "content": "e talvez a natureza humana tenha sido projetada para sentir desse modo."
+        },
+        {
+            "id": 112,
+            "model": "과거뫼르소",
+            "content": "Ugh…"
+        },
+        {
+            "id": 113,
+            "model": "뫼르소",
+            "content": "Mas, certo dia, quando de repente me ocorre perguntar por que tem de ser assim…"
+        },
+        {
+            "id": 114,
+            "model": "뫼르소",
+            "content": "a partir de então, também sobre mim se abatem um medo e uma vertigem sem volta."
+        },
+        {
+            "id": 115,
+            "place": -1,
+            "model": "과거뫼르소",
+            "content": "......."
+        },
+        {
+            "id": 116,
+            "model": "뫼르소",
+            "content": "Como minha mãe recomendara, para me proteger, eu olhava a corrente pendurada em casa e me lembrava."
+        },
+        {
+            "id": 117,
+            "model": "뫼르소",
+            "content": "E me esforçava para não pregar no lugar a mãe, a mulher, a existência que ela era."
+        },
+        {
+            "id": 118,
+            "model": "뫼르소",
+            "content": "Porque eu conhecia o pavor de ser pregado."
+        },
+        {
+            "id": 119,
+            "model": "뫼르소",
+            "content": "......."
+        },
+        {
+            "id": 120,
+            "model": "신부거인",
+            "content": "O pecador sente medo."
+        },
+        {
+            "id": 121,
+            "model": "신부거인",
+            "content": "Deves sentir dor. Deves sofrer."
+        },
+        {
+            "id": 122,
+            "model": "신부거인",
+            "content": "Só há um modo de fazê-la cessar. Arrepende-te do teu pecado, ainda é tempo, e submete-te à lei do Grand Magasin."
+        },
+        {
+            "id": 123,
+            "model": "신부거인",
+            "content": "Como todos os pecadores deste lugar, contribui para a humanidade que a N Corp. busca."
+        },
+        {
+            "id": 124,
+            "content": "Sim, eu sofro."
+        },
+        {
+            "id": 125,
+            "content": "Quero enrolar correntes no corpo inteiro, como dizia minha mãe morta."
+        },
+        {
+            "id": 126
+        },
+        {
+            "id": 127,
+            "model": "신부거인",
+            "content": "Deixa que o teu pecado te defina neste Grand Magasin."
+        },
+        {
+            "id": 128,
+            "model": "신부거인",
+            "content": "Aqui, ao pecador basta seguir a punição que lhe é aplicada."
+        },
+        {
+            "id": 129,
+            "model": "신부거인",
+            "content": "Se tens ao menos um pouco de remorso, se lamentas ter matado tua mãe."
+        },
+        {
+            "id": 130,
+            "model": "신부거인",
+            "content": "Pois é o que um filho tem o dever de sentir, é a paga do pecado que um cidadão da N Corp. deve carregar!"
+        }
+    ]
+}

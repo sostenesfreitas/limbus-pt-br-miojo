@@ -1,0 +1,3821 @@
+﻿{
+    "dataList": [
+        {
+            "key": "D-1006",
+            "texts": [
+                {
+                    "index": 0,
+                    "text": "*glub* *glub* *grrrooonc*",
+                    "speaker": "Kaki Sedento"
+                }
+            ]
+        },
+        {
+            "key": "D-1007",
+            "texts": [
+                {
+                    "index": 0,
+                    "text": "O que caiu no chão também é comida… Achado não é roubado…",
+                    "speaker": "Kaki Faminto"
+                }
+            ]
+        },
+        {
+            "key": "D-1008",
+            "texts": [
+                {
+                    "index": 0,
+                    "text": "*rooonc* *rooonc*",
+                    "speaker": "Kaki Faminto"
+                }
+            ]
+        },
+        {
+            "key": "D-1052",
+            "texts": [
+                {
+                    "index": 0,
+                    "text": "Parece ocupado arrumando os tecidos."
+                }
+            ]
+        },
+        {
+            "key": "D-1054",
+            "texts": [
+                {
+                    "index": 0,
+                    "text": "Oh. Vejo que trouxeram algo valioso.",
+                    "speaker": "Carregador Le Noir"
+                },
+                {
+                    "index": 1,
+                    "text": "Faço votos de que desçam em segurança, estrangeiros.",
+                    "speaker": "Carregador Le Noir"
+                }
+            ]
+        },
+        {
+            "key": "D-1055",
+            "texts": [
+                {
+                    "index": 0,
+                    "text": "Faço votos de que desçam em segurança, estrangeiros.",
+                    "speaker": "Carregador Le Noir"
+                }
+            ]
+        },
+        {
+            "key": "D-1056",
+            "texts": [
+                {
+                    "index": 0,
+                    "text": "Eu devia ter trazido mais um comigo…",
+                    "speaker": "Carregador Le Rouge"
+                },
+                {
+                    "index": 1,
+                    "text": "E vocês, quem são?",
+                    "speaker": "Carregador Le Rouge"
+                },
+                {
+                    "index": 2,
+                    "text": "<O que você está esperando aqui?>",
+                    "speaker": "Dante"
+                },
+                {
+                    "index": 3,
+                    "text": "Gostaríamos de saber o que está esperando neste lugar.",
+                    "speaker": "Faust"
+                },
+                {
+                    "index": 4,
+                    "text": "Tenho que buscar couro no Subsolo 3. Não sei o motivo, mas ultimamente o fornecimento anda ruim…",
+                    "speaker": "Carregador Le Rouge"
+                },
+                {
+                    "index": 5,
+                    "text": "…! Peraí, silêncio. Estou ouvindo a Voz de novo!",
+                    "speaker": "Carregador Le Rouge"
+                },
+                {
+                    "index": 6,
+                    "text": "O carregador Rouge nos empurra para o lado e se cola na parede, sorrindo de alegria."
+                }
+            ]
+        },
+        {
+            "key": "D-1057",
+            "texts": [
+                {
+                    "index": 0,
+                    "text": "Está colado na parede, sorrindo de alegria."
+                }
+            ]
+        },
+        {
+            "key": "D-1201",
+            "texts": [
+                {
+                    "index": 0,
+                    "text": "Achei que ia encerrar no 5º andar e descansar, mas já me chamaram de volta. Tsc.",
+                    "speaker": "Gregor"
+                },
+                {
+                    "index": 1,
+                    "text": "Voltei tão rápido pro banheiro que todo mundo caiu matando. Vieram com um papo de que só alguns Pecadores é que dão duro…",
+                    "speaker": "Gregor"
+                },
+                {
+                    "index": 2,
+                    "text": "Já o Yi Sang estava é murcho, por achar que não fez quase nada. Hah.",
+                    "speaker": "Gregor"
+                }
+            ]
+        },
+        {
+            "key": "D-1201-1",
+            "texts": [
+                {
+                    "index": 0,
+                    "text": "<Como está o clima lá no banheiro?>",
+                    "speaker": "Dante"
+                },
+                {
+                    "index": 1,
+                    "text": "Bom, o de sempre, né? A Don Quixote desfiando suas aventuras… falando de Pwie, aqui…",
+                    "speaker": "Gregor"
+                }
+            ]
+        },
+        {
+            "key": "D-1201-2",
+            "texts": [
+                {
+                    "index": 0,
+                    "text": "…Mas, em comparação com a primeira vez em que vi Pwie, agora está mais…",
+                    "speaker": "Faust"
+                }
+            ]
+        },
+        {
+            "key": "D-1201-3",
+            "texts": [
+                {
+                    "index": 0,
+                    "text": "<Mais?>",
+                    "speaker": "Dante"
+                },
+                {
+                    "index": 1,
+                    "text": "…perto de vocês.",
+                    "speaker": "Faust"
+                },
+                {
+                    "index": 2,
+                    "text": "Não sei se com 'perto' ela falava da distância ou da nossa relação, mas…"
+                },
+                {
+                    "index": 3,
+                    "text": "<É, acabou ficando.>",
+                    "speaker": "Dante"
+                }
+            ]
+        },
+        {
+            "key": "D-1201-4",
+            "texts": [
+                {
+                    "index": 0,
+                    "text": "Certo, então… é com este grupo que a gente tem que achar o tal Pavilhão de Couro em algum lugar do subsolo?",
+                    "speaker": "Gregor"
+                },
+                {
+                    "index": 1,
+                    "text": "<Isso, precisamos mandar fazer roupas… para Pwie.>",
+                    "speaker": "Dante"
+                }
+            ]
+        },
+        {
+            "key": "D-1201-5",
+            "texts": [
+                {
+                    "index": 0,
+                    "text": ".......",
+                    "speaker": "Faust"
+                },
+                {
+                    "index": 1,
+                    "text": "<Por que está me olhando desse jeito?>",
+                    "speaker": "Dante"
+                },
+                {
+                    "index": 2,
+                    "text": "É que o senhor parece estar agindo com convicção.",
+                    "speaker": "Faust"
+                },
+                {
+                    "index": 3,
+                    "text": "Vejo que tem… plena certeza de que só assim poderemos avançar conforme o plano.",
+                    "speaker": "Faust"
+                },
+                {
+                    "index": 4,
+                    "text": "<.......>",
+                    "speaker": "Dante"
+                },
+                {
+                    "index": 5,
+                    "text": "Não sei até quando conseguirei esconder isso dos Pecadores…"
+                },
+                {
+                    "index": 6,
+                    "text": "Mas continuo achando que, por ora, é melhor não contar nada sobre a Liquidação."
+                },
+                {
+                    "index": 7,
+                    "text": "Alguns Pecadores já parecem ter percebido algo, cada um à sua maneira… mas, provavelmente, nenhum consegue se lembrar com tanta clareza quanto Meursault e eu."
+                },
+                {
+                    "index": 8,
+                    "text": "Além da sensação incômoda… até eu descobrir o significado das palavras que aquela pessoa no banheiro deixou escapar, como um aviso…"
+                },
+                {
+                    "index": 9,
+                    "text": "<Para descer ao Subsolo 2… precisávamos que o Meursault definisse a escada rolante, mas também…>",
+                    "speaker": "Dante"
+                }
+            ]
+        },
+        {
+            "key": "D-1201-6",
+            "texts": [
+                {
+                    "index": 0,
+                    "text": "Sim. Também precisaremos daquele casulo… que avançou até o centro e emitiu luz.",
+                    "speaker": "Meursault"
+                },
+                {
+                    "index": 1,
+                    "text": "A única vantagem da repetição… é poder descobrir a resposta depressa."
+                }
+            ]
+        },
+        {
+            "key": "D-1201-7",
+            "texts": [
+                {
+                    "index": 0,
+                    "text": "…O que é casulo?",
+                    "speaker": "Pwie"
+                },
+                {
+                    "index": 1,
+                    "text": "O que é esse casulo, caro Gerente?",
+                    "speaker": "Gregor"
+                }
+            ]
+        },
+        {
+            "key": "D-1201-8",
+            "texts": [
+                {
+                    "index": 0,
+                    "text": "<Agora as perguntas estão vindo em dobro…>",
+                    "speaker": "Dante"
+                },
+                {
+                    "index": 1,
+                    "text": "É o meio para continuarmos descendo pelo subsolo.",
+                    "speaker": "Meursault"
+                },
+                {
+                    "index": 2,
+                    "text": "Entendi… E essa informação vocês conseguiram lá em cima?",
+                    "speaker": "Gregor"
+                },
+                {
+                    "index": 3,
+                    "text": "<Bom… mais ou menos isso.>",
+                    "speaker": "Dante"
+                },
+                {
+                    "index": 4,
+                    "text": "…Mas o que procurar um inseto tem a ver com fazer uma escada rolante funcionar?",
+                    "speaker": "Gregor"
+                },
+                {
+                    "index": 5,
+                    "text": "<.......>",
+                    "speaker": "Dante"
+                },
+                {
+                    "index": 6,
+                    "text": ".......",
+                    "speaker": "Meursault"
+                },
+                {
+                    "index": 7,
+                    "text": "…Só eu fiquei curioso? É isso?",
+                    "speaker": "Gregor"
+                },
+                {
+                    "index": 8,
+                    "text": "Sei onde ele está.",
+                    "speaker": "Meursault"
+                },
+                {
+                    "index": 9,
+                    "text": "Tomando como referência a direção de quem olha para a escada rolante, deve estar no depósito do açougue situado a sudeste.",
+                    "speaker": "Meursault"
+                },
+                {
+                    "index": 10,
+                    "text": "…I-isso não é específico demais…? Puxa… Acho que nem a senhorita Faust já apontou um lugar com tanta precisão.",
+                    "speaker": "Gregor"
+                },
+                {
+                    "index": 11,
+                    "text": "Por se tratar de um método claramente distinto do de Faust, a comparação é irracional. Isto está mais para…",
+                    "speaker": "Faust"
+                }
+            ]
+        },
+        {
+            "key": "D-1201-9",
+            "texts": [
+                {
+                    "index": 0,
+                    "text": "<É-é que ele saiu perguntando por aí com muito empenho.>",
+                    "speaker": "Dante"
+                }
+            ]
+        },
+        {
+            "key": "D-1201-10",
+            "texts": [
+                {
+                    "index": 0,
+                    "text": "Bom, seja como for, quer dizer que tem um caminho fácil. Vamos nessa.",
+                    "speaker": "Gregor"
+                }
+            ]
+        },
+        {
+            "key": "D-1201-11",
+            "texts": [
+                {
+                    "index": 0,
+                    "text": "…Aqueles ali serão Noir?",
+                    "speaker": "Kaki Sedento"
+                },
+                {
+                    "index": 1,
+                    "text": "Não! Olha só aquela carteira, são Rouge, tô falando!",
+                    "speaker": "Kaki Faminto"
+                },
+                {
+                    "index": 2,
+                    "text": "Seja qual for, parecem ter um nível mais alto que o nosso…",
+                    "speaker": "Kaki Sedento"
+                },
+                {
+                    "index": 3,
+                    "text": "E-eles olharam pra cá. Vamos fugir?",
+                    "speaker": "Kaki Faminto"
+                },
+                {
+                    "index": 4,
+                    "text": "Não. Dá pra ver que têm dinheiro, vamos pedir nem que sejam uns olhos…",
+                    "speaker": "Kaki Sedento"
+                }
+            ]
+        },
+        {
+            "key": "D-1201-12",
+            "texts": [
+                {
+                    "index": 0,
+                    "text": "Por que eles têm medo da gente?",
+                    "speaker": "Pwie"
+                },
+                {
+                    "index": 1,
+                    "text": "Deve ser porque a gente se veste diferente deles. O subsolo… parece ter um clima bem diferente dos andares de cima. Lembra um pouco os becos…",
+                    "speaker": "Gregor"
+                },
+                {
+                    "index": 2,
+                    "text": "<Normalmente, teríamos que parar esses dois e arrancar informações…>",
+                    "speaker": "Dante"
+                },
+                {
+                    "index": 3,
+                    "text": "Nós já temos as informações sobre o casulo. Então…"
+                },
+                {
+                    "index": 4,
+                    "text": "<…Vamos ignorá-los e pegar a Ruminação da Presa.>",
+                    "speaker": "Dante"
+                }
+            ]
+        },
+        {
+            "key": "D-1201-13",
+            "texts": [
+                {
+                    "index": 0,
+                    "text": "Entendido.",
+                    "speaker": "Meursault"
+                }
+            ]
+        },
+        {
+            "key": "D-1201-13A",
+            "texts": [
+                {
+                    "index": 0,
+                    "text": "Estão nos ignorando… Ótimo… Continua assim, não olha pra eles…",
+                    "speaker": "Kaki Sedento"
+                },
+                {
+                    "index": 1,
+                    "text": "S-só quero que sumam logo…",
+                    "speaker": "Kaki Faminto"
+                }
+            ]
+        },
+        {
+            "key": "D-1201-13B",
+            "texts": [
+                {
+                    "index": 0,
+                    "text": "Para não levar outra enxurrada de perguntas repetidas, passei a falar aos cochichos…"
+                },
+                {
+                    "index": 1,
+                    "text": "E seguimos direto, passando pelos clientes que murmuravam entre si."
+                }
+            ]
+        },
+        {
+            "key": "D-1201-14",
+            "texts": [
+                {
+                    "index": 0,
+                    "text": "O que é que esse povo todo está devorando desse jeito?",
+                    "speaker": "Gregor"
+                },
+                {
+                    "index": 1,
+                    "text": "É Refrigerante de Carne.",
+                    "speaker": "Meursault"
+                }
+            ]
+        },
+        {
+            "key": "D-1201-15",
+            "texts": [
+                {
+                    "index": 0,
+                    "text": "O que é Refrigerante de Carne?",
+                    "speaker": "Pwie"
+                },
+                {
+                    "index": 1,
+                    "text": "O que é Refrigerante de Carne?",
+                    "speaker": "Gregor"
+                },
+                {
+                    "index": 2,
+                    "text": "…O alimento mais barato, consumido unicamente para matar a fome. Reproduz… os sabores guardados na memória.",
+                    "speaker": "Meursault"
+                },
+                {
+                    "index": 3,
+                    "text": "Com o aumento dos pontos de interrogação, Meursault pareceu um pouco mais cansado que de costume."
+                }
+            ]
+        },
+        {
+            "key": "D-1201-16",
+            "texts": [
+                {
+                    "index": 0,
+                    "text": "<Falando nisso, será que não dá para arranjar por aqui alguma coisa que Pwie possa comer?>",
+                    "speaker": "Dante"
+                }
+            ]
+        },
+        {
+            "key": "D-1205",
+            "texts": [
+                {
+                    "index": 0,
+                    "text": "Boucher! Boucher!",
+                    "speaker": "Sous-chef"
+                },
+                {
+                    "index": 1,
+                    "text": "…Trouxe estrangeiros com você. O que foi, Chef de Cozinha?",
+                    "speaker": "Boucher"
+                },
+                {
+                    "index": 2,
+                    "text": "Não é Chef de Cozinha, é Sous-chef, tá ouvindo? Fui promovida da outra vez, tá ouvindo?",
+                    "speaker": "Sous-chef"
+                },
+                {
+                    "index": 3,
+                    "text": "Haa… Sim, você foi promovida de Sous-chef a Chef de Cozinha.",
+                    "speaker": "Boucher"
+                },
+                {
+                    "index": 4,
+                    "text": "Mas Sous-chef parece mais importante, tá ouvindo? Então fui promovida e agora sou Sous-chef, tá ouvindo?",
+                    "speaker": "Sous-chef"
+                },
+                {
+                    "index": 5,
+                    "text": "…O que a traz aqui, Sous-chef?",
+                    "speaker": "Boucher"
+                },
+                {
+                    "index": 6,
+                    "text": "Estes estrangeiros aqui… disseram que vão contribuir… pro nosso refrigerante… com nada menos que aquilo, tá ouvindo?!",
+                    "speaker": "Sous-chef"
+                },
+                {
+                    "index": 7,
+                    "text": "…Pare de cozinhar em fogo baixo e fale logo. Aquilo o quê?",
+                    "speaker": "Boucher"
+                },
+                {
+                    "index": 8,
+                    "text": "É a Ruminação da Presa, tá ouvindo?! Aquela de que o senhor Boucher vive falando…",
+                    "speaker": "Sous-chef"
+                },
+                {
+                    "index": 9,
+                    "text": "…A Ruminação da Presa?",
+                    "speaker": "Boucher"
+                },
+                {
+                    "index": 10,
+                    "text": "Ah… aquela carne… tinha um sabor absolutamente extasiante.",
+                    "speaker": "Boucher"
+                },
+                {
+                    "index": 11,
+                    "text": "Então, estrangeiros, o que pedem em troca?",
+                    "speaker": "Boucher"
+                },
+                {
+                    "index": 12,
+                    "text": "Precisamos do Casulo Dourado… de um prato feito com uma larva trazida pelas ondas.",
+                    "speaker": "Meursault"
+                },
+                {
+                    "index": 13,
+                    "text": "Hah, você fala como se já soubesse que há uma larva se contorcendo no meu depósito de alimentos.",
+                    "speaker": "Boucher"
+                },
+                {
+                    "index": 14,
+                    "text": "Aquele cabeça flambada ali é o Chef de Cozinha de vocês?",
+                    "speaker": "Boucher"
+                },
+                {
+                    "index": 15,
+                    "text": "…Pode-se dizer que sim.",
+                    "speaker": "Faust"
+                },
+                {
+                    "index": 16,
+                    "text": "Vocês não parecem do tipo que fala bobagem. Está bem, negócio fechado.",
+                    "speaker": "Boucher"
+                },
+                {
+                    "index": 17,
+                    "text": "Entregamos a \"Ruminação da Presa\" ao tal Boucher."
+                },
+                {
+                    "index": 18,
+                    "text": "Que apetitosa.",
+                    "speaker": "Boucher"
+                },
+                {
+                    "index": 19,
+                    "text": "Com isto, todos vão poder se empanturrar até a barriga estourar por um bom tempo.",
+                    "speaker": "Boucher"
+                },
+                {
+                    "index": 20,
+                    "text": "Esse suquinho escorrendo… parece doce demais, tá ouvindo? A gente poder comer isso parece até um sonho, tá ouvindo?!",
+                    "speaker": "Sous-chef"
+                },
+                {
+                    "index": 21,
+                    "text": "Sous-chef, pegue uma das larvas do depósito e entregue a eles.",
+                    "speaker": "Boucher"
+                },
+                {
+                    "index": 22,
+                    "text": "É pra já, Boucher, tá ouvindo?!",
+                    "speaker": "Sous-chef"
+                },
+                {
+                    "index": 23,
+                    "text": "E nada de beliscar os ingredientes escondida, como da última vez.",
+                    "speaker": "Boucher"
+                },
+                {
+                    "index": 24,
+                    "text": "Aquilo foi só pra conferir se tava fresco, tá ouvindo?!",
+                    "speaker": "Sous-chef"
+                },
+                {
+                    "index": 25,
+                    "text": "Vocês, esperem bem quietinhos aqui, tá ouvindo?!",
+                    "speaker": "Sous-chef"
+                }
+            ]
+        },
+        {
+            "key": "D-12052",
+            "texts": [
+                {
+                    "index": 0,
+                    "text": ".......",
+                    "speaker": "Sous-chef"
+                },
+                {
+                    "index": 1,
+                    "text": "Que cara é essa? Ficou branca feito papel…",
+                    "speaker": "Gregor"
+                },
+                {
+                    "index": 2,
+                    "text": "Deu a maior confusão… tá ouvindo?",
+                    "speaker": "Sous-chef"
+                },
+                {
+                    "index": 3,
+                    "text": "A única larva que ainda tava viva fugiu, tá ouvindo…?",
+                    "speaker": "Sous-chef"
+                },
+                {
+                    "index": 4,
+                    "text": "<Isso… não é bem o que eu esperava…>",
+                    "speaker": "Dante"
+                },
+                {
+                    "index": 5,
+                    "text": "<…Aquilo também foge, é?>",
+                    "speaker": "Dante"
+                },
+                {
+                    "index": 6,
+                    "text": "A única diferença em relação à outra vez… é que descemos ao Subsolo 1 muito mais cedo."
+                },
+                {
+                    "index": 7,
+                    "text": "Bom, para ser exato, muito mais coisa mudou, mas…"
+                },
+                {
+                    "index": 8,
+                    "text": "<O que fazemos?>",
+                    "speaker": "Dante"
+                },
+                {
+                    "index": 9,
+                    "text": "…Vocês não deviam ter cuidado melhor do depósito?",
+                    "speaker": "Gregor"
+                },
+                {
+                    "index": 10,
+                    "text": "E-eu cuidei direitinho, tá ouvindo…? Que estranho, tá ouvindo…?",
+                    "speaker": "Sous-chef"
+                },
+                {
+                    "index": 11,
+                    "text": "É um mistério de fazer refrigerante perder o gás, tá ouvindo…? A não ser que atravessasse a parede, não tinha como sair, tá ouvindo…?",
+                    "speaker": "Sous-chef"
+                },
+                {
+                    "index": 12,
+                    "text": "Mas… saiu… Então ela atravessa parede…?",
+                    "speaker": "Pwie"
+                },
+                {
+                    "index": 13,
+                    "text": "Não faço ideia, tá ouvindo…?",
+                    "speaker": "Sous-chef"
+                },
+                {
+                    "index": 14,
+                    "text": "Uuuh… se o Boucher souber disso, posso ser rebaixada pra Sous-chef de novo, tá ouvindo? Aí vou ter que voltar pra vida miserável de comer só a parte de cima daquele refrigerante, tá ouvindo…?",
+                    "speaker": "Sous-chef"
+                },
+                {
+                    "index": 15,
+                    "text": "Onde podemos… encontrar uma larva?",
+                    "speaker": "Faust"
+                },
+                {
+                    "index": 16,
+                    "text": "Só tem um lugar pra onde uma larva fugida iria, tá ouvindo?",
+                    "speaker": "Sous-chef"
+                },
+                {
+                    "index": 17,
+                    "text": "A praia.",
+                    "speaker": "Sous-chef"
+                },
+                {
+                    "index": 18,
+                    "text": "Mas têm que se apressar, tá ouvindo? A larva vai morrer na praia, escutando o barulho das ondas, tá ouvindo?",
+                    "speaker": "Sous-chef"
+                },
+                {
+                    "index": 19,
+                    "text": "Tinha uma praia num lugar destes?",
+                    "speaker": "Gregor"
+                },
+                {
+                    "index": 20,
+                    "text": "<Ah… então aquela areia que vazava ali pela direita era…>",
+                    "speaker": "Dante"
+                },
+                {
+                    "index": 21,
+                    "text": "É só passar pelo mercado de peixes que já se chega na praia, tá ouvindo?",
+                    "speaker": "Sous-chef"
+                },
+                {
+                    "index": 22,
+                    "text": "Então vocês tragam a larva bem depressa, tá ouvindo? Larva morta não serve, tá ouvindo? Tem que estar viva, tá ouvindo?!",
+                    "speaker": "Sous-chef"
+                },
+                {
+                    "index": 23,
+                    "text": "Se vocês trouxerem a larva, o nosso senhor Boucher vai cozinhar pra vocês, tá ouvindo? Tssss… blub blub…",
+                    "speaker": "Sous-chef"
+                }
+            ]
+        },
+        {
+            "key": "D-1206",
+            "texts": [
+                {
+                    "index": 0,
+                    "text": "<Isto aqui… é a praia?>",
+                    "speaker": "Dante"
+                }
+            ]
+        },
+        {
+            "key": "D-1206-1",
+            "texts": [
+                {
+                    "index": 0,
+                    "text": "<Se estão… pescando, então acho que pode ser aqui mesmo.>",
+                    "speaker": "Dante"
+                }
+            ]
+        },
+        {
+            "key": "D-1206-2",
+            "texts": [
+                {
+                    "index": 0,
+                    "text": "Tem um cheiro esquisito.",
+                    "speaker": "Pwie"
+                }
+            ]
+        },
+        {
+            "key": "D-1206-3",
+            "texts": [
+                {
+                    "index": 0,
+                    "text": "Um odor de putrefação chega até nós junto com o som das ondas.",
+                    "speaker": "Faust"
+                }
+            ]
+        },
+        {
+            "key": "D-1206-4",
+            "texts": [
+                {
+                    "index": 0,
+                    "text": "Até que convence. De olhos fechados, dá pra se sentir num balneário. Se não fosse esse cheiro, claro.",
+                    "speaker": "Gregor"
+                },
+                {
+                    "index": 1,
+                    "text": ".......",
+                    "speaker": "Meursault"
+                },
+                {
+                    "index": 2,
+                    "text": "Vocês parecem contentes. Por quê?",
+                    "speaker": "Pwie"
+                },
+                {
+                    "index": 3,
+                    "text": "Normalmente… quando se fala em praia, a gente pensa em férias, em viagem.",
+                    "speaker": "Gregor"
+                },
+                {
+                    "index": 4,
+                    "text": "<Só que aqui a cor é preta…>",
+                    "speaker": "Dante"
+                }
+            ]
+        },
+        {
+            "key": "D-1206-5",
+            "texts": [
+                {
+                    "index": 0,
+                    "text": "Para começar, sua forma também difere da água.",
+                    "speaker": "Faust"
+                }
+            ]
+        },
+        {
+            "key": "D-1206-6",
+            "texts": [
+                {
+                    "index": 0,
+                    "text": "O que são aquelas coisas boiando ali?",
+                    "speaker": "Pwie"
+                }
+            ]
+        },
+        {
+            "key": "D-12061",
+            "texts": [
+                {
+                    "index": 0,
+                    "text": "São larvas tentando afundar no mar.",
+                    "speaker": "Pescador"
+                },
+                {
+                    "index": 1,
+                    "text": "Como vocês sabem, tudo vem do mar. Depois de viver à vontade em terra firme, uma hora elas se cansam e acabam querendo voltar para o lugar de onde vieram.",
+                    "speaker": "Pescador"
+                },
+                {
+                    "index": 2,
+                    "text": "Aquelas ali só estão apressando um pouco o passo…",
+                    "speaker": "Pescador"
+                },
+                {
+                    "index": 3,
+                    "text": "Com sorte, talvez vocês achem alguma que ainda respire…",
+                    "speaker": "Pescador"
+                },
+                {
+                    "index": 4,
+                    "text": "Não dá pra saber se estão chegando com as ondas ou sendo levadas embora.",
+                    "speaker": "Pescador"
+                },
+                {
+                    "index": 5,
+                    "text": "Afinal, saíram de algo mais antigo que o Grand Magasin.",
+                    "speaker": "Pescador"
+                },
+                {
+                    "index": 6,
+                    "text": "Aquela ali… está se mexendo.",
+                    "speaker": "Pwie"
+                }
+            ]
+        },
+        {
+            "key": "D-1207",
+            "texts": [
+                {
+                    "index": 0,
+                    "text": "Na beira da praia, encontramos uma larva que mal conseguia respirar."
+                },
+                {
+                    "index": 1,
+                    "text": "Conseguimos encontrá-la mais depressa que o esperado.",
+                    "speaker": "Faust"
+                },
+                {
+                    "index": 2,
+                    "text": "Como a Sous-chef disse, um pouquinho mais de demora e esta aqui ia acabar igual àquelas que estão boiando. Está nas últimas…",
+                    "speaker": "Gregor"
+                },
+                {
+                    "index": 3,
+                    "text": "<É mesmo… parece sem forças.>",
+                    "speaker": "Dante"
+                },
+                {
+                    "index": 4,
+                    "text": "Em comparação com a vez anterior, seus movimentos diminuíram visivelmente.",
+                    "speaker": "Meursault"
+                },
+                {
+                    "index": 5,
+                    "text": "Parece que está doendo.",
+                    "speaker": "Pwie"
+                },
+                {
+                    "index": 6,
+                    "text": "Como doeu em mim da outra vez.",
+                    "speaker": "Pwie"
+                },
+                {
+                    "index": 7,
+                    "text": "<Assim eu fico cada vez mais culpado…>",
+                    "speaker": "Dante"
+                },
+                {
+                    "index": 8,
+                    "text": "Não quero ver sentindo dor.",
+                    "speaker": "Pwie"
+                }
+            ]
+        },
+        {
+            "key": "D-12071",
+            "texts": [
+                {
+                    "index": 0,
+                    "text": "Achou uma larva trazida pelas ondas.",
+                    "speaker": "Pescador"
+                },
+                {
+                    "index": 1,
+                    "text": "Ainda tinha sobrado alguma viva? Coitada.",
+                    "speaker": "Pescador"
+                },
+                {
+                    "index": 2,
+                    "text": "Tomem cuidado, isto aqui está cheio de gente alucinada atrás de uma dessas.",
+                    "speaker": "Pescador"
+                },
+                {
+                    "index": 3,
+                    "text": "Bem… e hoje, pra qual fedor de peixe eu jogo a isca…?",
+                    "speaker": "Pescador"
+                }
+            ]
+        },
+        {
+            "key": "D-1260",
+            "texts": [
+                {
+                    "index": 0,
+                    "text": "…O qu… ei… uma larva… como foi que…",
+                    "speaker": "Kaki Sedento"
+                },
+                {
+                    "index": 1,
+                    "text": "Ainda… respira. Está viva.",
+                    "speaker": "Kaki Faminto"
+                },
+                {
+                    "index": 2,
+                    "text": "Passa pra cá… Eu dou olhos… o que quiserem…",
+                    "speaker": "Kaki Sedento"
+                }
+            ]
+        },
+        {
+            "key": "D-1261",
+            "texts": [
+                {
+                    "index": 0,
+                    "text": "Isto aqui… era um ingrediente tão valioso assim?",
+                    "speaker": "Gregor"
+                },
+                {
+                    "index": 1,
+                    "text": "…Não pretendemos entregar a larva.",
+                    "speaker": "Faust"
+                },
+                {
+                    "index": 2,
+                    "text": "Aquele caldo cinzento e encorpado… eu podia sentir o gosto de novo… Se espremer o suco dela, assim, crua…",
+                    "speaker": "Kaki Sedento"
+                },
+                {
+                    "index": 3,
+                    "text": "Picadinha e refogada… os grãozinhos estourando… aah… tô babando…",
+                    "speaker": "Kaki Faminto"
+                },
+                {
+                    "index": 4,
+                    "text": "Não podem deixar pegarem. Eles querem matar.",
+                    "speaker": "Pwie"
+                },
+                {
+                    "index": 5,
+                    "text": "Claro que não está nos planos deixar… Hã? Espera… A sua preocupação era com a larva?",
+                    "speaker": "Gregor"
+                }
+            ]
+        },
+        {
+            "key": "D-1208",
+            "texts": [
+                {
+                    "index": 0,
+                    "text": "Então… o jeito é tomar…",
+                    "speaker": "Kaki Sedento"
+                }
+            ]
+        },
+        {
+            "key": "D-1209",
+            "texts": [
+                {
+                    "index": 0,
+                    "text": "Vocês conseguiram, tá ouvindo?!",
+                    "speaker": "Sous-chef"
+                }
+            ]
+        },
+        {
+            "key": "D-1209B",
+            "texts": [
+                {
+                    "index": 0,
+                    "text": "Um tiquinho mais tarde e ela tinha virado mar, tá ouvindo? Vocês são mais rápidos do que parecem, tá ouvindo?",
+                    "speaker": "Sous-chef"
+                },
+                {
+                    "index": 1,
+                    "text": "Agora o senhor Boucher vai cozinhar isso direitinho, tá ouvindo?",
+                    "speaker": "Sous-chef"
+                }
+            ]
+        },
+        {
+            "key": "D-1209C",
+            "texts": [
+                {
+                    "index": 0,
+                    "text": "…?",
+                    "speaker": "Sous-chef"
+                },
+                {
+                    "index": 1,
+                    "text": "Por que não querem me dar, tá ouvindo…?",
+                    "speaker": "Sous-chef"
+                },
+                {
+                    "index": 2,
+                    "text": "Pwie, por que está segurando com tanta força?",
+                    "speaker": "Gregor"
+                },
+                {
+                    "index": 3,
+                    "text": "Se eu der, o que vai acontecer com ela?",
+                    "speaker": "Pwie"
+                },
+                {
+                    "index": 4,
+                    "text": "Ao que parece, passará por uma espécie de processamento.",
+                    "speaker": "Faust"
+                },
+                {
+                    "index": 5,
+                    "text": "Eu não sei o que é processamento. E não quero que ela sinta dor.",
+                    "speaker": "Pwie"
+                },
+                {
+                    "index": 6,
+                    "text": "Puxa vida… parece que estou tirando brinquedo de criança… Que situação chata.",
+                    "speaker": "Gregor"
+                },
+                {
+                    "index": 7,
+                    "text": "Pwie abraçava a larva junto ao peito, segurando-a firme com as duas mãozinhas."
+                }
+            ]
+        },
+        {
+            "key": "D-1209D",
+            "texts": [
+                {
+                    "index": 0,
+                    "text": "Pwie.",
+                    "speaker": "Meursault"
+                },
+                {
+                    "index": 1,
+                    "text": "…….",
+                    "speaker": "Pwie"
+                },
+                {
+                    "index": 2,
+                    "text": "Meursault se ajoelha e fica com os olhos na altura dos de Pwie."
+                },
+                {
+                    "index": 3,
+                    "text": "Eu não minto.",
+                    "speaker": "Meursault"
+                },
+                {
+                    "index": 4,
+                    "text": "Portanto, direi o seguinte.",
+                    "speaker": "Meursault"
+                },
+                {
+                    "index": 5,
+                    "text": "Nada de ruim acontecerá com ela.",
+                    "speaker": "Meursault"
+                },
+                {
+                    "index": 6,
+                    "text": "…Você me machucou. Agora não vai fazer isso?",
+                    "speaker": "Pwie"
+                },
+                {
+                    "index": 7,
+                    "text": "Não vou.",
+                    "speaker": "Meursault"
+                },
+                {
+                    "index": 8,
+                    "text": "Só então Pwie entregou com cuidado a Meursault a larva que trazia nos braços."
+                }
+            ]
+        },
+        {
+            "key": "D-1209E",
+            "texts": [
+                {
+                    "index": 0,
+                    "text": "…….",
+                    "speaker": "Boucher"
+                },
+                {
+                    "index": 1,
+                    "text": "Levou uma eternidade só pra tirar uma coisa do depósito, hein.",
+                    "speaker": "Boucher"
+                },
+                {
+                    "index": 2,
+                    "text": "Teve um probleminha, mas a Sous-chef resolveu tudinho, tá ouvindo?!",
+                    "speaker": "Sous-chef"
+                },
+                {
+                    "index": 3,
+                    "text": "Dê aqui, eu preparo.",
+                    "speaker": "Boucher"
+                },
+                {
+                    "index": 4,
+                    "text": "…Pelo que vi no mercado de peixes, isto também é um ingrediente bem valioso… Obrigado por ceder pra gente, viu?",
+                    "speaker": "Gregor"
+                },
+                {
+                    "index": 5,
+                    "text": "Muita gente se engana, mas um verdadeiro chef não usa casulos… Um casulo pode reproduzir qualquer sabor… mas só porque ilude você a sentir aquele gosto.",
+                    "speaker": "Boucher"
+                },
+                {
+                    "index": 6,
+                    "text": "Eu me cansei de comer mergulhado numa ilusão. Vou criar o melhor dos pratos com o melhor dos ingredientes.",
+                    "speaker": "Boucher"
+                },
+                {
+                    "index": 7,
+                    "text": "Então… vamos começar a cozinhar.",
+                    "speaker": "Boucher"
+                }
+            ]
+        },
+        {
+            "key": "D-1209F",
+            "texts": [
+                {
+                    "index": 0,
+                    "text": "Logo a janela vermelha desceu, e vimos a silhueta de Boucher tremular em meio às chamas."
+                },
+                {
+                    "index": 1,
+                    "text": "O fogo arde com violência, e a silhueta se agita freneticamente."
+                }
+            ]
+        },
+        {
+            "key": "D-1209G",
+            "texts": [
+                {
+                    "index": 0,
+                    "text": "…Ficar olhando só vai preocupar mais. Que tal a gente dar um pulinho pra ver o chafariz?",
+                    "speaker": "Gregor"
+                },
+                {
+                    "index": 1,
+                    "text": "Tudo bem. Eu quero ficar olhando. E…",
+                    "speaker": "Pwie"
+                },
+                {
+                    "index": 2,
+                    "text": "Se não está machucando de verdade, não importa o que apareça, não dói.",
+                    "speaker": "Pwie"
+                }
+            ]
+        },
+        {
+            "key": "D-1209H",
+            "texts": [
+                {
+                    "index": 0,
+                    "text": "O prato está pronto. Podem levar.",
+                    "speaker": "Boucher"
+                },
+                {
+                    "index": 1,
+                    "text": "Já resolveram o que tinham pra resolver, né? Então sumam daqui, que estou ocupado.",
+                    "speaker": "Boucher"
+                },
+                {
+                    "index": 2,
+                    "text": "A gente não vai dar nem uma mordidinha da Ruminação da Presa pros estrangeiros, tá ouvindo?! *slurp*",
+                    "speaker": "Sous-chef"
+                }
+            ]
+        },
+        {
+            "key": "D-1209I",
+            "texts": [
+                {
+                    "index": 0,
+                    "text": "Que pena, hein. Não que eu quisesse provar…",
+                    "speaker": "Gregor"
+                },
+                {
+                    "index": 1,
+                    "text": "…Ficou menor e mudou de forma.",
+                    "speaker": "Pwie"
+                },
+                {
+                    "index": 2,
+                    "text": "No que antes era a larva, agora se contorcia um casulo."
+                },
+                {
+                    "index": 3,
+                    "text": "Agora, tem que ganhar um nome.",
+                    "speaker": "Pwie"
+                },
+                {
+                    "index": 4,
+                    "text": "Quer dizer que… vai dar nome pra um inseto?",
+                    "speaker": "Gregor"
+                },
+                {
+                    "index": 5,
+                    "text": "Parece ter desenvolvido afeição por ele.",
+                    "speaker": "Faust"
+                },
+                {
+                    "index": 6,
+                    "text": "É. Que nem vocês me chamam de Pwie, ele precisa de um nome pra gente chamar.",
+                    "speaker": "Pwie"
+                },
+                {
+                    "index": 7,
+                    "text": "…Bom, que tal escolher o nome que você quiser?",
+                    "speaker": "Gregor"
+                },
+                {
+                    "index": 8,
+                    "text": "…….",
+                    "speaker": "Pwie"
+                },
+                {
+                    "index": 9,
+                    "text": "…Remexe.",
+                    "speaker": "Pwie"
+                },
+                {
+                    "index": 10,
+                    "text": "Remexeremexeremexeremexeremexe… Ele tá se remexendo.",
+                    "speaker": "Pwie"
+                },
+                {
+                    "index": 11,
+                    "text": "\"Remexinho\" seria adequado. Repetir \"remexe\" seis vezes é ineficiente.",
+                    "speaker": "Faust"
+                },
+                {
+                    "index": 12,
+                    "text": "Remexinho. Gostei.",
+                    "speaker": "Pwie"
+                },
+                {
+                    "index": 13,
+                    "text": "…E foi assim que ganhamos um novo companheiro de viagem chamado Remexinho."
+                },
+                {
+                    "index": 14,
+                    "text": "Embora seja um inseto, não fale e às vezes solte uns gritos incompreensíveis…"
+                },
+                {
+                    "index": 15,
+                    "text": "Um coração bondoso desses, que tem carinho até por inseto… Essa criança ainda vai longe, viu?",
+                    "speaker": "Gregor"
+                },
+                {
+                    "index": 16,
+                    "text": "Por algum motivo, Gregor ficou todo satisfeito."
+                }
+            ]
+        },
+        {
+            "key": "D-1209J",
+            "texts": [
+                {
+                    "index": 0,
+                    "text": "<Agora é só ir até a escada rolante.>",
+                    "speaker": "Dante"
+                }
+            ]
+        },
+        {
+            "key": "D-1213",
+            "texts": [
+                {
+                    "index": 0,
+                    "text": "Então, esta.",
+                    "speaker": "Pwie"
+                },
+                {
+                    "index": 1,
+                    "text": "<Certo, vamos descer por aqui.>",
+                    "speaker": "Dante"
+                }
+            ]
+        },
+        {
+            "key": "D-1213B",
+            "texts": [
+                {
+                    "index": 0,
+                    "text": "…Dante.",
+                    "speaker": "Faust"
+                },
+                {
+                    "index": 1,
+                    "text": "Imagino que não vá me responder quanto aos motivos detalhados, mas…",
+                    "speaker": "Faust"
+                },
+                {
+                    "index": 2,
+                    "text": "Percebo que já está habituado a muitas coisas por aqui.",
+                    "speaker": "Faust"
+                },
+                {
+                    "index": 3,
+                    "text": "<…….>",
+                    "speaker": "Dante"
+                },
+                {
+                    "index": 4,
+                    "text": "Quanto ao fato de eu, até agora, não compartilhar meu processo de dedução em detalhes…",
+                    "speaker": "Faust"
+                },
+                {
+                    "index": 5,
+                    "text": "Sei que muitos Pecadores, e o senhor também, Dante, se sentem frustrados com isso.",
+                    "speaker": "Faust"
+                },
+                {
+                    "index": 6,
+                    "text": "…Acho que agora compreendo um pouco essa frustração.",
+                    "speaker": "Faust"
+                },
+                {
+                    "index": 7,
+                    "text": "<Um dia, tanto eu quanto você vamos poder falar de tudo abertamente…>",
+                    "speaker": "Dante"
+                },
+                {
+                    "index": 8,
+                    "text": "Talvez.",
+                    "speaker": "Faust"
+                },
+                {
+                    "index": 9,
+                    "text": "E… fazia tempo que Faust não passava pela experiência de ter pouca utilidade em uma operação.",
+                    "speaker": "Faust"
+                },
+                {
+                    "index": 10,
+                    "text": "<…Isso não é verdade.>",
+                    "speaker": "Dante"
+                },
+                {
+                    "index": 11,
+                    "text": "<Faust já me ajudou.>",
+                    "speaker": "Dante"
+                },
+                {
+                    "index": 12,
+                    "text": "…Entendo. Sim, certamente… Faust teria feito isso.",
+                    "speaker": "Faust"
+                },
+                {
+                    "index": 13,
+                    "text": "<color=#ebcaa2>No fim, esta escada rolante ficou completamente pregada.</color>"
+                },
+                {
+                    "index": 14,
+                    "text": "<color=#ebcaa2>Agora ela virou, para todo o sempre, uma escada de mão que só desce.</color>"
+                },
+                {
+                    "index": 15,
+                    "text": "<color=#ebcaa2>Coitadinha… Foi jogada por causa de vocês e, sem nem saber o porquê, vai repetir essa descida sem fim.</color>"
+                },
+                {
+                    "index": 16,
+                    "text": "<color=#ebcaa2>Até que esta loja… como sempre, chegue ao seu fim.</color>"
+                },
+                {
+                    "index": 17,
+                    "text": "A expressão de Meursault não mudou. Mas…"
+                },
+                {
+                    "index": 18,
+                    "text": "…Preferiria que você não dissesse esse tipo de coisa.",
+                    "speaker": "Meursault"
+                },
+                {
+                    "index": 19,
+                    "text": "<color=#ebcaa2>Por quê? Porque faz você se lembrar da sua mãe?</color>"
+                },
+                {
+                    "index": 20,
+                    "text": "<color=#ebcaa2>Mas não se esqueça: tanto a sua mãe quanto eu, no fim das contas, existimos aqui… para cravar pregos sem parar.</color>"
+                },
+                {
+                    "index": 21,
+                    "text": "Deixando a voz de Jeanne para trás, Meursault e eu seguimos para o Subsolo 2."
+                }
+            ]
+        },
+        {
+            "key": "D-1225",
+            "texts": [
+                {
+                    "index": 0,
+                    "text": "<…Passamos um tempo e tanto neste lugar…>",
+                    "speaker": "Dante"
+                },
+                {
+                    "index": 1,
+                    "text": "Em que está pensando com esse ar tão nostálgico?",
+                    "speaker": "Gregor"
+                }
+            ]
+        },
+        {
+            "key": "D-1225B",
+            "texts": [
+                {
+                    "index": 0,
+                    "text": "Sobe, desce, sobe, desce. Tem um montão.",
+                    "speaker": "Pwie"
+                }
+            ]
+        },
+        {
+            "key": "D-1225C",
+            "texts": [
+                {
+                    "index": 0,
+                    "text": "Olha… mesmo com a ajuda de Pwie, isto aqui vai levar o dia inteiro.",
+                    "speaker": "Gregor"
+                },
+                {
+                    "index": 1,
+                    "text": "<Não se preocupem. Já descobrimos em outro andar como descer.>",
+                    "speaker": "Dante"
+                },
+                {
+                    "index": 2,
+                    "text": "Então não precisaremos conduzir uma investigação ineficiente e inadequada, andando em bando para examinar uma por uma destas inúmeras escadas rolantes. Que bom.",
+                    "speaker": "Faust"
+                },
+                {
+                    "index": 3,
+                    "text": "<…Então era isso que você estava pensando.>",
+                    "speaker": "Dante"
+                },
+                {
+                    "index": 4,
+                    "text": "…?",
+                    "speaker": "Faust"
+                },
+                {
+                    "index": 5,
+                    "text": "Temos o Casulo… não, temos o Remexinho… e sabemos como definir a escada. Não deverá haver problema para descer.",
+                    "speaker": "Meursault"
+                },
+                {
+                    "index": 6,
+                    "text": "<…Então.>",
+                    "speaker": "Dante"
+                }
+            ]
+        },
+        {
+            "key": "D-1225D",
+            "texts": [
+                {
+                    "index": 0,
+                    "text": "<Peça para Pwie escolher a escada rolante de que mais gostar.>",
+                    "speaker": "Dante"
+                }
+            ]
+        },
+        {
+            "key": "D-1225E",
+            "texts": [
+                {
+                    "index": 0,
+                    "text": "…A escada é apenas um meio. Não importa qual seja escolhida.",
+                    "speaker": "Meursault"
+                }
+            ]
+        },
+        {
+            "key": "D-1225F",
+            "texts": [
+                {
+                    "index": 0,
+                    "text": "<Eu sei. Mas achei que Pwie talvez se divertisse mais assim.>",
+                    "speaker": "Dante"
+                },
+                {
+                    "index": 1,
+                    "text": "…Entendo.",
+                    "speaker": "Meursault"
+                },
+                {
+                    "index": 2,
+                    "text": "Pwie, escolha a escada rolante de que mais gostar.",
+                    "speaker": "Meursault"
+                }
+            ]
+        },
+        {
+            "key": "D-1225G",
+            "texts": [
+                {
+                    "index": 0,
+                    "text": "De que eu gosto? Que nem o Remexinho…?",
+                    "speaker": "Pwie"
+                },
+                {
+                    "index": 1,
+                    "text": "Isso. Basta escolher aquela em que seu olhar se demorar mais.",
+                    "speaker": "Meursault"
+                },
+                {
+                    "index": 2,
+                    "text": "…….",
+                    "speaker": "Pwie"
+                }
+            ]
+        },
+        {
+            "key": "D-1230",
+            "texts": [
+                {
+                    "index": 0,
+                    "text": "…?",
+                    "speaker": "Boucher"
+                }
+            ]
+        },
+        {
+            "key": "D-1231",
+            "texts": [
+                {
+                    "index": 0,
+                    "text": "…Vocês voltaram, tá ouvindo?!",
+                    "speaker": "Sous-chef"
+                }
+            ]
+        },
+        {
+            "key": "D-1232",
+            "texts": [
+                {
+                    "index": 0,
+                    "text": "Bem… e hoje, pra qual fedor de peixe eu jogo a isca…?",
+                    "speaker": "Pescador"
+                }
+            ]
+        },
+        {
+            "key": "D-1233",
+            "texts": [
+                {
+                    "index": 0,
+                    "text": "Por que ela demora tanto só pra tirar uma larva do depósito?",
+                    "speaker": "Boucher"
+                }
+            ]
+        },
+        {
+            "key": "D-1234",
+            "texts": [
+                {
+                    "index": 0,
+                    "text": "Ainda têm algo a tratar neste subsolo?",
+                    "speaker": "Boucher"
+                }
+            ]
+        },
+        {
+            "key": "D-1235",
+            "texts": [
+                {
+                    "index": 0,
+                    "text": "Parece ocupado. É melhor não chegar perto."
+                }
+            ]
+        },
+        {
+            "key": "D-1236",
+            "texts": [
+                {
+                    "index": 0,
+                    "text": "Vocês têm olhos aí, estrangeiros, tá ouvindo?",
+                    "speaker": "Sous-chef"
+                }
+            ]
+        },
+        {
+            "key": "D-1240",
+            "texts": [
+                {
+                    "index": 0,
+                    "text": "Não há motivo para irmos à Praça de Alimentação agora, Gerente. Verifiquemos primeiro a carne pendurada no teto.",
+                    "speaker": "Meursault"
+                }
+            ]
+        },
+        {
+            "key": "D-1241",
+            "texts": [
+                {
+                    "index": 0,
+                    "text": "Uma placa que diz \"Entrada proibida\" bloqueia o caminho para baixo."
+                },
+                {
+                    "index": 1,
+                    "text": "Do outro lado da placa, ouve-se um som fraco de ondas."
+                }
+            ]
+        },
+        {
+            "key": "D-1244",
+            "texts": [
+                {
+                    "index": 0,
+                    "text": "Um forte cheiro de peixe vem da frente. O caminho está completamente bloqueado por tecidos."
+                },
+                {
+                    "index": 1,
+                    "text": "Por enquanto, não parece haver motivo para forçar a passagem."
+                }
+            ]
+        },
+        {
+            "key": "D-1250",
+            "texts": [
+                {
+                    "index": 0,
+                    "text": "Examino a carne pendurada no teto."
+                },
+                {
+                    "index": 1,
+                    "text": "Há um pedaço de Pele Dourada comprimido entre as costelas. Ao ser arrancado, ele treme de leve na mão."
+                },
+                {
+                    "index": 2,
+                    "text": "Você obteve a \"Ruminação da Presa\"."
+                },
+                {
+                    "index": 3,
+                    "text": "<…Agora vamos para a Praça de Alimentação. É melhor ganharmos tempo.>",
+                    "speaker": "Dante"
+                }
+            ]
+        },
+        {
+            "key": "D-1251",
+            "texts": [
+                {
+                    "index": 0,
+                    "text": "Uma escada rolante de subida, sem fim à vista. Se está parada, para onde se estende… Minha cabeça dói. Melhor parar de pensar nisso."
+                }
+            ]
+        },
+        {
+            "key": "D-1252",
+            "texts": [
+                {
+                    "index": 0,
+                    "text": "Uma escada rolante que leva para baixo. As luzes estão apagadas, e não se vê o fim dela."
+                }
+            ]
+        },
+        {
+            "key": "D-1253",
+            "texts": [
+                {
+                    "index": 0,
+                    "text": "Uma escada rolante com o fim bloqueado."
+                },
+                {
+                    "index": 1,
+                    "text": "Escadaria, escada de mão, ladeira, sapato… Mesmo repetindo para mim as palavras de Meursault, no fim só vejo uma escada rolante parada e sem saída."
+                }
+            ]
+        },
+        {
+            "key": "D-1254",
+            "texts": [
+                {
+                    "index": 0,
+                    "text": "Foi só arrancar um pedacinho e, num instante, virou carne estragada."
+                }
+            ]
+        },
+        {
+            "key": "D-1256",
+            "texts": [
+                {
+                    "index": 0,
+                    "text": "Uma placa bloqueia o caminho que leva para dentro."
+                }
+            ]
+        },
+        {
+            "key": "D-1291",
+            "texts": [
+                {
+                    "index": 0,
+                    "text": "A Sous-chef caída não se moveu mais."
+                },
+                {
+                    "index": 1,
+                    "text": "<…Isso não me faz bem.>",
+                    "speaker": "Dante"
+                },
+                {
+                    "index": 2,
+                    "text": "…….",
+                    "speaker": "Gregor"
+                },
+                {
+                    "index": 3,
+                    "text": "Vou recolher a Pele Dourada, Gerente.",
+                    "speaker": "Meursault"
+                },
+                {
+                    "index": 4,
+                    "text": "Pegamos a Pele Dourada da Sous-chef."
+                }
+            ]
+        },
+        {
+            "key": "D-1192",
+            "texts": [
+                {
+                    "index": 0,
+                    "text": "…Que pena. Logo agora que eu a tinha promovido a Sous-chef.",
+                    "speaker": "Boucher"
+                },
+                {
+                    "index": 1,
+                    "text": "O refrigerante da Praça de Alimentação vai ficar sem graça por um bom tempo.",
+                    "speaker": "Boucher"
+                }
+            ]
+        },
+        {
+            "key": "D-1181",
+            "texts": [
+                {
+                    "index": 0,
+                    "text": "....."
+                },
+                {
+                    "index": 1,
+                    "text": ".....",
+                    "speaker": "Meursault"
+                },
+                {
+                    "index": 2,
+                    "text": "....."
+                }
+            ]
+        },
+        {
+            "key": "D-1293",
+            "texts": [
+                {
+                    "index": 0,
+                    "text": "E agora, quem vai cuidar do refrigerante…?"
+                }
+            ]
+        },
+        {
+            "key": "D-1294",
+            "texts": [
+                {
+                    "index": 0,
+                    "text": "Bom, é uma reação natural. E aí, caro Gerente… tem alguma ideia?",
+                    "speaker": "Gregor"
+                },
+                {
+                    "index": 1,
+                    "text": "<Se não tiver outro jeito… vamos ter que lutar, mas… primeiro, vamos propor uma troca.>",
+                    "speaker": "Dante"
+                },
+                {
+                    "index": 2,
+                    "text": "Que proposta deseja fazer?",
+                    "speaker": "Meursault"
+                }
+            ]
+        },
+        {
+            "key": "D-1294A",
+            "texts": [
+                {
+                    "index": 0,
+                    "text": "Essa… essa é uma proposta tentadora, tá ouvindo?!",
+                    "speaker": "Sous-chef"
+                },
+                {
+                    "index": 1,
+                    "text": "Posso cortar agora mesmo, tá ouvindo? A Pele Dourada eu também entrego na hora, tá ouvindo?",
+                    "speaker": "Sous-chef"
+                },
+                {
+                    "index": 2,
+                    "text": "<…Que entusiasmo.>",
+                    "speaker": "Dante"
+                },
+                {
+                    "index": 3,
+                    "text": "<Gregor… me desculpe mesmo… mas conto com você.>",
+                    "speaker": "Dante"
+                },
+                {
+                    "index": 4,
+                    "text": "Ah, deixa disso. Se dá pra conseguir a tal Pele Dourada em troca de um mísero braço de inseto, está ótimo.",
+                    "speaker": "Gregor"
+                },
+                {
+                    "index": 5,
+                    "text": "E… ele cresce de novo, mesmo… Corta logo, antes que eu mude de ideia.",
+                    "speaker": "Gregor"
+                },
+                {
+                    "index": 6,
+                    "text": "Que alegria, tá ouvindo?! Com isto…",
+                    "speaker": "Sous-chef"
+                }
+            ]
+        },
+        {
+            "key": "D-1294B",
+            "texts": [
+                {
+                    "index": 0,
+                    "text": "O que é isto, tá ouvindo?",
+                    "speaker": "Sous-chef"
+                },
+                {
+                    "index": 1,
+                    "text": "É uma vértebra de um funcionário Rouge.",
+                    "speaker": "Meursault"
+                },
+                {
+                    "index": 2,
+                    "text": "É um ingrediente raro… mas trocar por uma Pele Dourada já é…",
+                    "speaker": "Sous-chef"
+                },
+                {
+                    "index": 3,
+                    "text": "…? *snif*… *snif snif*…",
+                    "speaker": "Sous-chef"
+                },
+                {
+                    "index": 4,
+                    "text": "Esse brilho dourado entranhado em cada junta… Tá cheio… cheiiiinho da emoção de desejar algo mais do que tudo, tá ouvindo?!",
+                    "speaker": "Sous-chef"
+                },
+                {
+                    "index": 5,
+                    "text": "…Propuseram trocar, foi? Quem ofereceu primeiro foram os estrangeiros, tá ouvindo?!",
+                    "speaker": "Sous-chef"
+                },
+                {
+                    "index": 6,
+                    "text": "Nada, nada, nada de voltar atrás, tá ouvindo?!",
+                    "speaker": "Sous-chef"
+                },
+                {
+                    "index": 7,
+                    "text": "…Sim. Não voltaremos atrás, então vamos trocar pela Pele Dourada.",
+                    "speaker": "Faust"
+                },
+                {
+                    "index": 8,
+                    "text": "A Sous-chef entrou no depósito aos pulinhos e trouxe a Pele Dourada."
+                },
+                {
+                    "index": 9,
+                    "text": "Com isto… o Refrigerante de Carne vai voltar a ter gás, tá ouvindo? Com uma emoção tão entranhada assim… dura dez temporadas… não, até vinte…!",
+                    "speaker": "Sous-chef"
+                },
+                {
+                    "index": 10,
+                    "text": "Ah… tá. Que bom pra você.",
+                    "speaker": "Gregor"
+                },
+                {
+                    "index": 11,
+                    "text": "Adeusinho, tá ouvindo? Seus estrangeiros otários!",
+                    "speaker": "Sous-chef"
+                },
+                {
+                    "index": 12,
+                    "text": "Ela está extremamente… contente. É provável que a troca não tenha sido equivalente.",
+                    "speaker": "Faust"
+                },
+                {
+                    "index": 13,
+                    "text": "<…Bom, se os dois lados ficaram satisfeitos, não está tudo certo?>",
+                    "speaker": "Dante"
+                }
+            ]
+        },
+        {
+            "key": "D-1294C",
+            "texts": [
+                {
+                    "index": 0,
+                    "text": "Não preciso de olhos nem nada disso, tá ouvindo?",
+                    "speaker": "Sous-chef"
+                },
+                {
+                    "index": 1,
+                    "text": "A Pele Dourada é muito mais importante, tá ouvindo?",
+                    "speaker": "Sous-chef"
+                },
+                {
+                    "index": 2,
+                    "text": "Nesse caso… as negociações fracassaram.",
+                    "speaker": "Faust"
+                }
+            ]
+        },
+        {
+            "key": "D-PB-SOUSCHEF",
+            "texts": [
+                {
+                    "index": 0,
+                    "text": "Eu acabei de virar Sous-chef, tá ouvindo? Então tenho que continuar cuidando do refrigerante da Praça de Alimentação, tá ouvindo?!",
+                    "speaker": "Sous-chef"
+                }
+            ]
+        },
+        {
+            "key": "D-1004",
+            "texts": [
+                {
+                    "index": 0,
+                    "text": "Uma escada rolante de descida. Não adianta descer: ela é bloqueada num ponto qualquer e não dá para ir além."
+                }
+            ]
+        },
+        {
+            "key": "D-1013",
+            "texts": [
+                {
+                    "index": 0,
+                    "text": "Uma carne tão ressecada que é praticamente carne-seca."
+                }
+            ]
+        },
+        {
+            "key": "D-1014",
+            "texts": [
+                {
+                    "index": 0,
+                    "text": "Contrafilé marmorizado em flor. Uma carne que tem, literalmente, a forma de uma flor."
+                }
+            ]
+        },
+        {
+            "key": "D-1015",
+            "texts": [
+                {
+                    "index": 0,
+                    "text": "Não difere em nada de carne estragada. Será que dá para comer isto?"
+                },
+                {
+                    "index": 1,
+                    "text": "Posso comer isto?",
+                    "speaker": "Pwie"
+                },
+                {
+                    "index": 2,
+                    "text": "Acho que não, viu?",
+                    "speaker": "Gregor"
+                },
+                {
+                    "index": 3,
+                    "text": "Por quê? Por que não pode?",
+                    "speaker": "Pwie"
+                },
+                {
+                    "index": 4,
+                    "text": "Bom, porque… dá pra ver que estragou. Comer isso dá dor de barriga, sabia?",
+                    "speaker": "Gregor"
+                },
+                {
+                    "index": 5,
+                    "text": "…Não pode comer se estragou? Dor de barriga… é ruim?",
+                    "speaker": "Pwie"
+                },
+                {
+                    "index": 6,
+                    "text": "Opa, hã, isso aí…",
+                    "speaker": "Gregor"
+                },
+                {
+                    "index": 7,
+                    "text": "…Pode comer.",
+                    "speaker": "Meursault"
+                },
+                {
+                    "index": 8,
+                    "text": "Com a resposta de Meursault, Pwie devorou a carne com uma grande mordida."
+                },
+                {
+                    "index": 9,
+                    "text": "E-espera aí! Poxa, Meursault. Por mais que dê preguiça de explicar, não dá pra mandar a criança comer…!",
+                    "speaker": "Gregor"
+                },
+                {
+                    "index": 10,
+                    "text": "O senso comum de fora não se aplica aqui. Aquela carne também é, no fim, apenas uma roupa, e, considerando que Pwie nasceu nesta loja… há grande probabilidade de não causar problemas.",
+                    "speaker": "Meursault"
+                },
+                {
+                    "index": 11,
+                    "text": "Comi tudo. Não quero mais.",
+                    "speaker": "Pwie"
+                },
+                {
+                    "index": 12,
+                    "text": "Haa… Bom, é verdade. Não precisa comer as mesmas coisas que a gente, mas…",
+                    "speaker": "Gregor"
+                },
+                {
+                    "index": 13,
+                    "text": "Gregor ficou olhando para a carne estragada com uma expressão confusa e logo desviou os olhos."
+                }
+            ]
+        },
+        {
+            "key": "D-1016",
+            "texts": [
+                {
+                    "index": 0,
+                    "text": "O suco da carne congelou e ficou azul. É suco de carne… não é?"
+                }
+            ]
+        },
+        {
+            "key": "D-1065",
+            "texts": [
+                {
+                    "index": 0,
+                    "text": "A porta está aberta. Vamos entrar?"
+                }
+            ]
+        },
+        {
+            "key": "D-1066",
+            "texts": [
+                {
+                    "index": 0,
+                    "text": "Há um monte de olhos empilhados lá dentro. Alguém que parece ser o dono jaz morto, com a barriga inchada feito uma montanha."
+                }
+            ]
+        },
+        {
+            "key": "D-1067",
+            "texts": [
+                {
+                    "index": 0,
+                    "text": "A barriga inchada estourou e emporcalhou o chão."
+                }
+            ]
+        },
+        {
+            "key": "D-1068",
+            "texts": [
+                {
+                    "index": 0,
+                    "text": "A porta está aberta. Vamos entrar?"
+                }
+            ]
+        },
+        {
+            "key": "D-1069",
+            "texts": [
+                {
+                    "index": 0,
+                    "text": "Há um monte de olhos empilhados lá dentro. Alguém que parece ser o dono jaz morto, com a barriga inchada feito uma montanha."
+                }
+            ]
+        },
+        {
+            "key": "D-1059",
+            "texts": [
+                {
+                    "index": 0,
+                    "text": "Uma casa que parece uma residência comum. Mesmo batendo à porta, não há sinal de ninguém."
+                },
+                {
+                    "index": 1,
+                    "text": "Meus olhos cruzaram com os de alguma coisa além da janela."
+                },
+                {
+                    "index": 2,
+                    "text": "Aquilo fez um gesto pedindo silêncio e desapareceu."
+                }
+            ]
+        },
+        {
+            "key": "D-1060",
+            "texts": [
+                {
+                    "index": 0,
+                    "text": "Parece que ninguém mora aqui: em vez de móveis, há carnes e couros empilhados dentro da casa."
+                }
+            ]
+        },
+        {
+            "key": "D-1061",
+            "texts": [
+                {
+                    "index": 0,
+                    "text": "A porta está aberta. Vamos entrar?"
+                }
+            ]
+        },
+        {
+            "key": "D-1062",
+            "texts": [
+                {
+                    "index": 0,
+                    "text": "Entramos pela porta."
+                }
+            ]
+        },
+        {
+            "key": "D-1063",
+            "texts": [
+                {
+                    "index": 0,
+                    "text": "A porta está aberta. Vamos entrar?"
+                }
+            ]
+        },
+        {
+            "key": "D-1064",
+            "texts": [
+                {
+                    "index": 0,
+                    "text": "Entramos pela porta."
+                }
+            ]
+        },
+        {
+            "key": "D-1058",
+            "texts": [
+                {
+                    "index": 0,
+                    "text": "Uma carne ressecada. Exala um cheiro frio de peixe."
+                }
+            ]
+        },
+        {
+            "key": "D-1051",
+            "texts": [
+                {
+                    "index": 0,
+                    "text": "Tecidos provavelmente feitos no Subsolo 2 estão empilhados com capricho."
+                },
+                {
+                    "index": 1,
+                    "text": "Parece que vão continuar aqui até que os tais… carregadores esperem a temporada certa e os levem para cima."
+                }
+            ]
+        },
+        {
+            "key": "D-1049",
+            "texts": [
+                {
+                    "index": 0,
+                    "text": "Ao abrir a porta, dei com um espaço escuro e completamente vazio."
+                },
+                {
+                    "index": 1,
+                    "text": "Lembro que, da última vez que entramos, fomos parar de volta na Fonte."
+                },
+                {
+                    "index": 2,
+                    "text": "…Tá tudo escuro. E acho melhor não entrar.",
+                    "speaker": "Pwie"
+                },
+                {
+                    "index": 3,
+                    "text": "É. Isso mesmo.",
+                    "speaker": "Gregor"
+                },
+                {
+                    "index": 4,
+                    "text": "…Caro Gerente, você não está pensando em entrar, está?",
+                    "speaker": "Gregor"
+                },
+                {
+                    "index": 5,
+                    "text": "Pensando em como foi antes da Liquidação, o mais sensato seria não entrar."
+                },
+                {
+                    "index": 6,
+                    "text": "Mesmo assim, desta vez a loja se mostrou diferente da anterior em vários pontos."
+                }
+            ]
+        },
+        {
+            "key": "D-1050",
+            "texts": [
+                {
+                    "index": 0,
+                    "text": "E… aqui dentro, uma decisão sensata não significa grande coisa."
+                },
+                {
+                    "index": 1,
+                    "text": "Então… será que desta vez não vai ser diferente?"
+                }
+            ]
+        },
+        {
+            "key": "D-1045",
+            "texts": [
+                {
+                    "index": 0,
+                    "text": "Uma mesa muito branca. Sobre ela, há diversas carnes e couros."
+                }
+            ]
+        },
+        {
+            "key": "D-1046",
+            "texts": [
+                {
+                    "index": 0,
+                    "text": "…Eu fiz os lugares, e não tem um desgraçado que se sente.",
+                    "speaker": "Boucher"
+                },
+                {
+                    "index": 1,
+                    "text": "Tirando a Chef de Cozinha… não, nem ela está cozinhando de verdade.",
+                    "speaker": "Boucher"
+                },
+                {
+                    "index": 2,
+                    "text": "Talvez fosse melhor me dizerem pra quebrar tudo de uma vez.",
+                    "speaker": "Boucher"
+                },
+                {
+                    "index": 3,
+                    "text": "Ele corta carne enquanto resmunga. Não parece um bom momento para puxar conversa."
+                }
+            ]
+        },
+        {
+            "key": "D-1047",
+            "texts": [
+                {
+                    "index": 0,
+                    "text": "Há um bilhete sobre o desenho de uma escada de mão."
+                },
+                {
+                    "index": 1,
+                    "text": "[Só com o bilhete, não se vai a lugar algum.]"
+                },
+                {
+                    "index": 2,
+                    "text": "[O bilhete é apenas a promessa de levar você a algum lugar.]"
+                },
+                {
+                    "index": 3,
+                    "text": "[Por isso, quem sabe aonde deve ir crava a escada com pregos, fazendo dela o seu bilhete.]"
+                },
+                {
+                    "index": 4,
+                    "text": "<Quem será que deixou uma coisa dessas aqui?>",
+                    "speaker": "Dante"
+                },
+                {
+                    "index": 5,
+                    "text": "Não deve ter sido… um estrangeiro com dificuldade para usar o Hall das Escadas Rolantes. É mais provável que seja a brincadeira de algum Gigante.",
+                    "speaker": "Meursault"
+                },
+                {
+                    "index": 6,
+                    "text": "<Jeanne, o Padre… alguém assim deixou isto?>",
+                    "speaker": "Dante"
+                },
+                {
+                    "index": 7,
+                    "text": "…Ou talvez minha mãe, ou um dos Gigantes anteriores.",
+                    "speaker": "Meursault"
+                }
+            ]
+        },
+        {
+            "key": "D-1048",
+            "texts": [
+                {
+                    "index": 0,
+                    "text": "Há uma bússola sobre o desenho de uma escada de mão."
+                },
+                {
+                    "index": 1,
+                    "text": "[Gosto de bússolas. Norte, sul, leste e oeste: uma regra tão absoluta e perfeita que chega a ser bela.]"
+                },
+                {
+                    "index": 2,
+                    "text": "[Se essa regra está certa, se a bússola funciona conforme a regra… é, disso até se pode duvidar.]"
+                },
+                {
+                    "index": 3,
+                    "text": "[Ainda assim, quando não se sabe a direção, com uma bússola dá pra caminhar pra qualquer lugar. É por aí.]"
+                },
+                {
+                    "index": 4,
+                    "text": "[Pronto, né? Então vou é encerrar o expediente.]"
+                },
+                {
+                    "index": 5,
+                    "text": "O que é encerrar o expediente?",
+                    "speaker": "Pwie"
+                },
+                {
+                    "index": 6,
+                    "text": "Significa terminar o trabalho e voltar para casa.",
+                    "speaker": "Meursault"
+                },
+                {
+                    "index": 7,
+                    "text": "…Pra trabalhar, tem que sair de casa?",
+                    "speaker": "Pwie"
+                },
+                {
+                    "index": 8,
+                    "text": "Bom… tem trabalho que dá pra fazer em casa, mas, em geral, trabalhar tem mais cara de sair de casa.",
+                    "speaker": "Gregor"
+                },
+                {
+                    "index": 9,
+                    "text": "Trabalhar… parece ruim.",
+                    "speaker": "Pwie"
+                },
+                {
+                    "index": 10,
+                    "text": "<…Já está falando igual ao Kim do Chapéu de Bambu.>",
+                    "speaker": "Dante"
+                },
+                {
+                    "index": 11,
+                    "text": "Porque todo mundo quer voltar pra casa, mas tem que aguentar e sair…",
+                    "speaker": "Pwie"
+                },
+                {
+                    "index": 12,
+                    "text": "Enquanto Meursault respondia às perguntas de Pwie sobre casa, Faust se aproximou de mim."
+                },
+                {
+                    "index": 13,
+                    "text": "…O trecho sobre ir para casa me intriga. Parece escrito do ponto de vista de um Gigante, mas também pode ser lido como… um indício de que existe uma forma de sair.",
+                    "speaker": "Faust"
+                },
+                {
+                    "index": 14,
+                    "text": "<Tomara que sim. Desta vez, sem falta.>",
+                    "speaker": "Dante"
+                }
+            ]
+        },
+        {
+            "key": "D-1042",
+            "texts": [
+                {
+                    "index": 0,
+                    "text": "Vejo vários clientes com a cabeça enfiada no chafariz."
+                }
+            ]
+        },
+        {
+            "key": "D-1043",
+            "texts": [
+                {
+                    "index": 0,
+                    "text": "Eles bebem o refrigerante com a cabeça mergulhada, até quase se afogarem. Alguns já parecem não se mexer mais."
+                }
+            ]
+        },
+        {
+            "key": "D-1044",
+            "texts": [
+                {
+                    "index": 0,
+                    "text": "O refrigerante pronto. Mesmo que o sujeito do Simbólico fosse eu e não Meursault, acho que não conseguiria provar."
+                }
+            ]
+        },
+        {
+            "key": "D-1040",
+            "texts": [
+                {
+                    "index": 0,
+                    "text": "Uma porta bloqueada. Aproximando o ouvido, escutam-se vários ruídos: alguém falando, passos e mais."
+                },
+                {
+                    "index": 1,
+                    "text": "O que eles estão fazendo ali, todos juntos?",
+                    "speaker": "Pwie"
+                },
+                {
+                    "index": 2,
+                    "text": "<Todos juntos…? Quem?>",
+                    "speaker": "Dante"
+                },
+                {
+                    "index": 3,
+                    "text": "O Gerente pergunta se você consegue ver através da porta bloqueada.",
+                    "speaker": "Meursault"
+                },
+                {
+                    "index": 4,
+                    "text": "Porta bloqueada…? Não tá bloqueada…",
+                    "speaker": "Pwie"
+                },
+                {
+                    "index": 5,
+                    "text": "Parece que está vendo algo diferente de nós.",
+                    "speaker": "Faust"
+                },
+                {
+                    "index": 6,
+                    "text": "Pwie ficou rondando a porta com ar intrigado, mas logo pareceu perder o interesse e foi olhar outro canto."
+                }
+            ]
+        },
+        {
+            "key": "D-1041",
+            "texts": [
+                {
+                    "index": 0,
+                    "text": "Uma porta bloqueada. Aproximando o ouvido, escutam-se vários ruídos: alguém falando, passos e mais."
+                }
+            ]
+        },
+        {
+            "key": "D-1071",
+            "texts": [
+                {
+                    "index": 0,
+                    "text": "Bati à porta, mas não há sinal de ninguém."
+                },
+                {
+                    "index": 1,
+                    "text": "Só reina um silêncio de dar calafrios."
+                },
+                {
+                    "index": 2,
+                    "text": "<Será que não querem nos ver…?>",
+                    "speaker": "Dante"
+                }
+            ]
+        },
+        {
+            "key": "D-1073",
+            "texts": [
+                {
+                    "index": 0,
+                    "text": "Ao me aproximar da porta, ouço de vez em quando umas risadinhas."
+                }
+            ]
+        },
+        {
+            "key": "D-1074",
+            "texts": [
+                {
+                    "index": 0,
+                    "text": "<Meursault?!>",
+                    "speaker": "Dante"
+                },
+                {
+                    "index": 1,
+                    "text": "<Você está bem?!>",
+                    "speaker": "Dante"
+                },
+                {
+                    "index": 2,
+                    "text": "Sofri algumas lacerações na pele, mas isso não afeta meus movimentos.",
+                    "speaker": "Meursault"
+                },
+                {
+                    "index": 3,
+                    "text": "Tive a impressão de ouvir risadinhas misteriosas dirigidas a Meursault, que se levantava batendo a poeira."
+                }
+            ]
+        },
+        {
+            "key": "D-1075",
+            "texts": [
+                {
+                    "index": 0,
+                    "text": "Hum.",
+                    "speaker": "Meursault"
+                },
+                {
+                    "index": 1,
+                    "text": "<Parece que esta não abre.>",
+                    "speaker": "Dante"
+                },
+                {
+                    "index": 2,
+                    "text": "O que aconteceu?",
+                    "speaker": "Pwie"
+                },
+                {
+                    "index": 3,
+                    "text": "Nossa entrada foi recusada.",
+                    "speaker": "Faust"
+                },
+                {
+                    "index": 4,
+                    "text": "Não dá pra entrar?",
+                    "speaker": "Pwie"
+                },
+                {
+                    "index": 5,
+                    "text": "Não. Parece que Meursault… não atende às condições para entrar.",
+                    "speaker": "Faust"
+                },
+                {
+                    "index": 6,
+                    "text": "Igual a mim.",
+                    "speaker": "Pwie"
+                },
+                {
+                    "index": 7,
+                    "text": "Pwie abriu um leve sorriso e deu um passo para perto de Meursault."
+                }
+            ]
+        },
+        {
+            "key": "D-1077",
+            "texts": [
+                {
+                    "index": 0,
+                    "text": "Parece haver uma cortina grossa e opaca do outro lado da janela estreita."
+                },
+                {
+                    "index": 1,
+                    "text": "…De tempos em tempos, ouve-se um som como o de algo sendo espremido."
+                }
+            ]
+        },
+        {
+            "key": "D-1078",
+            "texts": [
+                {
+                    "index": 0,
+                    "text": "Volto a apurar o ouvido na direção da cortina."
+                },
+                {
+                    "index": 1,
+                    "text": "Ouviu-se algo pingar e, logo em seguida, um 'ploc!', e a cortina balançou de leve."
+                },
+                {
+                    "index": 2,
+                    "text": "…Parece que alguma coisa esguichou e respingou na cortina."
+                }
+            ]
+        },
+        {
+            "key": "D-1079",
+            "texts": [
+                {
+                    "index": 0,
+                    "text": "Não se ouve mais nenhum outro som."
+                },
+                {
+                    "index": 1,
+                    "text": "Tenho a impressão de ouvir, de vez em quando, gotas caindo por baixo da cortina."
+                }
+            ]
+        },
+        {
+            "key": "D-1080",
+            "texts": [
+                {
+                    "index": 0,
+                    "text": "Olhando pela fresta da porta entreaberta, vejo pedaços de carne dispostos bem juntinhos sobre o assoalho."
+                },
+                {
+                    "index": 1,
+                    "text": "É difícil imaginar de onde veio essa carne."
+                }
+            ]
+        },
+        {
+            "key": "D-1081",
+            "texts": [
+                {
+                    "index": 0,
+                    "text": "Pela janela, vejo algo enorme e indefinível enfiando uma espécie de couro num buraco da parede."
+                },
+                {
+                    "index": 1,
+                    "text": "Eu também quero ver.",
+                    "speaker": "Pwie"
+                },
+                {
+                    "index": 2,
+                    "text": "Pwie fica na ponta dos pés para olhar pela janela."
+                },
+                {
+                    "index": 3,
+                    "text": "É uma abertura usada para jogar lixo, comum em prédios residenciais. Também é chamada de duto de lixo.",
+                    "speaker": "Faust"
+                },
+                {
+                    "index": 4,
+                    "text": "Mas… isto aqui não é só uma casa comum?",
+                    "speaker": "Gregor"
+                },
+                {
+                    "index": 5,
+                    "text": "Esse é o senso comum da Cidade, Gregor. Seria difícil falar de senso comum aqui, no Simbólico.",
+                    "speaker": "Faust"
+                },
+                {
+                    "index": 6,
+                    "text": "Hã… Então quer dizer que duto de lixo não é um conceito de senso comum…?",
+                    "speaker": "Gregor"
+                },
+                {
+                    "index": 7,
+                    "text": "…Mais uma vez, separei os dois antes que começassem a bater boca."
+                }
+            ]
+        },
+        {
+            "key": "D-1082",
+            "texts": [
+                {
+                    "index": 0,
+                    "text": "Parece que, desta vez também, a experiência estranha só acontece uma vez."
+                }
+            ]
+        },
+        {
+            "key": "D-1085",
+            "texts": [
+                {
+                    "index": 0,
+                    "text": "Carnes e couros avermelhados estão em exposição. Parecem mais frescos do que as carnes penduradas lá fora."
+                }
+            ]
+        },
+        {
+            "key": "D-1086",
+            "texts": [
+                {
+                    "index": 0,
+                    "text": "Há algo caído em frente à escada rolante."
+                },
+                {
+                    "index": 1,
+                    "text": "Meursault pegou 10 olhos."
+                }
+            ]
+        },
+        {
+            "key": "D-1087",
+            "texts": [
+                {
+                    "index": 0,
+                    "text": "Uma escada rolante sem começo nem fim conhecidos. Parada, sem poder subir nem descer… Se fosse eu, como a teria definido?"
+                }
+            ]
+        },
+        {
+            "key": "D-1088",
+            "texts": [
+                {
+                    "index": 0,
+                    "text": "Vejo alguma coisa entre os cadáveres completamente devorados."
+                }
+            ]
+        },
+        {
+            "key": "D-1083",
+            "texts": [
+                {
+                    "index": 0,
+                    "text": "Uma máquina automática que também é mapa. Parece que dá para comprar algo aqui."
+                },
+                {
+                    "index": 1,
+                    "text": "Há algo preso na borda do mapa."
+                }
+            ]
+        },
+        {
+            "key": "D-1084",
+            "texts": [
+                {
+                    "index": 0,
+                    "text": "Colado na máquina de bebidas, há algo como um mapa da loja. Está danificado em vários pontos, e mal se leem as letras."
+                }
+            ]
+        },
+        {
+            "key": "D-1203",
+            "texts": [
+                {
+                    "index": 0,
+                    "text": "O que são vocês, tá ouvindo?",
+                    "speaker": "Sous-chef"
+                },
+                {
+                    "index": 1,
+                    "text": "Ora, uma bonequinha que fala. Será que isso também é um daqueles tais Manequins?",
+                    "speaker": "Gregor"
+                },
+                {
+                    "index": 2,
+                    "text": "Eu não sou boneca, sou a Sous-chef, tá ouvindo?",
+                    "speaker": "Sous-chef"
+                },
+                {
+                    "index": 3,
+                    "text": "Sous-chef?",
+                    "speaker": "Pwie"
+                },
+                {
+                    "index": 4,
+                    "text": "Sous-chef…?",
+                    "speaker": "Gregor"
+                }
+            ]
+        },
+        {
+            "key": "D-1203B",
+            "texts": [
+                {
+                    "index": 0,
+                    "text": "…é tipo a subchefe da cozinha. Ou seja, a segunda entre os cozinheiros.",
+                    "speaker": "Gregor"
+                },
+                {
+                    "index": 1,
+                    "text": "Até que isso vicia. Quase perguntei uma coisa que eu já sabia.",
+                    "speaker": "Gregor"
+                }
+            ]
+        },
+        {
+            "key": "D-1203C",
+            "texts": [
+                {
+                    "index": 0,
+                    "text": "Estamos à procura do Casulo Dourado. É uma especialidade guardada no depósito de carnes de Boucher.",
+                    "speaker": "Meursault"
+                },
+                {
+                    "index": 1,
+                    "text": "Mas nada do que tem no depósito de carnes do Boucher tá à venda, tá ouvindo?",
+                    "speaker": "Sous-chef"
+                },
+                {
+                    "index": 2,
+                    "text": "Tudo tem que ser usado como ingrediente do refrigerante, tá ouvindo?",
+                    "speaker": "Sous-chef"
+                },
+                {
+                    "index": 3,
+                    "text": "Tsc. É que a gente também precisa muito disso… Não tem algum jeito?",
+                    "speaker": "Gregor"
+                },
+                {
+                    "index": 4,
+                    "text": "Hmmmm… Se tiver um ingrediente pra substituir, talvez ele troque, tá ouvindo?",
+                    "speaker": "Sous-chef"
+                },
+                {
+                    "index": 5,
+                    "text": "Vou ver se vocês servem de substitutos, tá ouvindo?",
+                    "speaker": "Sous-chef"
+                },
+                {
+                    "index": 6,
+                    "text": "<Hum…>",
+                    "speaker": "Dante"
+                }
+            ]
+        },
+        {
+            "key": "D-1203D",
+            "texts": [
+                {
+                    "index": 0,
+                    "text": "Hum… primeiro, você aí, sai pro lado, tá ouvindo? Cabeça de tinta de lula já entrou um monte, é a coisa mais comum do mundo, tá ouvindo?",
+                    "speaker": "Sous-chef"
+                },
+                {
+                    "index": 1,
+                    "text": "…….",
+                    "speaker": "Faust"
+                }
+            ]
+        },
+        {
+            "key": "D-1203E",
+            "texts": [
+                {
+                    "index": 0,
+                    "text": "Este ingrediente aqui parece duro demais, tá ouvindo?",
+                    "speaker": "Sous-chef"
+                },
+                {
+                    "index": 1,
+                    "text": "Hum.",
+                    "speaker": "Meursault"
+                }
+            ]
+        },
+        {
+            "key": "D-1203F",
+            "texts": [
+                {
+                    "index": 0,
+                    "text": "E este… é um ingrediente raro, mas já botamos um montão de tempo esticado, então não precisa, tá ouvindo?",
+                    "speaker": "Sous-chef"
+                }
+            ]
+        },
+        {
+            "key": "D-1203G",
+            "texts": [
+                {
+                    "index": 0,
+                    "text": "A Sous-chef deu voltas ao nosso redor, farejando, e pareceu parar diante de Gregor, mas… passou direto e começou a rondar Pwie."
+                },
+                {
+                    "index": 1,
+                    "text": "…O que foi?",
+                    "speaker": "Pwie"
+                },
+                {
+                    "index": 2,
+                    "text": "*snif snif*…",
+                    "speaker": "Sous-chef"
+                }
+            ]
+        },
+        {
+            "key": "D-1203H",
+            "texts": [
+                {
+                    "index": 0,
+                    "text": "*snif snif snif*…",
+                    "speaker": "Sous-chef"
+                },
+                {
+                    "index": 1,
+                    "text": "*fnnnf*…",
+                    "speaker": "Sous-chef"
+                }
+            ]
+        },
+        {
+            "key": "D-1203I",
+            "texts": [
+                {
+                    "index": 0,
+                    "text": "…Faz cócegas.",
+                    "speaker": "Pwie"
+                },
+                {
+                    "index": 1,
+                    "text": "…!",
+                    "speaker": "Sous-chef"
+                }
+            ]
+        },
+        {
+            "key": "D-1203J",
+            "texts": [
+                {
+                    "index": 0,
+                    "text": "Foi feito com uma ganância que não dá pra segurar, tá ouvindo? Isto é…",
+                    "speaker": "Sous-chef"
+                },
+                {
+                    "index": 1,
+                    "text": "<Será que ela quer… usar Pwie… como ingrediente?>",
+                    "speaker": "Dante"
+                },
+                {
+                    "index": 2,
+                    "text": "…….",
+                    "speaker": "Sous-chef"
+                }
+            ]
+        },
+        {
+            "key": "D-1203K",
+            "texts": [
+                {
+                    "index": 0,
+                    "text": "Minha nossa, isto é…",
+                    "speaker": "Sous-chef"
+                },
+                {
+                    "index": 1,
+                    "text": "Isto… é um ingrediente que não pode ser contribuído, tá ouvindo? Se um ingrediente destes entrar no nosso refrigerante… vai dar a maior confusão, tá ouvindo?",
+                    "speaker": "Sous-chef"
+                },
+                {
+                    "index": 2,
+                    "text": "…Por quê?",
+                    "speaker": "Pwie"
+                }
+            ]
+        },
+        {
+            "key": "D-1203L",
+            "texts": [
+                {
+                    "index": 0,
+                    "text": "Não pode virar ingrediente, tá ouvindo? Não pode ficar no subsolo, tá ouvindo?",
+                    "speaker": "Sous-chef"
+                },
+                {
+                    "index": 1,
+                    "text": "Deu confusão, tá ouvindo…? Vai dar a maior confusão, tá ouvindo…?! O que é que vocês vão fazer, tá ouvindo?!",
+                    "speaker": "Sous-chef"
+                }
+            ]
+        },
+        {
+            "key": "D-1203M",
+            "texts": [
+                {
+                    "index": 0,
+                    "text": "<Acho que ela quer nos atacar…>",
+                    "speaker": "Dante"
+                },
+                {
+                    "index": 1,
+                    "text": "Ei, acorda…",
+                    "speaker": "Gregor"
+                }
+            ]
+        },
+        {
+            "key": "D-1204",
+            "texts": [
+                {
+                    "index": 0,
+                    "text": "Para… para com isso, tá ouvindo?! Tá doendo, tá ouvindo?!",
+                    "speaker": "Sous-chef"
+                },
+                {
+                    "index": 1,
+                    "text": "Olha… você sabe, mas quem partiu pra cima primeiro foi você, não a gente.",
+                    "speaker": "Gregor"
+                },
+                {
+                    "index": 2,
+                    "text": "Mas… aquele ingrediente não pode se misturar em nada, tá ouvindo…?",
+                    "speaker": "Sous-chef"
+                },
+                {
+                    "index": 3,
+                    "text": "Nem precisa insistir tanto… Não temos a menor intenção de usar como ingrediente…",
+                    "speaker": "Gregor"
+                },
+                {
+                    "index": 4,
+                    "text": "…Retomando a conversa: em troca do Casulo Dourado, podemos contribuir com a Ruminação da Presa.",
+                    "speaker": "Meursault"
+                }
+            ]
+        },
+        {
+            "key": "D-1204B",
+            "texts": [
+                {
+                    "index": 0,
+                    "text": "…!",
+                    "speaker": "Sous-chef"
+                },
+                {
+                    "index": 1,
+                    "text": "Como é que um estrangeiro conhece esse nome, tá ouvindo?",
+                    "speaker": "Sous-chef"
+                },
+                {
+                    "index": 2,
+                    "text": "A Ruminação da Presa é o ingrediente… favorito do senhor Boucher.",
+                    "speaker": "Sous-chef"
+                },
+                {
+                    "index": 3,
+                    "text": "Eu sei. E nós a temos.",
+                    "speaker": "Meursault"
+                },
+                {
+                    "index": 4,
+                    "text": "…!",
+                    "speaker": "Sous-chef"
+                },
+                {
+                    "index": 5,
+                    "text": "*slurp*…",
+                    "speaker": "Sous-chef"
+                },
+                {
+                    "index": 6,
+                    "text": "Só de ouvir o nome já dá água na boca, tá ouvindo?",
+                    "speaker": "Sous-chef"
+                },
+                {
+                    "index": 7,
+                    "text": "Então vocês aí, venham comigo, tá ouvindo?!",
+                    "speaker": "Sous-chef"
+                },
+                {
+                    "index": 8,
+                    "text": "*arf*… *arf*… Fazia tempo… que eu não corria, tá ouvindo?",
+                    "speaker": "Sous-chef"
+                },
+                {
+                    "index": 9,
+                    "text": "Esperamos um pouco até que ela recuperasse o fôlego."
+                }
+            ]
+        },
+        {
+            "key": "D-1296",
+            "texts": [
+                {
+                    "index": 0,
+                    "text": "Quem são vocês, tá ouvindo?",
+                    "speaker": "Sous-chef"
+                },
+                {
+                    "index": 1,
+                    "text": "Já sei! Um rosto conhecido, um rosto querido, tá ouvindo?!",
+                    "speaker": "Sous-chef"
+                },
+                {
+                    "index": 2,
+                    "text": "O Boucher tá quase terminando o prato feito com a Ruminação da Presa, tá ouvindo?!",
+                    "speaker": "Sous-chef"
+                },
+                {
+                    "index": 3,
+                    "text": "Se vieram atraídos pelo cheiro, que pena, tá ouvindo? Não vou dar nem uma mordidinha pros estrangeiros, tá ouvindo?",
+                    "speaker": "Sous-chef"
+                },
+                {
+                    "index": 4,
+                    "text": "…Precisamos da Pele Dourada que está no seu depósito.",
+                    "speaker": "Meursault"
+                },
+                {
+                    "index": 5,
+                    "text": "Os assuntos dos estrangeiros já acabaram, não tô entendendo nada, tá ouvindo?! A Pele Dourada é ingrediente da próxima temporada, tá ouvindo?!",
+                    "speaker": "Sous-chef"
+                },
+                {
+                    "index": 6,
+                    "text": "A Sous-chef tem que provar a Ruminação da Presa, tá ouvindo?! Disseram que o sabor tá em outro nível, não se compara com o Refrigerante de Carne, tá ouvindo?!",
+                    "speaker": "Sous-chef"
+                },
+                {
+                    "index": 7,
+                    "text": "Dizendo isso, a Sous-chef ergueu a faca de cozinha bem alto."
+                }
+            ]
+        },
+        {
+            "key": "D-1285",
+            "texts": [
+                {
+                    "index": 0,
+                    "text": "Não vou entregar de jeito nenhum, tá ouvindo?!!",
+                    "speaker": "Sous-chef"
+                }
+            ]
+        },
+        {
+            "key": "D-1286",
+            "texts": [
+                {
+                    "index": 0,
+                    "text": "Ai, não pode bater, tá ouvindo?!",
+                    "speaker": "Sous-chef"
+                }
+            ]
+        },
+        {
+            "key": "D-1287",
+            "texts": [
+                {
+                    "index": 0,
+                    "text": "Dói, tá ouvindo?! Me deixa em paz, tá ouvindo?!",
+                    "speaker": "Sous-chef"
+                }
+            ]
+        },
+        {
+            "key": "D-1288",
+            "texts": [
+                {
+                    "index": 0,
+                    "text": "Por que vocês não param de me bater, tá ouvindo…?",
+                    "speaker": "Sous-chef"
+                },
+                {
+                    "index": 1,
+                    "text": "Vocês parecem querer alguma coisa, mas não falam o que é, tá ouvindo?!",
+                    "speaker": "Sous-chef"
+                }
+            ]
+        },
+        {
+            "key": "D-1295",
+            "texts": [
+                {
+                    "index": 0,
+                    "text": "Já têm tanta coisa… e ainda… Que estrangeiros malvados… tá ouvindo…?",
+                    "speaker": "Sous-chef"
+                },
+                {
+                    "index": 1,
+                    "text": "E olha que… eu tinha acabado… de ser promovida… tá… ouvindo…?",
+                    "speaker": "Sous-chef"
+                }
+            ]
+        },
+        {
+            "key": "D-1090",
+            "texts": [
+                {
+                    "index": 0,
+                    "text": "Agora não precisa mais sentir sede."
+                }
+            ]
+        },
+        {
+            "key": "D-1091",
+            "texts": [
+                {
+                    "index": 0,
+                    "text": "Numa loja onde não se sente fome nem sede… de que será que eles têm fome? E em que a fome deles difere da fome dos Rouge?"
+                }
+            ]
+        },
+        {
+            "key": "D-1095",
+            "texts": [
+                {
+                    "index": 0,
+                    "text": "Não vem nenhuma resposta."
+                }
+            ]
+        },
+        {
+            "key": "D-1096",
+            "texts": [
+                {
+                    "index": 0,
+                    "text": "Acho que não dá para saber se esse cheiro forte vem do mar ou do sangue."
+                }
+            ]
+        },
+        {
+            "key": "D-1097",
+            "texts": [
+                {
+                    "index": 0,
+                    "text": "O brilho dos olhos se apagou por completo."
+                }
+            ]
+        },
+        {
+            "key": "D-1098",
+            "texts": [
+                {
+                    "index": 0,
+                    "text": "Já não palpita mais; deve ter parado de respirar."
+                }
+            ]
+        },
+        {
+            "key": "D-1390",
+            "texts": [
+                {
+                    "index": 0,
+                    "text": "Ai! Isso dói, tá ouvindo?!",
+                    "speaker": "Sous-chef"
+                }
+            ]
+        },
+        {
+            "key": "D-1391",
+            "texts": [
+                {
+                    "index": 0,
+                    "text": "Para com isso, tá ouvindo?! Estrangeiros malvados!",
+                    "speaker": "Sous-chef"
+                }
+            ]
+        },
+        {
+            "key": "D-1216",
+            "texts": [
+                {
+                    "index": 0,
+                    "text": "Carne estragada. Pwie comeu, mas acho que nós não deveríamos."
+                }
+            ]
+        },
+        {
+            "key": "D-1263",
+            "texts": [
+                {
+                    "index": 0,
+                    "text": "Quase não se mexe. Parece que logo vai parar de respirar."
+                }
+            ]
+        },
+        {
+            "key": "D-1264",
+            "texts": [
+                {
+                    "index": 0,
+                    "text": "Os olhos e os tentáculos se contorcem violentamente."
+                }
+            ]
+        },
+        {
+            "key": "D-1265",
+            "texts": [
+                {
+                    "index": 0,
+                    "text": "Acho que encontrei a origem do cheiro de peixe."
+                }
+            ]
+        },
+        {
+            "key": "D-1266",
+            "texts": [
+                {
+                    "index": 0,
+                    "text": "O olho se move de um lado para o outro."
+                }
+            ]
+        },
+        {
+            "key": "D-1267",
+            "texts": [
+                {
+                    "index": 0,
+                    "text": "Os olhos de Pwie se movem de um lado para o outro."
+                },
+                {
+                    "index": 1,
+                    "text": "…….",
+                    "speaker": "Pwie"
+                },
+                {
+                    "index": 2,
+                    "text": "Parecendo interessar-se por algo que se debate dentro do tanque, Pwie o cutuca com o dedo."
+                },
+                {
+                    "index": 3,
+                    "text": "Quiiii…",
+                    "speaker": "???"
+                },
+                {
+                    "index": 4,
+                    "text": "Cutuca. Cutuca. Cutuca… Acho que agora foi bem no olho…"
+                },
+                {
+                    "index": 5,
+                    "text": "<i>QUIEEEEEEEEEE!</i>",
+                    "speaker": "???"
+                },
+                {
+                    "index": 6,
+                    "text": "<…Meursault, faça Pwie parar, por favor.>",
+                    "speaker": "Dante"
+                },
+                {
+                    "index": 7,
+                    "text": "Meursault ergueu Pwie e o pôs no chão um pouco mais longe."
+                },
+                {
+                    "index": 8,
+                    "text": "<Parece ser um tanque… Será que é de comer?>",
+                    "speaker": "Dante"
+                },
+                {
+                    "index": 9,
+                    "text": "…Sim. Parece ser um dos ingredientes vendidos na Praça de Alimentação.",
+                    "speaker": "Meursault"
+                },
+                {
+                    "index": 10,
+                    "text": "…Então a gente não vai ter que comprar? É que Pwie encostou a mão.",
+                    "speaker": "Gregor"
+                },
+                {
+                    "index": 11,
+                    "text": "Considerando os anúncios que ouvimos na loja, esse tipo de contato deve estar dentro do permitido.",
+                    "speaker": "Faust"
+                },
+                {
+                    "index": 12,
+                    "text": "<Mas isto… não é uma larva? É sutil, mas parece com a que tiraram do depósito daquela vez.>",
+                    "speaker": "Dante"
+                },
+                {
+                    "index": 13,
+                    "text": "É um embuste. Costuraram couro e pedaços de carne para que se parecesse com uma larva.",
+                    "speaker": "Meursault"
+                },
+                {
+                    "index": 14,
+                    "text": "Fala sério… Enganam até com isso?",
+                    "speaker": "Gregor"
+                }
+            ]
+        },
+        {
+            "key": "D-1268",
+            "texts": [
+                {
+                    "index": 0,
+                    "text": "Dentro do tanque, algo no fundo vai sendo esmagado e achatado.\nO que estava por cima também logo é esmagado por algo novo e, por sua vez, se achata."
+                }
+            ]
+        },
+        {
+            "key": "D-1269",
+            "texts": [
+                {
+                    "index": 0,
+                    "text": "Às vezes se contraem e batem na parede do tanque, mas logo se aquietam."
+                }
+            ]
+        },
+        {
+            "key": "D-1270",
+            "texts": [
+                {
+                    "index": 0,
+                    "text": "…Parece que dói.",
+                    "speaker": "Pwie"
+                },
+                {
+                    "index": 1,
+                    "text": "Pwie apontou para o fundo do tanque."
+                },
+                {
+                    "index": 2,
+                    "text": "Algo ressequido vai sendo achatado aos poucos pelo peso."
+                },
+                {
+                    "index": 3,
+                    "text": "Eita, é meio ruim de ver mesmo. Quer que a gente tire?",
+                    "speaker": "Gregor"
+                },
+                {
+                    "index": 4,
+                    "text": "Mas… aí os que estão em cima vão sentir dor…",
+                    "speaker": "Pwie"
+                },
+                {
+                    "index": 5,
+                    "text": "Tem razão, hein… Então a gente tira todos? Não sei se pode, mas…",
+                    "speaker": "Gregor"
+                },
+                {
+                    "index": 6,
+                    "text": "…Já é tarde.",
+                    "speaker": "Faust"
+                },
+                {
+                    "index": 7,
+                    "text": "Como Faust disse, aquilo que vinha sendo achatado foi esmagado por completo, com um som desagradável."
+                },
+                {
+                    "index": 8,
+                    "text": "…Quando morre, não dói. Mas… eu não gosto disso.",
+                    "speaker": "Pwie"
+                },
+                {
+                    "index": 9,
+                    "text": "Porque a morte é o fim.",
+                    "speaker": "Meursault"
+                },
+                {
+                    "index": 10,
+                    "text": "…A morte é o fim? Mas… mesmo morrendo, dá pra começar de novo.",
+                    "speaker": "Pwie"
+                },
+                {
+                    "index": 11,
+                    "text": "Não é diferente de um fim. Pois a existência que recomeça não terá continuidade com a anterior.",
+                    "speaker": "Meursault"
+                },
+                {
+                    "index": 12,
+                    "text": "…….",
+                    "speaker": "Pwie"
+                },
+                {
+                    "index": 13,
+                    "text": "Pwie ficou pensando, olhando para outro ser que era esmagado dentro do tanque."
+                }
+            ]
+        },
+        {
+            "key": "D-1271",
+            "texts": [
+                {
+                    "index": 0,
+                    "text": "Parece que recolhem o que cai aqui e põem no tanque."
+                }
+            ]
+        },
+        {
+            "key": "D-1272",
+            "texts": [
+                {
+                    "index": 0,
+                    "text": "Parece abandonado há muito tempo."
+                }
+            ]
+        },
+        {
+            "key": "D-1273",
+            "texts": [
+                {
+                    "index": 0,
+                    "text": "…Se cavarmos o chão, será que aparece o barco?"
+                }
+            ]
+        },
+        {
+            "key": "D-1274",
+            "texts": [
+                {
+                    "index": 0,
+                    "text": "Está enterrado tão fundo que só daria para ver o casco escavando com equipamento."
+                }
+            ]
+        },
+        {
+            "key": "D-1275",
+            "texts": [
+                {
+                    "index": 0,
+                    "text": "Cavei um pouco embaixo, mas não vejo o casco."
+                }
+            ]
+        },
+        {
+            "key": "D-1276",
+            "texts": [
+                {
+                    "index": 0,
+                    "text": "Algo como fios negros gruda nas pernas. Não molha."
+                }
+            ]
+        },
+        {
+            "key": "D-1277",
+            "texts": [
+                {
+                    "index": 0,
+                    "text": "Está velho demais para proteger do sol ou da chuva."
+                }
+            ]
+        },
+        {
+            "key": "D-1278",
+            "texts": [
+                {
+                    "index": 0,
+                    "text": "Lembro da praia da U Corp., da paisagem que se via além do muro."
+                }
+            ]
+        },
+        {
+            "key": "D-1279",
+            "texts": [
+                {
+                    "index": 0,
+                    "text": "Meursault tentou empurrar para cima, mas não abre, como se já tivesse sido fixado fechado."
+                }
+            ]
+        },
+        {
+            "key": "D-1280",
+            "texts": [
+                {
+                    "index": 0,
+                    "text": "Fico de pé à sombra."
+                },
+                {
+                    "index": 1,
+                    "text": "Sopra a brisa do mar."
+                },
+                {
+                    "index": 2,
+                    "text": "Pela primeira vez desde que entramos na loja, tivemos um breve descanso."
+                },
+                {
+                    "index": 3,
+                    "text": "A paisagem não tem nada a ver com uma praia de verdade, mas…"
+                },
+                {
+                    "index": 4,
+                    "text": "por um momento, foi como se estivéssemos numa."
+                }
+            ]
+        },
+        {
+            "key": "D-1281",
+            "texts": [
+                {
+                    "index": 0,
+                    "text": "O que será que vive aqui dentro?"
+                },
+                {
+                    "index": 1,
+                    "text": "Placas de aviso de ar sinistro estão firmemente pregadas."
+                }
+            ]
+        },
+        {
+            "key": "D-1217",
+            "texts": [
+                {
+                    "index": 0,
+                    "text": "No fim do beco escuro, há algumas larvas mortas escondidas."
+                }
+            ]
+        },
+        {
+            "key": "D-1219",
+            "texts": [
+                {
+                    "index": 0,
+                    "text": "…Ao contrário da outra vez, parece que os Le Néant estão aos poucos mostrando a cara."
+                }
+            ]
+        },
+        {
+            "key": "D-1294D",
+            "texts": [
+                {
+                    "index": 0,
+                    "text": "<O banheiro…?>",
+                    "speaker": "Dante"
+                },
+                {
+                    "index": 1,
+                    "text": "<M-Meursault. Você se lembra… do que aconteceu?>",
+                    "speaker": "Dante"
+                },
+                {
+                    "index": 2,
+                    "text": "Logo após o corte… minha visão escureceu… e em seguida voltamos ao banheiro.",
+                    "speaker": "Meursault"
+                },
+                {
+                    "index": 3,
+                    "text": "<…Então não era mesmo para mexer no braço do Gregor.>",
+                    "speaker": "Dante"
+                }
+            ]
+        },
+        {
+            "key": "D-1220",
+            "texts": [
+                {
+                    "index": 0,
+                    "text": "Numa loja onde não se sente fome nem sede… de que será que eles têm fome? E em que a fome deles difere da fome dos Rouge?"
+                }
+            ]
+        },
+        {
+            "key": "D-1237",
+            "texts": [
+                {
+                    "index": 0,
+                    "text": "O senhor Boucher tá aqui, tá ouvindo?! *slurp*…",
+                    "speaker": "Sous-chef"
+                },
+                {
+                    "index": 1,
+                    "text": "Disse a Sous-chef, limpando a baba."
+                }
+            ]
+        },
+        {
+            "key": "D-1238",
+            "texts": [
+                {
+                    "index": 0,
+                    "text": "É só passar pelo mercado de peixes que já se chega na praia, tá ouvindo?! Tragam a larva rapidinho, rapidinho, tá ouvindo?!",
+                    "speaker": "Sous-chef"
+                }
+            ]
+        },
+        {
+            "key": "DDS601",
+            "texts": [
+                {
+                    "index": 0,
+                    "text": "Puxa vida… quase ficamos iguaizinhos àquelas carnes penduradas.",
+                    "speaker": "Gregor"
+                },
+                {
+                    "index": 1,
+                    "text": "<O Meursault… ficou igualzinho, sim…>",
+                    "speaker": "Dante"
+                },
+                {
+                    "index": 2,
+                    "text": "<O jeito de arremessar muda… conforme a aparência deles, então vamos prestar atenção para desviar.>",
+                    "speaker": "Dante"
+                }
+            ]
+        },
+        {
+            "key": "DDS602",
+            "texts": [
+                {
+                    "index": 0,
+                    "text": "O contato nos transporta imediatamente para o Sombrio.",
+                    "speaker": "Faust"
+                },
+                {
+                    "index": 1,
+                    "text": "<Pois é. Por isso achei que seria mais rápido voltar para a Fonte e desisti, mas…>",
+                    "speaker": "Dante"
+                },
+                {
+                    "index": 2,
+                    "text": "<Hum… por ora, vamos sair de novo.>",
+                    "speaker": "Dante"
+                },
+                {
+                    "index": 3,
+                    "text": "Sim.",
+                    "speaker": "Meursault"
+                }
+            ]
+        },
+        {
+            "key": "DDS603",
+            "texts": [
+                {
+                    "index": 0,
+                    "text": "Hã. Puxou briga dizendo que Pwie era perigo e não sei o quê…",
+                    "speaker": "Gregor"
+                },
+                {
+                    "index": 1,
+                    "text": "e no fim o braço que ela levou foi o do Meursault.",
+                    "speaker": "Gregor"
+                },
+                {
+                    "index": 2,
+                    "text": "A habilidade de desossa fez jus ao título de Sous-chef.",
+                    "speaker": "Meursault"
+                },
+                {
+                    "index": 3,
+                    "text": "<Bom… é só pressionar até ela ficar com medo, que aí não vai mais nos atacar…>",
+                    "speaker": "Dante"
+                },
+                {
+                    "index": 4,
+                    "text": "<Vamos voltar para a Praça de Alimentação.>",
+                    "speaker": "Dante"
+                }
+            ]
+        },
+        {
+            "key": "SO-8000",
+            "texts": [
+                {
+                    "index": 0,
+                    "text": "Carne estragada."
+                }
+            ]
+        },
+        {
+            "key": "SO-1500",
+            "texts": [
+                {
+                    "index": 0,
+                    "text": "Escorre gordura de uma fresta na parede. Olhando bem, há uma larva podre pendurada, encravada na parede."
+                },
+                {
+                    "index": 1,
+                    "text": "Será que alguém a deixou para trás enquanto atravessava a parede?"
+                }
+            ]
+        },
+        {
+            "key": "SO-1810",
+            "texts": [
+                {
+                    "index": 0,
+                    "text": "Um espaço escuro e vazio. Não há motivo para entrar."
+                }
+            ]
+        },
+        {
+            "key": "SO-1064_C2",
+            "texts": [
+                {
+                    "index": 0,
+                    "text": "Uma mesa muito branca. Sobre ela, há diversas carnes e couros."
+                }
+            ]
+        },
+        {
+            "key": "SO-1044_C2",
+            "texts": [
+                {
+                    "index": 0,
+                    "text": "Uma porta bloqueada. Aproximando o ouvido, escutam-se vários ruídos: alguém falando, passos e mais."
+                }
+            ]
+        },
+        {
+            "key": "SO-1808",
+            "texts": [
+                {
+                    "index": 0,
+                    "text": "Dentro do tanque, algo no fundo vai sendo esmagado e achatado.\nO que estava por cima também logo é esmagado por algo novo e, por sua vez, se achata."
+                }
+            ]
+        }
+    ]
+}

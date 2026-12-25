@@ -1,0 +1,132 @@
+﻿{
+    "dataList": [
+        {
+            "key": "Q4001",
+            "title": "Ir ao 4º andar",
+            "description": "Vamos subir ao 4º andar com o Certificado de Avaliação que os Noir nos deram. Dizem que, com ele, os Noir vão nos receber com todas as honras, então talvez fique mais fácil circular pelo Grand Magasin.\n\nAgora, vamos ao 4º andar.",
+            "steps": [
+                {
+                    "index": 0,
+                    "goalDescription1": "Pegar a escada rolante para o 4º andar"
+                }
+            ]
+        },
+        {
+            "key": "Q4002",
+            "title": "Explorar o 4º andar",
+            "description": "Chegamos ao 4º andar. Que lojas haverá por aqui? Por ora, vamos para a direita e explorar o 4º andar.",
+            "steps": [
+                {
+                    "index": 0,
+                    "goalDescription1": "Explorar o 4º andar"
+                }
+            ]
+        },
+        {
+            "key": "Q4003",
+            "title": "Explorar o 4º andar 2",
+            "description": "A Uma-Perna, funcionária do Pavilhão de Calçados Le Noir, nos falou de uma arma capaz de rasgar qualquer tecido.\nPor ora, vamos sair do Pavilhão de Calçados Le Noir e explorar o resto do 4º andar.",
+            "steps": [
+                {
+                    "index": 0,
+                    "goalDescription1": "Terminar a conversa com a Uma-Perna"
+                },
+                {
+                    "index": 1,
+                    "goalDescription1": "Explorar o 4º andar",
+                    "goalDescription2": "Conversar com a Luminária Curvada"
+                }
+            ]
+        },
+        {
+            "key": "Q4004",
+            "title": "Encontrar o dono do Pavilhão de Móveis",
+            "description": "Chegamos a um lugar chamado Pavilhão de Móveis.\nA Luminária Curvada nos pediu para trazer uma roupa que combine com ela. Vamos conhecer o dono do Pavilhão de Móveis.",
+            "steps": [
+                {
+                    "index": 0,
+                    "goalDescription1": "Falar com o dono do Pavilhão de Móveis"
+                }
+            ]
+        },
+        {
+            "key": "Q4005",
+            "title": "Levar a roupa nova à Luminária Curvada",
+            "description": "O dono do Pavilhão de Móveis, o \"Armário Feliz\", nos mostra, sem dizer nada, os objetos pendurados em seu corpo. Tiramos dele uma roupa adequada. Vamos levá-la à Luminária Curvada.",
+            "steps": [
+                {
+                    "index": 0,
+                    "goalDescription1": "Levar a roupa nova à Luminária Curvada"
+                }
+            ]
+        },
+        {
+            "key": "Q4006",
+            "title": "Tirar roupas do Armário Feliz",
+            "description": "Ao verem que levamos uma roupa à Luminária Curvada, os outros móveis começaram a reclamar. Vamos voltar ao Armário Feliz e pegar roupas para os móveis.",
+            "steps": [
+                {
+                    "index": 0,
+                    "goalDescription1": "Tirar roupas do Armário Feliz"
+                }
+            ]
+        },
+        {
+            "key": "Q4007",
+            "title": "Entregar as roupas aos móveis",
+            "description": "Tiramos algumas roupas do Armário Feliz. Agora vamos entregar uma a cada móvel.",
+            "steps": [
+                {
+                    "index": 0,
+                    "goalDescription1": "Entregar a roupa ao Cabideiro de Ossos",
+                    "goalDescription2": "Entregar a roupa à Cama de Couro Sossegada",
+                    "goalDescription3": "Entregar a roupa à Cortina de Couro Taxidermizada",
+                    "goalDescription4": "Entregar a roupa à Banqueta de Almofada Vermelha",
+                    "goalDescription5": "Entregar a roupa ao Sofá de Pele",
+                    "goalDescription6": "Entregar a roupa às Luminárias Gêmeas"
+                }
+            ]
+        },
+        {
+            "key": "Q4008",
+            "title": "Voltar ao Armário Feliz",
+            "description": "Entregamos as roupas a todos os outros móveis. Agora vamos voltar ao Armário Feliz.",
+            "steps": [
+                {
+                    "index": 0,
+                    "goalDescription1": "Voltar ao Armário Feliz"
+                },
+                {
+                    "index": 1,
+                    "goalDescription1": "Assistir ao ataque dos móveis"
+                }
+            ]
+        },
+        {
+            "key": "Q4013",
+            "title": "Falar com a Luminária Curvada",
+            "description": "O Armário Feliz, de quem arrancaram até o coração, já não se mexe mais. Antes de sair do Pavilhão de Móveis, vamos falar de novo com a Luminária Curvada.",
+            "steps": [
+                {
+                    "index": 0,
+                    "goalDescription1": "Falar com a Luminária Curvada"
+                }
+            ]
+        },
+        {
+            "key": "Q4009",
+            "title": "Ir ao subsolo",
+            "description": "Segundo a receita que conseguimos, é preciso obter o Novelo Dourado a partir do Casulo Dourado. Dizem que o Casulo Dourado pode ser encontrado no Subsolo 1.\n\nVamos conseguir o Casulo Dourado no Subsolo 1 e depois ir ao Subsolo 2.",
+            "steps": [
+                {
+                    "index": 0,
+                    "goalDescription1": "Pegar a escada rolante para o Subsolo 1"
+                },
+                {
+                    "index": 1,
+                    "goalDescription1": "Explorar o Subsolo 1"
+                }
+            ]
+        }
+    ]
+}

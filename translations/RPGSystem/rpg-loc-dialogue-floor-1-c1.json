@@ -1,0 +1,127 @@
+﻿{
+    "dataList": [
+        {
+            "key": "D1101_C1",
+            "texts": [
+                {
+                    "index": 0,
+                    "text": "Não há necessidade de voltar para cá."
+                }
+            ]
+        },
+        {
+            "key": "D1090",
+            "texts": [
+                {
+                    "index": 0,
+                    "text": "Dante? Está procurando alguma coisa? O Meursault a gente pode ir procurando com calma…",
+                    "speaker": "Ishmael"
+                },
+                {
+                    "index": 1,
+                    "text": "<Aqui… daqui a pouco vão cair os cadáveres…>",
+                    "speaker": "Dante"
+                },
+                {
+                    "index": 2,
+                    "text": "O que foi? O que…",
+                    "speaker": "Rodion"
+                }
+            ]
+        },
+        {
+            "key": "D1091",
+            "texts": [
+                {
+                    "index": 0,
+                    "text": "O que foi que caiu agora?!",
+                    "speaker": "Rodion"
+                },
+                {
+                    "index": 1,
+                    "text": "Uma coisa enorme, lá de cima…",
+                    "speaker": "Gregor"
+                },
+                {
+                    "index": 2,
+                    "text": "…despencou.",
+                    "speaker": "Yi Sang"
+                },
+                {
+                    "index": 3,
+                    "text": "…….",
+                    "speaker": "Faust"
+                },
+                {
+                    "index": 4,
+                    "text": "Parece ser um amontoado do que se presume serem… pessoas, mas não é possível distinguir as formas. Os danos são extensos demais.",
+                    "speaker": "Faust"
+                }
+            ]
+        },
+        {
+            "key": "D1092",
+            "texts": [
+                {
+                    "index": 0,
+                    "text": "Caiu um dos grandes. Desta vez dá pra garimpar bastante coisa que presta. Tomara que sejam clientes que gastaram muitos olhos.",
+                    "speaker": "Cliente Desesperado"
+                }
+            ]
+        },
+        {
+            "key": "D1093",
+            "texts": [
+                {
+                    "index": 0,
+                    "text": "Maldição, não me sobra nenhum frasco vazio, e você pegou 3 emprestados comigo na temporada passada. Quando vai devolver?",
+                    "speaker": "Cliente Necessitado"
+                },
+                {
+                    "index": 1,
+                    "text": "Cai fora. Esse lançamento é todo… todo meu!",
+                    "speaker": "Cliente Ansioso"
+                }
+            ]
+        },
+        {
+            "key": "D1019",
+            "texts": [
+                {
+                    "index": 0,
+                    "text": "<E agora a Kromer vem falar com a gente.>",
+                    "speaker": "Dante"
+                }
+            ]
+        },
+        {
+            "key": "D1011",
+            "texts": [
+                {
+                    "index": 0,
+                    "text": "Uau!",
+                    "speaker": "Kromer"
+                }
+            ]
+        },
+        {
+            "key": "D10111",
+            "texts": [
+                {
+                    "index": 0,
+                    "text": "Pela terceira vez, vejo aquela mulher caminhar em nossa direção."
+                }
+            ]
+        },
+        {
+            "key": "D1013",
+            "texts": [
+                {
+                    "index": 0,
+                    "text": "Que foi? Resolveu me mostrar onde fica o banheiro?",
+                    "speaker": "Kromer"
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,118 @@
+﻿{
+    "dataList": [
+        {
+            "key": "Q-1000",
+            "title": "Ir ao Subsolo 1",
+            "description": "Disseram que nos falta virtude para entrar no 5º andar. Pwie disse que precisa vestir uma mortalha feita de Pele Dourada e que, no subsolo, há alguém que trabalha o couro. Vamos descer ao subsolo.",
+            "steps": [
+                {
+                    "index": 0,
+                    "goalDescription1": "Ir ao Subsolo 1"
+                }
+            ]
+        },
+        {
+            "key": "Q-1001",
+            "title": "Encontrar a Ruminação da Presa",
+            "description": "Para conseguir o Casulo Dourado, precisávamos encontrar a Ruminação da Presa e entregá-la a Boucher, o Gerente do Subsolo 1. Vamos achar logo a Ruminação da Presa, que deve estar por aqui.",
+            "steps": [
+                {
+                    "index": 0,
+                    "goalDescription1": "Encontrar a Ruminação da Presa"
+                }
+            ]
+        },
+        {
+            "key": "Q-1002",
+            "title": "Subjugar a Sous-chef",
+            "description": "Chegamos à Praça de Alimentação com a Ruminação da Presa. A Sous-chef, que farejava Pwie, de repente nos atacou.\n\nAntes de mais nada, vamos subjugar a Sous-chef.",
+            "steps": [
+                {
+                    "index": 0,
+                    "goalDescription1": "Subjugar a Sous-chef"
+                }
+            ]
+        },
+        {
+            "key": "Q-1003",
+            "title": "Falar com o Gerente do Subsolo 1",
+            "description": "A Sous-chef, que farejava Pwie, de repente nos atacou. Ao saber que tínhamos a Ruminação da Presa, ela se acalmou e nos levou até Boucher, o Gerente do Subsolo 1.\n\nVamos falar com Boucher.",
+            "steps": [
+                {
+                    "index": 0,
+                    "goalDescription1": "Falar com o Gerente do Subsolo 1"
+                },
+                {
+                    "index": 1,
+                    "goalDescription1": "Entregar a Ruminação da Presa ao Gerente do Subsolo 1"
+                }
+            ]
+        },
+        {
+            "key": "Q-1004",
+            "title": "Ir à praia",
+            "description": "Branca de susto, a Sous-chef disse que a larva do depósito fugiu. Ela deve estar na praia, que fica logo depois do Mercado de Peixes. Sem alternativa, decidimos ir à praia procurar uma larva viva.",
+            "steps": [
+                {
+                    "index": 0,
+                    "goalDescription1": "Ir à praia"
+                }
+            ]
+        },
+        {
+            "key": "Q-1005",
+            "title": "Investigar a larva que se mexe",
+            "description": "Chegamos à praia. O lugar está cheio de larvas a ponto de submergir no mar. Mas, entre elas, vejo uma que se mexe. Vamos chegar mais perto.",
+            "steps": [
+                {
+                    "index": 0,
+                    "goalDescription1": "Investigar a larva que se mexe"
+                }
+            ]
+        },
+        {
+            "key": "Q-1008",
+            "title": "Voltar à Sous-chef",
+            "description": "Encontramos uma larva que mal respira. Agora vamos voltar à Praça de Alimentação e entregá-la à Sous-chef.",
+            "steps": [
+                {
+                    "index": 0,
+                    "goalDescription1": "Voltar à Sous-chef"
+                }
+            ]
+        },
+        {
+            "key": "Q-1009",
+            "title": "Ir ao Hall das Escadas Rolantes",
+            "description": "Como da última vez, foi feito o Casulo Dourado… não, Remexinho. Agora vamos ao Hall das Escadas Rolantes, aquele cheio delas.",
+            "steps": [
+                {
+                    "index": 0,
+                    "goalDescription1": "Ir ao Hall das Escadas Rolantes"
+                }
+            ]
+        },
+        {
+            "key": "Q-1010",
+            "title": "Escolher uma escada rolante",
+            "description": "Dissemos a Pwie que escolhesse a escada rolante de que gostasse. Vamos definir a escada rolante que Pwie escolheu.",
+            "steps": [
+                {
+                    "index": 0,
+                    "goalDescription1": "Escolher uma escada rolante"
+                }
+            ]
+        },
+        {
+            "key": "Q-1011",
+            "title": "Ir à escada rolante do Subsolo 2",
+            "description": "Vamos descer pela escada rolante do Subsolo 2.",
+            "steps": [
+                {
+                    "index": 0,
+                    "goalDescription1": "Ir à escada rolante do Subsolo 2"
+                }
+            ]
+        }
+    ]
+}

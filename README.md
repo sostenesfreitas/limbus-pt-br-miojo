@@ -26,13 +26,13 @@ O Médio vai saber. **O Médio sempre sabe.**
 
 ## 📦 O que tem no pacote
 
-- **A HISTÓRIA** (`StoryData/`): **Canto X (parte 1, update de 17/09)** — o julgamento
+- **A HISTÓRIA** (`StoryData/`): **Canto X completo (partes 1, 2 e 3)** — o julgamento
   do Meursault e o Grand Magasin Sisyphe —, Cantos VII, VIII e IX completos — **incluindo a
   masmorra do Canto VIII** (a 2ª seleção do Patriarca: 26 cenas, nós, áreas e artefatos) —, Arco E inteiro,
   Intervallos — incluindo **o Intervallo do Kim do Chapéu de Bambu** (update de 10–11/06),
   com as histórias das Identidades novas (Hong Lu S Corp., Ishmael LCD, Meursault).
-- **Canto X inteiro, não só a história**: exploração do Grand Magasin (itens, diálogos e
-  interface do modo de exploração), palavras-chave de combate, buffs, skills e passivas de
+- **Canto X inteiro, não só a história**: exploração do Grand Magasin (a parte dos
+  chibis: diálogos de todos os andares e rotas, missões, itens e interface), palavras-chave de combate, buffs, skills e passivas de
   inimigos e Anormalidades, balões de fala, dicas de batalha, nomes de fase e de inimigos.
 - **Combate e eventos do conteúdo recente**: skills, buffs, presentes E.G.O da
   Masmorra Espelhada, announcer do Kim & Aeng-du, vozes, letras de BGM, anotações do
@@ -71,6 +71,7 @@ translations/          A tradução pronta (espelha o conteúdo de Miojo-PTBR/)
 scripts/
   GLOSSARY.md          Glossário de termos da tradução
   CANTO-X-BRIEF.md     Brief de tradução do Canto X (história) + CANTO-X-COMBAT.md (combate/UI)
+  CANTO-X-P2-BRIEF.md  Partes 2 e 3 + exploração (termos e nomes fixados)
   INTERVALLO-BRIEF.md  Brief de tradução do Intervallo do Kim
   story/<ID>.json      Fonte PT de cada arquivo de história  → node scripts/build-story.mjs <ID>
   data/<nome>.json     Fonte PT dos demais arquivos (overlay) → node scripts/build-file.mjs <nome>

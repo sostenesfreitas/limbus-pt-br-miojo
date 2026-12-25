@@ -1,0 +1,18 @@
+{"dataList":[
+{"id":"rpg_suicidebox_reset_button_text","content":"Liquidação\n(Reiniciar)"},
+{"id":"rpg_suicidebox_reset_confirm_desc","content":"Deseja iniciar a Liquidação?\n\nAo confirmar, o registro da rodada atual será reiniciado e não poderá ser recuperado.\n※ Os itens não obtidos durante a rodada\npoderão ser obtidos nas próximas.\n※ É possível obter todos os itens mesmo sem fazer a Liquidação."},
+{"id":"rpg_suicidebox_hardreset_button_text","content":"Fechar as Portas\n(Reinício Total)"},
+{"id":"rpg_suicidebox_hardreset_confirm_desc","content":"Deseja fechar as portas?\n\nAo confirmar, o registro de todas as rodadas será reiniciado e não poderá ser recuperado."},
+{"id":"rpg_suicidebox_main_screen_desc_default","content":"Tirar a própria vida\nnão é diferente de confessar que não se compreendeu a vida.\nEntão com o que você vai tirar a sua, para dedicá-la à vida?"},
+{"id":"rpg_suicidebox_coming_soon","content":"Atualização prevista para {1}/{0} (KST)"},
+{"id":"rpg_suicidebox_intro_ab_1","content":"O momento que só acontece uma vez na vida, ainda mais vívido.\nAgradecemos por utilizar, hoje também, a nossa Máquina Automática de Suicídio."},
+{"id":"rpg_suicidebox_intro_ab_2","content":"Este modelo é uma instalação de experiência coletiva, para uso conjunto de várias pessoas, como famílias, amigos e casais."},
+{"id":"rpg_suicidebox_intro_ab_3","content":"Algumas experiências de suicídio, como naufrágio no Grande Lago, colisão de trens, overdose, queda de raio e hipotermia, não estão disponíveis.\nClientes que desejam experiências mais variadas devem utilizar a Máquina Automática de Suicídio individual."},
+{"id":"rpg_suicidebox_intro_ab_4","content":"Terror e emoção de arrepiar, sem compromisso.\nAperte um dos botões abaixo e experimente uma morte especial."},
+{"id":"rpg_suicidebox_pressed_dialog_ab","content":"Gestantes, idosos, usuários de medicamentos ou drogas e pessoas com doenças cardiovasculares devem ter cautela ao utilizar.\nEm caso de acidente por uso excessivo, toda a responsabilidade é do próprio usuário."},
+{"id":"rpg_suicidebox_pressed_dialog_c","content":"Inúmeras coisas vêm apertar você. Para que não doa, mesmo sem poder se mover."},
+{"id":"rpg_suicidebox_enter_notice_condition_b","content":"- Identidade: Sincronização Nível 4"},
+{"id":"rpg_suicidebox_enter_notice_question_b","content":"Deseja utilizar a Máquina Automática de Suicídio?"},
+{"id":"rpg_suicidebox_enter_notice_condition_c","content":"- Identidade: Sincronização Nível 4"},
+{"id":"rpg_suicidebox_enter_notice_question_c","content":"Deseja utilizar a Máquina Automática de Suicídio?"}
+]}

@@ -1,0 +1,437 @@
+﻿{
+    "dataList": [
+        {
+            "id": "GoldenHideWarderFirstPhase",
+            "name": "Batimento",
+            "desc": "- Início de Turno: Um Pecador aleatório recebe este efeito\n- Poder de Embate +1 e recebe -25% de dano\n- Fim de Turno: Este efeito expira",
+            "summary": "Aumenta o Poder de Embate e reduz o dano recebido",
+            "flavor": "O poder da vida. A vontade de mudança e nascimento."
+        },
+        {
+            "id": "GoldenFabricWarderFirstPhase",
+            "name": "Imobilidade",
+            "desc": "- Início de Turno: Um Pecador aleatório recebe este efeito\n- Poder Final +1 e causa +15% de dano\n- Fim de Turno: Este efeito expira",
+            "summary": "Aumenta o Poder Final e o dano causado",
+            "flavor": "O poder da morte. O impulso de preservação e imobilidade."
+        },
+        {
+            "id": "MeursaultBuffWarderFirstPhase",
+            "name": "O Estrangeiro",
+            "desc": "- Se houver 1 ou mais outros aliados vivos neste Encontro, o PV de Meursault não cai abaixo de 1\n- Em Embates contra o Carcereiro:\n · Poder de Embate +1\n · Causa +(porcentagem de PV perdido em si / 2)% de dano (máx. 20%)\n · Vitória no Embate: Recebe 1 Recurso de E.G.O de cada uma das 2 Afinidades em menor quantidade\n- Ao sofrer dano que o Atordoaria, não fica Atordoado e remove o limiar de Atordoamento correspondente; depois, recebe 1 de Aumento de Poder Ofensivo no próximo turno (sem limite de vezes por Encontro)\n- Não pode Recuar",
+            "summary": "Aumenta o Poder de Embate e o dano em Embates contra o Carcereiro\nNão fica Atordoado e não morre enquanto houver outros aliados vivos",
+            "flavor": "Tanto na loja de departamentos quanto na Cidade, eu era um estranho, um corpo estranho?"
+        },
+        {
+            "id": "UnstableConnection",
+            "name": "Manifestação Instável",
+            "desc": "- Acúmulo Máx.: 2\n- Início de Turno: Recebe (Acúmulo x 4) de Queda de Poder de Embate e de Frágil\n- Fim de Turno: Recupera ((45 - PS atuais) / 2) de PS (arredondado para baixo) e perde 1 Acúmulo",
+            "summary": "Recebe Queda de Poder de Embate e Frágil no Início de Turno\nRecupera PS no Fim de Turno",
+            "flavor": "\"Aff. Logo agora a conexão…\""
+        },
+        {
+            "id": "Dominion",
+            "name": "Preservação do Sistema Sisyphe",
+            "desc": "- Acúmulo Máx.: 25\n- Causa +(Acúmulo)% de dano (máx. 25%)\n- Recebe -(Acúmulo)% de dano (máx. 25%)",
+            "summary": "Aumenta o dano causado e reduz o dano recebido",
+            "flavor": "\"Será que é porque vocês vieram de outro Distrito? Não sei como não entendem. Se a Torre Sisyphe cair, aqueles tais de Malleus Maleficarum ou sei lá o quê vão… haa.\"\n\n\"Estrangeiro é tudo igual mesmo. Não querem saber da situação da N Corp. nem de como anda o mundo. Aff… Deixa, deixa pra lá. Vamos ver até onde vocês vão.\""
+        },
+        {
+            "id": "BlackStigmata",
+            "name": "Sentimento de Culpa",
+            "desc": "- Alvos com PS: O tipo de Pânico muda para \"Sentimento de Culpa\"\n- Alvos sem PS: Recebem +10% de dano de alvos com Velocidade maior que a sua\n- Fim de Turno: Perde 1 Acúmulo\n- Este efeito não é cumulativo; ele é renovado\n- Em certos inimigos com PS cujo tipo de Pânico não pode ser alterado, aplica-se o efeito de alvos sem PS\n\n※ Efeito de Pânico de Sentimento de Culpa:\n- Moral Baixa: Velocidade Mín. e Máx. -1; recebe +10% de dano de alvos com Velocidade maior que a sua\n- Pânico: Velocidade Mín. e Máx. -2; recebe +15% de dano de alvos com Velocidade maior que a sua",
+            "summary": "Reduz a Velocidade Mín. e Máx.\nAumenta o dano recebido de alvos com Velocidade maior que a sua",
+            "flavor": "\"Você sentiu o pecado subir pelas suas costas.\""
+        },
+        {
+            "id": "BlackStigmata_Main",
+            "name": "Sentimento de Culpa",
+            "desc": "- Alvos com PS: O tipo de Pânico muda para \"Sentimento de Culpa\"\n- Fim de Turno: Perde 1 Acúmulo",
+            "summary": "Muda o tipo de Pânico para \"Sentimento de Culpa\"",
+            "flavor": "\"Você sentiu o pecado subir pelas suas costas.\""
+        },
+        {
+            "id": "BlackStigmata_Sub",
+            "name": "Sentimento de Culpa",
+            "desc": "- Alvos sem PS: Recebem +10% de dano de alvos com Velocidade maior que a sua\n- Fim de Turno: Perde 1 Acúmulo",
+            "summary": "Aumenta o dano recebido de alvos com Velocidade maior que a sua",
+            "flavor": "\"Você sentiu o pecado subir pelas suas costas.\""
+        },
+        {
+            "id": "BlackStigmata_LowMorale",
+            "name": "Sentimento de Culpa",
+            "desc": "- Moral Baixa\n- Velocidade Mín. e Máx. -1; recebe +10% de dano de alvos com Velocidade maior que a sua",
+            "summary": "Reduz a Velocidade Mín. e Máx.\nAumenta o dano recebido de alvos com Velocidade maior que a sua",
+            "flavor": "\"Você sentiu o pecado subir pelas suas costas.\""
+        },
+        {
+            "id": "BlackStigmata_Panic",
+            "name": "Sentimento de Culpa",
+            "desc": "- Pânico\n- Velocidade Mín. e Máx. -2; recebe +15% de dano de alvos com Velocidade maior que a sua",
+            "summary": "Reduz a Velocidade Mín. e Máx.\nAumenta o dano recebido de alvos com Velocidade maior que a sua",
+            "flavor": "\"Você sentiu o pecado subir pelas suas costas.\""
+        },
+        {
+            "id": "GoldenHideWarderSecondPhase",
+            "name": "Batimento",
+            "desc": "- Início de Turno: Um Pecador aleatório recebe este efeito\n- Se o Pecador com este efeito <color=#ff6000><mark=#ff000040><b><u>vencer o Embate</u></b></mark></color> contra a habilidade <color=#ff6000><mark=#ff000040><b><u>\"Execução da Pena de Morte\"</u></b></mark></color> do Carcereiro, recebe <color=#ff6000><mark=#ff000040><b><u>Escudo igual a 250% do próprio PV máximo</u></b></mark></color> (ao fim do ataque \"Execução da Pena de Morte\" do Carcereiro, o Escudo obtido com este efeito é descontado do Escudo do Pecador)\n- Poder de Embate +2 e recebe -25% de dano\n- Fim de Turno: Este efeito expira",
+            "summary": "Aumenta o Poder de Embate e reduz o dano recebido\nRecebe Escudo ao vencer o Embate contra \"Execução da Pena de Morte\"",
+            "flavor": "O poder da vida. A vontade de mudança e nascimento."
+        },
+        {
+            "id": "GoldenFabricWarderSecondPhase",
+            "name": "Imobilidade",
+            "desc": "- Início de Turno: Um Pecador aleatório recebe este efeito\n- Poder Final +2 e causa +25% de dano\n- Fim de Turno: Este efeito expira",
+            "summary": "Aumenta o Poder Final e o dano causado",
+            "flavor": "O poder da morte. O impulso de preservação e imobilidade."
+        },
+        {
+            "id": "MeursaultBuffWarderSecondPhase",
+            "name": "O Estrangeiro",
+            "desc": "- Se houver 1 ou mais outros aliados vivos neste Encontro, o PV de Meursault não cai abaixo de 1\n- Velocidade Mín. e Máx. +1\n- Em Embates contra o Carcereiro:\n · Poder de Embate +2\n · Causa +(porcentagem de PV perdido em si / 2)% de dano (máx. 40%)\n · Vitória no Embate: Recebe 1 Recurso de E.G.O de cada uma das 3 Afinidades em menor quantidade\n- Ao sofrer dano que o Atordoaria, não fica Atordoado e remove o limiar de Atordoamento correspondente; depois, recebe 2 de Aumento de Poder Ofensivo no próximo turno (sem limite de vezes por Encontro)\n- Não pode Recuar",
+            "summary": "Aumenta o Poder de Embate e o dano em Embates contra o Carcereiro\nNão fica Atordoado e não morre enquanto houver outros aliados vivos",
+            "flavor": "Tanto na loja de departamentos quanto na Cidade, eu era um estranho, um corpo estranho?"
+        },
+        {
+            "id": "EncompassingVoiceSecondPhase",
+            "name": "Voz do Deus Negro",
+            "desc": "- Acúmulo Máx.: 100\n- Início de Turno: Recebe 1 de Aumento de Nível Ofensivo a cada 20 de Acúmulo (máx. 4)\n- Ao consumir ou obter Contagem de Preservação com os efeitos das próprias habilidades, recebe Acúmulo no mesmo valor (máx. 40 por turno; inclui o que exceder a Contagem Máx. de Preservação)\n- Fim de Turno: Recebe 10 Acúmulos\n- Com 100 de Acúmulo, converte-se em \"Poder do Deus Negro\" no próximo turno",
+            "summary": "Aumenta o Nível Ofensivo conforme o Acúmulo\nCom o Acúmulo no máximo, converte-se em \"Poder do Deus Negro\"",
+            "flavor": "A voz que prega a regra da preservação.\nNão se pode voltar à barbárie."
+        },
+        {
+            "id": "EncompassingVoiceThirdPhase",
+            "name": "Voz do Deus Negro",
+            "desc": "- Acúmulo Máx.: 100\n- Início de Turno: Recebe 1 de Aumento de Nível Ofensivo a cada 20 de Acúmulo (máx. 4)\n- Ao consumir ou obter Contagem de Preservação com os efeitos das próprias habilidades, recebe Acúmulo no mesmo valor (máx. 40 por turno; inclui o que exceder a Contagem Máx. de Preservação)\n- Fim de Turno: Recebe 10 Acúmulos\n- Com 100 de Acúmulo, converte-se em \"Poder do Deus Negro\" no próximo turno",
+            "summary": "Aumenta o Nível Ofensivo conforme o Acúmulo\nCom o Acúmulo no máximo, converte-se em \"Poder do Deus Negro\"",
+            "flavor": "A voz que prega a regra da preservação.\nNão se pode voltar à barbárie."
+        },
+        {
+            "id": "SpreadingVoiceSecondPhase",
+            "name": "Poder do Deus Negro",
+            "desc": "- Acúmulo Máx.: 100\n- Início de Turno: Recebe 1 de Aumento de Nível Ofensivo e 1 de Aumento de Nível Defensivo a cada 20 de Acúmulo (máx. 4 cada)\n- Todas as moedas das habilidades viram Moedas Indestrutíveis\n- Com 0 de Acúmulo, converte-se em \"Voz do Deus Negro\" no próximo turno",
+            "summary": "Todas as moedas das habilidades viram Moedas Indestrutíveis\nAumenta o Nível Ofensivo e o Nível Defensivo conforme o Acúmulo",
+            "flavor": "O Deus Negro. No Sistema Sisyphe, rege a criação e o tempo."
+        },
+        {
+            "id": "SpreadingVoiceThirdPhase",
+            "name": "Poder do Deus Negro",
+            "desc": "- Acúmulo Máx.: 100\n- Início de Turno: Recebe 1 de Aumento de Nível Ofensivo e 1 de Aumento de Nível Defensivo a cada 20 de Acúmulo (máx. 4 cada)\n- Todas as moedas das habilidades viram Moedas Indestrutíveis (exceto Moedas de Excisão)\n- Com 0 de Acúmulo, converte-se em \"Voz do Deus Negro\" no próximo turno",
+            "summary": "Todas as moedas das habilidades viram Moedas Indestrutíveis (exceto Moedas de Excisão)\nAumenta o Nível Ofensivo e o Nível Defensivo conforme o Acúmulo",
+            "flavor": "O Deus Negro. No Sistema Sisyphe, rege a criação e o tempo."
+        },
+        {
+            "id": "LeaderVoiceSecondPhase",
+            "name": "Carcereiro da Pena de Sisyphe",
+            "desc": "- Acúmulo Máx.: 5\n- Por Acúmulo, Nível Ofensivo +1 e Nível Defensivo +2\n- Com 3+ de Acúmulo, habilidades infligem +1 de \"Prego [Punição]\" e \"Prego [Expiação]\"",
+            "summary": "Aumenta o Nível Ofensivo e o Nível Defensivo conforme o Acúmulo\nCom 3+ de Acúmulo, inflige mais \"Prego [Punição]\" e \"Prego [Expiação]\"",
+            "flavor": "O Carcereiro aparece diante dos que não agem conforme o previsto. Porque isto é um sistema."
+        },
+        {
+            "id": "ConfessionSecondPhase",
+            "name": "Prova da Confissão",
+            "desc": "- Os efeitos abaixo são chamados, em conjunto, de \"Prova da Confissão\":\n · Prego de Martelo [Condenação]\n · Prego de Martelo [Julgamento]\n · Prego [Punição]\n · Prego [Expiação]",
+            "summary": "Termo que reúne os Pregos e os Pregos de Martelo infligidos pelo Carcereiro",
+            "flavor": "Crava tantos pregos quanto o teu carma e prova que te redimiste."
+        },
+        {
+            "id": "LeaderVoiceThirdPhase",
+            "name": "Padre da Pena de Sisyphe",
+            "desc": "- Acúmulo Máx.: 5\n- Por Acúmulo, Nível Ofensivo +2 e Nível Defensivo +3\n- Com 3+ de Acúmulo, habilidades infligem +1 de \"Prego [Console]\"",
+            "summary": "Nível Ofensivo e Nível Defensivo aumentam conforme o Acúmulo\nCom 3+ de Acúmulo, inflige mais Prego [Console]",
+            "flavor": "O Padre aparece diante de quem não age como o previsto. Porque isto é um sistema."
+        },
+        {
+            "id": "ConfessionThirdPhase",
+            "name": "〜",
+            "desc": "- Os efeitos a seguir são chamados coletivamente de 〜:\n· Prego [Exception]\n· Prego [Breakpoint]\n· Prego [Console]",
+            "summary": "Designa coletivamente os Pregos infligidos pelo Padre",
+            "flavor": "\"Agora ficou claro que vocês são corpos estranhos que não deviam estar neste sistema. Então… acho que já passou da hora de eu consultar o manual. Não há nada que as normas e as regras não prevejam.\""
+        },
+        {
+            "id": "ExecutionNailSecondPhase",
+            "name": "Prego de Martelo [Julgamento]",
+            "desc": "- Acúmulo Máx.: 9\n- Quando este efeito é acionado por \"Julgamento…! Sentença…! Condenação…!\", <color=#ff6000><mark=#ff000040><b><u>sofre dano fixo igual a (Acúmulo x 5)% do PV máximo</u></b></mark></color> (mín. 10)\n· Início do Combate: Se tiver uma habilidade de defesa equipada, o dano recebido cai pela metade e esta unidade não morre nem é Atordoada por este efeito",
+            "summary": "Ao ser acionado, sofre dano fixo\nCom habilidade de defesa equipada, sofre metade do dano e não morre",
+            "flavor": "Isto é prego, e contudo prego não é: é o martelo que pronuncia o julgamento."
+        },
+        {
+            "id": "RestrainingNailSecondPhase",
+            "name": "Prego de Martelo [Condenação]",
+            "desc": "- Acúmulo Máx.: 9\n- Início de Turno: Se tiver este efeito, entra em estado de <color=#ff6000><mark=#ff000040><b><u>Atordoamento</u></b></mark></color>\n· Fim de Turno: Se este efeito foi acionado neste turno, ele expira\n· Se tiver Batimento, não é Atordoado por este efeito, que expira no Fim do Turno em questão",
+            "summary": "Início de Turno: Entra em Atordoamento\nCom Batimento, não é Atordoado",
+            "flavor": "Cada prego que não arrancaste será prova das tuas culpas; e, quando chegar o Dia do Juízo, os pregos não arrancados hão de se cravar ainda mais fundo em teu corpo e em tua alma."
+        },
+        {
+            "id": "CeremonialNail",
+            "name": "Prego [Punição]",
+            "desc": "- Acúmulo Máx.: 9\n- Quando este efeito é acionado por \"Julgamento…! Sentença…! Condenação…!\", recebe Afundamento igual ao Acúmulo",
+            "summary": "Ao ser acionado, recebe Afundamento",
+            "flavor": "O castigo é o remorso moral de quem violou as normas e os preceitos."
+        },
+        {
+            "id": "MarkingNail",
+            "name": "Prego [Expiação]",
+            "desc": "- Acúmulo Máx.: 9\n- Quando este efeito é acionado por \"Julgamento…! Sentença…! Condenação…!\", sofre dano de Atordoamento igual a (Acúmulo x 2)",
+            "summary": "Ao ser acionado, sofre dano de Atordoamento",
+            "flavor": "O prego que se crava no peito de quem não expiou."
+        },
+        {
+            "id": "GoldenHideWarderThirdPhase",
+            "name": "Batimento",
+            "desc": "- Início de Turno: Um Pecador aleatório recebe este efeito\n- Se o Pecador com este efeito <color=#ff6000><mark=#ff000040><b><u>vencer o Embate</u></b></mark></color> contra a habilidade <color=#ff6000><mark=#ff000040><b><u>\"Expulsão Forçada\"</u></b></mark></color> do Padre, recebe <color=#ff6000><mark=#ff000040><b><u>Escudo igual a 250% do PV máximo</u></b></mark></color> (ao fim do ataque de \"Expulsão Forçada\" do Padre, o valor de Escudo obtido por este efeito é descontado do Escudo do Pecador)\n- Poder de Embate +3, recebe -50% de dano\n- Ao Acertar, inflige 1 de Queda de Nível Ofensivo (máx. 9)\n- Expira ao Fim do Turno",
+            "summary": "Aumenta o Poder de Embate e reduz o dano recebido\nAo vencer o Embate contra \"Expulsão Forçada\", recebe Escudo",
+            "flavor": "O poder da vida. A vontade de mudança e nascimento."
+        },
+        {
+            "id": "GoldenFabricWarderThirdPhase",
+            "name": "Imobilidade",
+            "desc": "- Início de Turno: Um Pecador aleatório recebe este efeito\n- Poder Final +2, causa +25% de dano\n- Ao Acertar, inflige 1 de Queda de Nível Defensivo (máx. 9)\n- Expira ao Fim do Turno",
+            "summary": "Aumenta o Poder Final e o dano causado\nAo Acertar, inflige Queda de Nível Defensivo",
+            "flavor": "O poder da morte. O impulso de preservação e imobilidade."
+        },
+        {
+            "id": "MeursaultBuffWarderThirdPhase",
+            "name": "O Estrangeiro",
+            "desc": "- Neste Encontro, enquanto houver 1 ou mais outros aliados vivos, o PV de Meursault não cai abaixo de 1\n- Velocidade Mín. e Máx. +3\n- Poder Final +3, causa +30% de dano\n- Em Embates contra o Padre:\n· Causa +(porcentagem de PV perdido)% de dano (máx. 90%)\n· Ao vencer o Embate, recupera 8 de PS\n· Ao vencer o Embate, recebe 1 Recurso de E.G.O de cada uma das 5 Afinidades com menor quantidade (5 no total)\n- Ao receber dano que o Atordoaria, não é Atordoado e remove o limiar de Atordoamento correspondente; depois, recebe 3 de Aumento de Poder de Ataque no próximo turno (sem limite de vezes por Encontro)\n- Não pode Recuar",
+            "summary": "Em Embates contra o Padre, aumenta o Poder de Embate e o dano\nNão é Atordoado e não morre enquanto houver outro aliado vivo",
+            "flavor": "Tanto na loja de departamentos quanto na Cidade, eu era um estranho, um corpo estranho?"
+        },
+        {
+            "id": "GoldenNail",
+            "name": "Prego [Console]",
+            "desc": "- Acúmulo Máx.: 9\n- Início do Combate: <color=#ff6000><mark=#ff000040><b><u>Com 9 de Acúmulo</u></b></mark></color>, neste turno, o Pecador com este efeito sofre <color=#ff6000><mark=#ff000040><b><u>dano fixo de PV igual a 2% do próprio PV máximo ao acertar um ataque</u></b></mark></color> no Padre (este efeito não causa Atordoamento)\n- Quando este efeito é acionado por \"Quer mesmo quebrar o Sistema Sisyphe?\", recebe Afundamento igual ao Acúmulo e sofre dano de Atordoamento igual a (Acúmulo x 2)",
+            "summary": "Ao ser acionado, recebe Afundamento e sofre dano de Atordoamento\nCom o Acúmulo no máximo, sofre dano fixo ao acertar ataques",
+            "flavor": "\"Deixa eu ver, o manual deste prego… 'Você, com os pecados às costas…' Hum, não é este.\"\n\n\"Estava aqui… na 42ª gaveta… Ah, achei! 'Manual do Console para Administradores do Sistema Sisyphe Responsáveis pela Le Noir'.\""
+        },
+        {
+            "id": "VibrationFocusing",
+            "name": "Tremor - Preservação",
+            "desc": "- Ao sofrer Explosão de Tremor, recebe dano de Preguiça igual a (60 + Potência de Carga ou Carga especial do atacante x 8)% da Potência de Tremor e perde 1 Contagem (máx. 120%)\n· Se a Explosão de Tremor vier de uma habilidade ou passiva de unidade da Le Noir, este efeito não reduz a Contagem\n- Ao ser atingido por uma habilidade que aciona Explosão de Tremor, sofre dano de Atordoamento igual à Potência deste efeito\n- Fim de Turno: Perde 1 Contagem\n(Recebe igualmente os efeitos que aumentam ou reduzem Potência e Contagem de Tremor)",
+            "summary": "Ao sofrer Explosão de Tremor, recebe dano de Preguiça\nAo ser atingido por habilidade que aciona Explosão de Tremor, sofre dano de Atordoamento"
+        },
+        {
+            "id": "ExecutionNailThirdPhase",
+            "name": "Prego [Breakpoint]",
+            "desc": "- Acúmulo Máx.: 9\n- Quando este efeito é acionado por \"Quer mesmo quebrar o Sistema Sisyphe?\", <color=#ff6000><mark=#ff000040><b><u>sofre dano fixo igual a (Acúmulo x 10)% do PV máximo</u></b></mark></color> (mín. 10)\n· Início do Combate: Se tiver uma habilidade de defesa equipada, o dano recebido cai pela metade e esta unidade não morre nem é Atordoada por este efeito",
+            "summary": "Ao ser acionado, sofre dano fixo\nCom habilidade de defesa equipada, sofre metade do dano e não morre",
+            "flavor": "\"Está escrito no manual de administração. Quem é pregado por este comando dentro do sistema não consegue fazer mais nada.\""
+        },
+        {
+            "id": "RestrainingNailThirdPhase",
+            "name": "Prego [Exception]",
+            "desc": "- Acúmulo Máx.: 9\n- Início de Turno: Se tiver este efeito, sofre <color=#ff6000><mark=#ff000040><b><u>dano fixo igual a 50% do PV atual</u></b></mark></color> e entra em estado de <color=#ff6000><mark=#ff000040><b><u>Atordoamento</u></b></mark></color>\n· Fim de Turno: Se este efeito foi acionado neste turno, ele expira\n· Se tiver Batimento, não é Atordoado por este efeito, o dano recebido cai pela metade e o efeito expira no Fim do Turno em questão",
+            "summary": "Início de Turno: Sofre dano fixo e entra em Atordoamento\nCom Batimento, não é Atordoado e sofre metade do dano",
+            "flavor": "\"Até tudo aquilo que é exceção acaba, sem escapatória, preso neste prego.\""
+        },
+        {
+            "id": "ConnectionError_LowMorale",
+            "name": "Erro de Sincronização",
+            "desc": "- Moral Baixa\n- Recebe +12,5% de dano\n- Velocidade Mín. e Máx. -1\n- Habilidades que consomem Preservação causam -15% de dano",
+            "summary": "Reduz a Velocidade Mín. e Máx. e aumenta o dano recebido\nHabilidades que consomem Preservação causam menos dano",
+            "undefined": "-"
+        },
+        {
+            "id": "ConnectionError_Panic",
+            "name": "Erro de Sincronização",
+            "desc": "- Pânico\n- Recebe +20% de dano\n- Velocidade Mín. e Máx. -2\n- Habilidades que consomem Preservação causam -25% de dano",
+            "summary": "Reduz a Velocidade Mín. e Máx. e aumenta o dano recebido\nHabilidades que consomem Preservação causam menos dano",
+            "undefined": "-"
+        },
+        {
+            "id": "JeanneDesign",
+            "name": "Pregado",
+            "desc": "- Acúmulo Máx.: 3\n- <color=#ff6000><mark color=#ff000040><b><u>Chance de Cara das Moedas fixada em 95%</color></mark></b></u>\n- Com 2 de Acúmulo, <color=#ff6000><mark color=#ff000040><b><u>alvos em Embate com esta unidade têm Poder de Embate -2</color></mark></b></u>\n- Com 3 de Acúmulo, consome tudo e recebe <color=#ff6000><mark color=#ff000040><b><u>Engagement</color></mark></b></u> no próximo turno\n- Fim de Turno: Perde 1 Acúmulo (não perde no turno em que obteve este efeito)\n- Não pode ser obtido enquanto tiver Engagement",
+            "summary": "",
+            "undefined": "-",
+            "flavor": "A existência precede a essência."
+        },
+        {
+            "id": "JeanneManager",
+            "name": "Engagement",
+            "desc": "- <color=#ff6000><mark color=#ff000040><b><u>Chance de Cara das próprias Moedas fixada em 100%</color></mark></b></u>\n- Alvos que Embatem com esta unidade ou a atacam têm <color=#ff6000><mark color=#ff000040><b><u>chance de Coroa das Moedas Positivas fixada em 100%</color></mark></b></u>\n· Em Moedas Negativas, a chance de Cara é fixada em 100%\n- O efeito é removido ao equipar a habilidade \"Captura\" ou ao ser Atordoada",
+            "summary": "",
+            "undefined": "-",
+            "flavor": "Eu ergui o Grand Magasin. E agora sou modelo na passarela, atriz no palco.\n\nMa puce, você… seria o cinema, não é?"
+        },
+        {
+            "id": "JeannePartner",
+            "name": "Être-pour-autrui",
+            "desc": "- Ao obter este efeito, o alvo perde todos os efeitos negativos\n- PS fixado em 45\n· Para Identidades que usam Moedas Negativas, PS fixado em -30\n- Não pode ser Atordoado\n- Removido quando Jeanne muda de Fase",
+            "summary": "",
+            "undefined": "-",
+            "flavor": "Como você acha que eu o vejo?\nO você que você enxerga e o você que eu enxergo devem ser completamente diferentes.\nMa puce, dentro de mim, você já foi pregado."
+        },
+        {
+            "id": "JeannePartnerTwo",
+            "name": "Être-pour-soi",
+            "desc": "- PS fixado em 45\n- Não recebe dano\n- Removido quando Jeanne muda de Fase",
+            "summary": "",
+            "undefined": "-",
+            "flavor": "Ter consciência é uma coisa assustadora. Em algum lugar, inevitavelmente, se abre um buraco.\n\nVocê o preenche para mim, ma puce?"
+        },
+        {
+            "id": "JeannePathos",
+            "name": "Pathos - Désir d'être",
+            "desc": "- Acúmulo Máx.: 100\n- Ao vencer um Embate, recebe 3 Acúmulos\n- Ao perder um Embate, recebe 5 Acúmulos\n- Recebe Acúmulo igual à Contagem de Embate\n- Fim de Turno: Com o Acúmulo no máximo, muda de Fase",
+            "summary": "",
+            "undefined": "-",
+            "flavor": "Paixão e ardor. Com um pathos vermelho, eu queria desabrochar em vermelho."
+        },
+        {
+            "id": "JeanneLogos",
+            "name": "Logos - Manque d'être",
+            "desc": "- Acúmulo Máx.: 100\n- Ao vencer um Embate, recebe 5 Acúmulos\n- Recebe Acúmulo igual à Contagem de Embate\n- Nível Ofensivo +1 para cada 10 de Acúmulo\n- Poder de Embate +1 para cada 20 de Acúmulo",
+            "summary": "",
+            "undefined": "-",
+            "flavor": "Falta alguma coisa em você. Em mim também. É por isso que podemos preencher um ao outro."
+        },
+        {
+            "id": "JeanneCheat",
+            "name": "Désespoir",
+            "desc": "- Chance de Coroa das Moedas fixada em 100% (em Moedas Negativas, fixada em Cara)\n- Fim de Turno: Perde 1 Acúmulo",
+            "summary": "",
+            "undefined": "-",
+            "flavor": "…Ma puce, você vai fugir? Do julgamento, desta luz…"
+        },
+        {
+            "id": "JeanneBlueprint",
+            "name": "Délaissement",
+            "desc": "- Acúmulo Máx.: 5\n- Poder de Embate +1 por Acúmulo\n- Recebe +10% de dano de habilidades por Acúmulo\n- Início de Turno: Com 4+ de Acúmulo, aplica os seguintes efeitos\n· Remove todos os limiares de Atordoamento\n· Se estiver Atordoado, recupera-se do Atordoamento\n· Peso do Espaço de Ataque +1",
+            "summary": "",
+            "undefined": "-",
+            "flavor": "Mesmo em meio a uma liberdade desesperadora, que nada garante, só dentro do Grand Magasin Sisyphe é possível desfrutar a bênção de ser cortado e mantido conforme o projeto e o olhar."
+        },
+        {
+            "id": "BoneNail",
+            "name": "L'Abject",
+            "desc": "- Acúmulo Máx.: 5\n- Velocidade -1 por Acúmulo\n- Recebe +20% de dano de Sangramento por Acúmulo (arredondado para baixo)\n- Ao usar uma habilidade de ataque básica, recebe Contagem de Sangramento igual ao Acúmulo",
+            "summary": "",
+            "flavor": "Um órgão anexo lançado fora. Buffet o empurrou, cuspiu, derramou.\n\nSaiu do próprio corpo, mas, uma vez do lado de fora, já não lhe pertence. E, no entanto, ainda que se crave em outro, tampouco pertencerá a esse outro."
+        },
+        {
+            "id": "BuffetDream",
+            "name": "Memórias de Pwie",
+            "desc": "- Acúmulo Máx.: 5\n- Por Acúmulo:\n· Nível Ofensivo base -5\n· Nível Defensivo base -5\n· Poder de Embate -1\n- Início de Turno: Recupera (8 x Acúmulo) de PS",
+            "summary": "",
+            "flavor": ""
+        },
+        {
+            "id": "BuffetDream1",
+            "name": "Memórias de Pwie",
+            "desc": "- Acúmulo Máx.: 5\n- Por Acúmulo:\n· Nível Ofensivo base -5\n· Nível Defensivo base -5\n· Poder de Embate -1\n- Início de Turno: Recupera (8 x Acúmulo) de PS",
+            "summary": "",
+            "flavor": "Os sapatos… me deixaram feliz…"
+        },
+        {
+            "id": "BuffetDream2",
+            "name": "Memórias de Pwie",
+            "desc": "- Acúmulo Máx.: 5\n- Por Acúmulo:\n· Nível Ofensivo base -5\n· Nível Defensivo base -5\n· Poder de Embate -1\n- Início de Turno: Recupera (8 x Acúmulo) de PS",
+            "summary": "",
+            "flavor": "Obrigado… por olhar nos meus olhos…\n\nOs sapatos… me deixaram feliz…"
+        },
+        {
+            "id": "BuffetDream3",
+            "name": "Memórias de Pwie",
+            "desc": "- Acúmulo Máx.: 5\n- Por Acúmulo:\n· Nível Ofensivo base -5\n· Nível Defensivo base -5\n· Poder de Embate -1\n- Início de Turno: Recupera (8 x Acúmulo) de PS",
+            "summary": "",
+            "flavor": "A gente se aventurou junto… Foi divertido…\n\nObrigado… por olhar nos meus olhos…\n\nOs sapatos… me deixaram feliz…"
+        },
+        {
+            "id": "BuffetDream4",
+            "name": "Memórias de Pwie",
+            "desc": "- Acúmulo Máx.: 5\n- Por Acúmulo:\n· Nível Ofensivo base -5\n· Nível Defensivo base -5\n· Poder de Embate -1\n- Início de Turno: Recupera (8 x Acúmulo) de PS",
+            "summary": "",
+            "flavor": "Eu tava com fome… Eu não queria machucar… Doía tanto…\n\nA gente se aventurou junto… Foi divertido…\n\nObrigado… por olhar nos meus olhos…\n\nOs sapatos… me deixaram feliz…"
+        },
+        {
+            "id": "BuffetDream5",
+            "name": "Memórias de Pwie",
+            "desc": "- Acúmulo Máx.: 5\n- Por Acúmulo:\n· Nível Ofensivo base -5\n· Nível Defensivo base -5\n· Poder de Embate -1\n- Início de Turno: Recupera (8 x Acúmulo) de PS",
+            "summary": "",
+            "flavor": "Eu não conseguia parar… Eu tava com saudade… Fiquei só, o tempo todo… Eu queria ir junto…\n\nEu tava com fome… Eu não queria machucar… Doía tanto…\n\nA gente se aventurou junto… Foi divertido…\n\nObrigado… por olhar nos meus olhos…\n\nOs sapatos… me deixaram feliz…"
+        },
+        {
+            "id": "BuffetDreamEnd",
+            "name": "Eu… sou \"Pwie\".",
+            "desc": "- Nível Ofensivo base -30\n- Nível Defensivo base -30\n- Recebe +100% de dano",
+            "summary": "",
+            "flavor": "Lembra de mim como Pwie.\nObrigado."
+        },
+        {
+            "id": "BuffetRevival",
+            "name": "Voz do Deus Vermelho",
+            "desc": "- Acúmulo Máx.: 3\n- Não morre\n- Fim de Turno: Perde 1 Acúmulo\n- Quando este efeito expira:\n· Volta à forma original (Alto Escalão da Le Rouge)\n· Recupera 5 de PS para cada 10 de PV que restava na forma de Carne Arrancada do Deus Vermelho e recebe +2 Contagem de Pulsação\n· Se a Contagem de Pulsação obtida for 10+, consome toda a Contagem de Pulsação e, no próximo turno, recebe 1 de Descontrole [Le Désir] para cada 5 consumidas",
+            "summary": "",
+            "flavor": "Vive, e vive outra vez.\n\nExperimentar, viver.\n\nÉ a consciência estar não no presente, mas no futuro.\nPorque se tem expectativa, quer-se experimentar. Porque se quer experimentar, tenta-se viver."
+        },
+        {
+            "id": "BuffetRouge",
+            "name": "Descontrole [Le Désir]",
+            "desc": "- Acúmulo Máx.: 3\n- Velocidade Mín. +1 e Máx. +1\n- Recebe -50% de dano de Sangramento\n- Não morre por dano de Sangramento\n- Fim de Turno: Perde 1 Acúmulo",
+            "summary": "",
+            "flavor": "Nunca se satisfaz. Porque o desejo não é meu e, ainda assim, eu o confundo com algo meu.\n\nEste é um desejo causado por você, que irrompe a partir de você."
+        },
+        {
+            "id": "BuffetScruple",
+            "name": "Experiência com Pwie",
+            "desc": "- Velocidade Mín. +3 e Máx. +3\n- Início de Turno: Recupera 15 de PS\n- Recebe -75% de dano final do Deus Vermelho [Plenitude]",
+            "summary": "",
+            "flavor": "Nós estivemos com Pwie, disso não há dúvida.\n\nUma hesitação, uma sensação assim, vem à tona."
+        },
+        {
+            "id": "BuffetResolve",
+            "name": "Decisão",
+            "desc": "- Acúmulo Máx.: 1\n- Causa +30% de dano ao Deus Vermelho [Plenitude]\n- Início de Turno: Recupera 15 de PS",
+            "summary": "",
+            "flavor": "\"Como Gerente, vou ter que escolher, não é?\"\n\n\"Exatamente.\"\n\n\"…….\"\n\n\"…….\"\n\n\"…Eu me decidi.\""
+        },
+        {
+            "id": "MeursaultBuffetEnd",
+            "name": "O Que Crava Pregos",
+            "desc": "- Velocidade Mín. +3 e Máx. +3\n- Poder Final +3\n- Neste Encontro, ao usar uma habilidade própria, recebe 2 Recursos de E.G.O adicionais da Afinidade correspondente (2 vezes por turno)\n- Não pode Recuar",
+            "summary": ""
+        },
+        {
+            "id": "GrandBuffet_LowMorale",
+            "name": "Le Désir",
+            "desc": "- Moral Baixa\n- Nível Ofensivo +3\n- Nível Defensivo +3",
+            "summary": "",
+            "undefined": "-"
+        },
+        {
+            "id": "GrandBuffet_Panic",
+            "name": "Le Désir",
+            "desc": "- Pânico\n- Nível Ofensivo +5\n- Nível Defensivo +5",
+            "summary": "",
+            "undefined": "-"
+        },
+        {
+            "id": "LaRougeSuperior_LowMorale",
+            "name": "Ainda Mais Fora do Couro!",
+            "desc": "- Moral Baixa\n- Nível Defensivo -2\n- Nível Ofensivo +2",
+            "summary": "",
+            "undefined": "-"
+        },
+        {
+            "id": "LaRougeSuperior_Panic",
+            "name": "Ainda Mais Fora do Couro!",
+            "desc": "- Pânico\n- Nível Defensivo -5\n- Nível Ofensivo +3",
+            "summary": "",
+            "undefined": "-"
+        },
+        {
+            "id": "Jeanne_LowMorale",
+            "name": "La Nausée",
+            "desc": "- Moral Baixa\n- Causa -10% de dano",
+            "summary": "",
+            "undefined": "-"
+        },
+        {
+            "id": "Jeanne_Panic",
+            "name": "La Nausée",
+            "desc": "- Pânico\n- Poder Base -1\n- Causa -10% de dano",
+            "summary": "",
+            "undefined": "-"
+        }
+    ]
+}

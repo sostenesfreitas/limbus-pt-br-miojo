@@ -13,7 +13,8 @@ const rd = (p) => JSON.parse(fs.readFileSync(p, "utf8").replace(/^﻿/, ""));
 
 const EN_DIR = "C:/Program Files (x86)/Steam/steamapps/common/Limbus Company/LimbusCompany_Data/Assets/Resources_moved/Localize/en/StoryData";
 // base: ptbr-CLT se existir; senão o EN oficial (pacote independente desde v2.0.0)
-const basePath = fs.existsSync(path.join(PT, id + ".json")) ? path.join(PT, id + ".json") : path.join(EN_DIR, "EN_" + id + ".json");
+// e, se a cena ainda não tem EN oficial, o KR
+const basePath = [path.join(PT, id + ".json"), path.join(EN_DIR, "EN_" + id + ".json"), path.join(EN_DIR.replace("/en/", "/kr/"), "KR_" + id + ".json")].find((p) => fs.existsSync(p));
 const base = rd(basePath);
 const raw = rd(path.join(process.cwd(), "scripts", "story", id + ".json"));
 const labels = raw.labels ?? {};

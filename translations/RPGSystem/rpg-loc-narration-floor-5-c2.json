@@ -1,0 +1,484 @@
+﻿{
+    "dataList": [
+        {
+            "key": "NAR_SISYP_INTRO",
+            "texts": [
+                {
+                    "index": 0,
+                    "text": "<color=#ebcaa2>Obrigada por aceitarem de bom grado participar desta jornada.</color>",
+                    "speaker": "Jeanne"
+                },
+                {
+                    "index": 1,
+                    "text": "<color=#ebcaa2>Onde será que estamos? É um lugar bem difícil de nomear. Ele pertence ao <i>conceito</i> de 6º andar, mas é também o lugar de sedimentação onde todos os andares por que vocês passaram refluíram, se esfregaram uns nos outros e se misturaram.</color>",
+                    "speaker": "Jeanne"
+                },
+                {
+                    "index": 2,
+                    "text": "<color=#ebcaa2>O que não se vendeu, o que saiu de estação, o que sobrou da coleção passada, o que foi devolvido, o que foi esquecido. Aqui não se distingue. Porque tudo por que você passou está esmagado junto, agora mesmo, debaixo dos seus pés.</color>",
+                    "speaker": "Jeanne"
+                },
+                {
+                    "index": 3,
+                    "text": "<color=#ebcaa2>Prensado em camadas, virou esta colina dura e escorregadia.</color>",
+                    "speaker": "Jeanne"
+                },
+                {
+                    "index": 4,
+                    "text": "<color=#ebcaa2>Pise no que pisar, não ligue muito.</color>",
+                    "speaker": "Jeanne"
+                },
+                {
+                    "index": 5,
+                    "text": "<color=#cf0000>O que você tem de fazer é simples, Meursault. Empurrar essa pedra até lá em cima.</color>",
+                    "speaker": "Mãe"
+                },
+                {
+                    "index": 6,
+                    "text": "<color=#cf0000>Não há truque. É só fazer força, manter a direção e continuar empurrando.</color>",
+                    "speaker": "Mãe"
+                },
+                {
+                    "index": 7,
+                    "text": "<color=#cf0000>Alguns trechos podem ser escorregadios demais, e outros, íngremes demais.</color>",
+                    "speaker": "Mãe"
+                },
+                {
+                    "index": 8,
+                    "text": "<color=#cf0000>Mas <i>você</i> vai conseguir, Meursault. Eu treinei você com constância, não foi?</color>",
+                    "speaker": "Mãe"
+                },
+                {
+                    "index": 9,
+                    "text": "<color=#ffe066>Ih, olha só aquilo.</color>",
+                    "speaker": "Kromer"
+                },
+                {
+                    "index": 10,
+                    "text": "<color=#ffe066>São modelos. Estão desfilando na passarela.</color>",
+                    "speaker": "Kromer"
+                },
+                {
+                    "index": 11,
+                    "text": "<color=#ffe066>Andam até o fim, dão meia-volta e… andam de novo. Até onde começaram. Aí viram e andam outra vez.</color>",
+                    "speaker": "Kromer"
+                },
+                {
+                    "index": 12,
+                    "text": "<color=#ffe066>Pfft, e aí? Não parece com o que vocês estão fazendo agora?</color>",
+                    "speaker": "Kromer"
+                },
+                {
+                    "index": 13,
+                    "text": "<color=#ebcaa2>Mas e os seus braços, tudo bem? Queria passar um chá para você, mas não vai dar. Você teria que largar a pedra.</color>",
+                    "speaker": "Jeanne"
+                }
+            ]
+        },
+        {
+            "key": "NAR_SISYP_FALL_1",
+            "texts": [
+                {
+                    "index": 0,
+                    "text": "<color=#cf0000>Começar do zero e voltar ao começo são coisas completamente diferentes, Meursault.</color>",
+                    "speaker": "Mãe"
+                },
+                {
+                    "index": 1,
+                    "text": "<color=#cf0000>Da primeira vez, você não tinha nada a perder. Mas agora você sabe até onde havia subido.</color>",
+                    "speaker": "Mãe"
+                }
+            ]
+        },
+        {
+            "key": "NAR_SISYP_FALL_2",
+            "texts": [
+                {
+                    "index": 0,
+                    "text": "<color=#ffe066>Pffft… Eu não ri de você, tá?</color>",
+                    "speaker": "Kromer"
+                },
+                {
+                    "index": 1,
+                    "text": "<color=#ffe066>Ah, será que eu tinha que consolar?</color>",
+                    "speaker": "Kromer"
+                },
+                {
+                    "index": 2,
+                    "text": "<color=#ffe066>Na verdade, eu penso assim: fracasso é só fracasso. Nem todo fracasso ensina uma lição.</color>",
+                    "speaker": "Kromer"
+                }
+            ]
+        },
+        {
+            "key": "NAR_SISYP_FALL_3",
+            "texts": [
+                {
+                    "index": 0,
+                    "text": "<color=#7d7d7d>Sentes raiva? É esse o papel da prisão.</color>",
+                    "speaker": "O Padre"
+                },
+                {
+                    "index": 1,
+                    "text": "<color=#7d7d7d>Continuar a empurrar sabendo que rolará de volta. Ver despedaçar-se a certeza de que, desta vez, conseguirás levá-la até o fim. Eis a punição.</color>",
+                    "speaker": "O Padre"
+                },
+                {
+                    "index": 2,
+                    "text": "<color=#7d7d7d>Este é o caminho da punição. Um caminho de sofrimento… para castigar a ti, pecador.</color>",
+                    "speaker": "O Padre"
+                }
+            ]
+        },
+        {
+            "key": "NAR_SISYP_MID_1",
+            "texts": [
+                {
+                    "index": 0,
+                    "text": "<color=#ebcaa2>Depois que o desfile começa, as modelos não param.</color>",
+                    "speaker": "Jeanne"
+                },
+                {
+                    "index": 1,
+                    "text": "<color=#ebcaa2>Será que é por isso que o andar delas é bonito?</color>",
+                    "speaker": "Jeanne"
+                },
+                {
+                    "index": 2,
+                    "text": "<color=#ebcaa2>Ou será que continuam andando porque têm que parecer bonitas?</color>",
+                    "speaker": "Jeanne"
+                }
+            ]
+        },
+        {
+            "key": "NAR_SISYP_MID_2",
+            "texts": [
+                {
+                    "index": 0,
+                    "text": "<color=#cf0000>Ser modelo era o sonho de todos que viviam no Grand Magasin Sisyphe.</color>",
+                    "speaker": "Mãe"
+                },
+                {
+                    "index": 1,
+                    "text": "<color=#cf0000>Um sonho que só se realiza vestindo roupas caras e sendo visto por muita gente. E assim, de um jeito ou de outro, eles queriam subir nem que fosse mais um andar.</color>",
+                    "speaker": "Mãe"
+                }
+            ]
+        },
+        {
+            "key": "NAR_SISYP_MID_3",
+            "texts": [
+                {
+                    "index": 0,
+                    "text": "<color=#ebcaa2>Mas, de tanto subir e subir…</color>",
+                    "speaker": "Jeanne"
+                },
+                {
+                    "index": 1,
+                    "text": "<color=#ebcaa2>No fim, só restou caminhar. É motivo de parabéns.</color>",
+                    "speaker": "Jeanne"
+                }
+            ]
+        },
+        {
+            "key": "NAR_SISYP_MID_4",
+            "texts": [
+                {
+                    "index": 0,
+                    "text": "<color=#ffe066>Já pensou nisso?</color>",
+                    "speaker": "Kromer"
+                },
+                {
+                    "index": 1,
+                    "text": "<color=#ffe066>Se são vocês que rolam a pedra, ou se é a pedra que arrasta <i>vocês</i> para cima.</color>",
+                    "speaker": "Kromer"
+                },
+                {
+                    "index": 2,
+                    "text": "<color=#ffe066>Não é um assunto divertido? Larga a mão um pouquinho, tô morrendo de curiosidade pra saber o que acontece.</color>",
+                    "speaker": "Kromer"
+                }
+            ]
+        },
+        {
+            "key": "NAR_SISYP_MID_5",
+            "texts": [
+                {
+                    "index": 0,
+                    "text": "<color=#cf0000>Olhe para a frente, Meursault.</color>",
+                    "speaker": "Mãe"
+                },
+                {
+                    "index": 1,
+                    "text": "<color=#cf0000>Erga o pescoço, estique a ponta dos pés.</color>",
+                    "speaker": "Mãe"
+                },
+                {
+                    "index": 2,
+                    "text": "<color=#cf0000>Para que eles não pensem que a sua dor é dor.</color>",
+                    "speaker": "Mãe"
+                }
+            ]
+        },
+        {
+            "key": "NAR_SISYP_MID_6",
+            "texts": [
+                {
+                    "index": 0,
+                    "text": "<color=#7d7d7d>Esta… é a punição dada a ti, que és pecador.</color>",
+                    "speaker": "O Padre"
+                },
+                {
+                    "index": 1,
+                    "text": "<color=#7d7d7d>Não ouses desejar o fim.</color>",
+                    "speaker": "O Padre"
+                }
+            ]
+        },
+        {
+            "key": "NAR_SISYP_MID_7",
+            "texts": [
+                {
+                    "index": 0,
+                    "text": "<color=#ebcaa2>Aqui estão misturados os restos de todos os andares por que vocês passaram.</color>",
+                    "speaker": "Jeanne"
+                },
+                {
+                    "index": 1,
+                    "text": "<color=#ebcaa2>Se olharem bem, deve haver um montão de olhos enterrados também, sabia?</color>",
+                    "speaker": "Jeanne"
+                },
+                {
+                    "index": 2,
+                    "text": "<color=#ebcaa2>E deve haver quem desperdiçou a vida inteira para juntar aquilo.</color>",
+                    "speaker": "Jeanne"
+                }
+            ]
+        },
+        {
+            "key": "NAR_SISYP_MID_8",
+            "texts": [
+                {
+                    "index": 0,
+                    "text": "<color=#cf0000>Em algum lugar também deve haver fitas com a minha voz.</color>",
+                    "speaker": "Mãe"
+                },
+                {
+                    "index": 1,
+                    "text": "<color=#cf0000>Eu ia trabalhar e, todo santo dia, lia para eles aquele manual escrito no papel.</color>",
+                    "speaker": "Mãe"
+                },
+                {
+                    "index": 2,
+                    "text": "<color=#cf0000>Porque era esse o meu papel. Se eu pensava assim ou não, não importava. A ânsia, a dor e o êxtase deles… são os ingredientes com que se fazem as Experiências Enlatadas.</color>",
+                    "speaker": "Mãe"
+                }
+            ]
+        },
+        {
+            "key": "NAR_SISYP_MID_9",
+            "texts": [
+                {
+                    "index": 0,
+                    "text": "<color=#ffe066>Quer que eu diga quanto falta até o topo?</color>",
+                    "speaker": "Kromer"
+                },
+                {
+                    "index": 1,
+                    "text": "<color=#ffe066>Tá curioso? Tá morrendo de curiosidade?</color>",
+                    "speaker": "Kromer"
+                },
+                {
+                    "index": 2,
+                    "text": "<color=#ffe066>Pode ser que tenham passado da metade, que o topo esteja logo ali, ou então… pfft, vai ver só saíram agora da linha de partida?</color>",
+                    "speaker": "Kromer"
+                }
+            ]
+        },
+        {
+            "key": "NAR_SISYP_LATE_1",
+            "texts": [
+                {
+                    "index": 0,
+                    "text": "<color=#ebcaa2>Pode parar, se quiser.</color>",
+                    "speaker": "Jeanne"
+                },
+                {
+                    "index": 1,
+                    "text": "<color=#ffe066>Parar não pode!</color>",
+                    "speaker": "Kromer"
+                },
+                {
+                    "index": 2,
+                    "text": "<color=#7d7d7d>Suportar todo o peso e apenas subir: eis o dever do pecador.</color>",
+                    "speaker": "O Padre"
+                },
+                {
+                    "index": 3,
+                    "text": "<color=#cf0000>O topo não é o que importa, Meursault. O que importa é…</color>",
+                    "speaker": "Mãe"
+                }
+            ]
+        },
+        {
+            "key": "NAR_SISYP_LATE_2",
+            "texts": [
+                {
+                    "index": 0,
+                    "text": "<color=#e1b643>As pessoas pensam que, sem resultado, o processo não tem sentido.</color>",
+                    "speaker": "Carmen"
+                },
+                {
+                    "index": 1,
+                    "text": "<color=#e1b643>Mas a gente come e volta a ter fome,</color>",
+                    "speaker": "Carmen"
+                },
+                {
+                    "index": 2,
+                    "text": "<color=#e1b643>toma banho e volta a se sujar,</color>",
+                    "speaker": "Carmen"
+                },
+                {
+                    "index": 3,
+                    "text": "<color=#e1b643>dorme e volta a ter sono… e, mesmo sabendo de tudo isso, a gente…</color>",
+                    "speaker": "Carmen"
+                },
+                {
+                    "index": 4,
+                    "text": "<color=#e1b643>…prepara o jantar, esquenta a água do banho e apaga a luz desejando boa-noite.</color>",
+                    "speaker": "Carmen"
+                },
+                {
+                    "index": 5,
+                    "text": "<color=#e1b643>Meur, por que você está subindo esta colina?</color>",
+                    "speaker": "Carmen"
+                },
+                {
+                    "index": 6,
+                    "text": "<color=#e1b643>Você podia ter se enrolado naquelas correntes e encontrado a sua própria paz.</color>",
+                    "speaker": "Carmen"
+                }
+            ]
+        },
+        {
+            "key": "NAR_SISYP_ARRIVE",
+            "texts": [
+                {
+                    "index": 0,
+                    "text": "<color=#e1b643>Você finalmente chegou. Ao topo desta colina.</color>",
+                    "speaker": "Carmen"
+                },
+                {
+                    "index": 1,
+                    "text": "<color=#e1b643>Agora pode soltar as mãos.</color>",
+                    "speaker": "Carmen"
+                },
+                {
+                    "index": 2,
+                    "text": "<color=#e1b643>A pedra vai rolar lá para baixo de novo. Mas… não é isso que importa, né?</color>",
+                    "speaker": "Carmen"
+                },
+                {
+                    "index": 3,
+                    "text": "<color=#e1b643>Agora venha se encontrar com aquela criança, com o Grand Magasin e <i>comigo</i>.</color>",
+                    "speaker": "Carmen"
+                },
+                {
+                    "index": 4,
+                    "text": "<color=#e1b643>A pedra vai rolar para baixo de novo. Mas tudo bem.</color>",
+                    "speaker": "Carmen"
+                }
+            ]
+        },
+        {
+            "key": "NAR_SISYP_FINALE",
+            "texts": [
+                {
+                    "index": 0,
+                    "text": "<color=#e1b643>Agora, venha me encontrar.</color>",
+                    "speaker": "Carmen"
+                },
+                {
+                    "index": 1,
+                    "text": "<color=#ebcaa2>Agora, venha me encontrar.</color>",
+                    "speaker": "Jeanne"
+                },
+                {
+                    "index": 2,
+                    "text": "<color=#7d7d7d>Agora, venha me encontrar.</color>",
+                    "speaker": "O Padre"
+                },
+                {
+                    "index": 3,
+                    "text": "<color=#ffe066>Agora, venha me encontrar.</color>",
+                    "speaker": "Kromer"
+                },
+                {
+                    "index": 4,
+                    "text": "<color=#cf0000>Agora, venha me encontrar.</color>",
+                    "speaker": "Mãe"
+                }
+            ]
+        },
+        {
+            "key": "NAR_SISYP_HOKMA",
+            "texts": [
+                {
+                    "index": 0,
+                    "text": "Você precisa poder ser você.\nSem se prender a nada.",
+                    "speaker": ""
+                },
+                {
+                    "index": 1,
+                    "text": "Um rio que existe no ponto mais fundo do mundo.",
+                    "speaker": ""
+                },
+                {
+                    "index": 2,
+                    "text": "Já que nascemos humanos, não há como não sermos influenciados pelo sonho da humanidade que esse rio partilha.\nEu não nego nem isso. Afinal, é uma característica humana.",
+                    "speaker": ""
+                },
+                {
+                    "index": 3,
+                    "text": "Mas uma cultura criada depois, coisas que alguém decidiu, não devem determinar a forma.",
+                    "speaker": ""
+                },
+                {
+                    "index": 4,
+                    "text": "Quero que você possa ser você, nem que seja uma única vez. Quero que todas as pessoas possam experimentar ser elas mesmas, nem que seja uma única vez.",
+                    "speaker": ""
+                },
+                {
+                    "index": 5,
+                    "text": "Quero dar essa oportunidade, a força para que isso seja possível.",
+                    "speaker": ""
+                },
+                {
+                    "index": 6,
+                    "text": "Meu colega mais novo, que durante muito tempo firmou, obstinado, suas próprias descobertas e ideias, passou a pensar diferente de mim.",
+                    "speaker": ""
+                },
+                {
+                    "index": 7,
+                    "text": "Agora Ayin herdou os valores que o meu eu do passado tentou fazer valer e quer pôr nas mãos das pessoas… ferramentas, roupas.",
+                    "speaker": ""
+                },
+                {
+                    "index": 8,
+                    "text": "Mesmo assim, a minha resposta continua sendo esta.",
+                    "speaker": ""
+                },
+                {
+                    "index": 9,
+                    "text": "Você precisa poder ser você.\nSem se prender a nada.",
+                    "speaker": ""
+                },
+                {
+                    "index": 10,
+                    "text": "",
+                    "speaker": ""
+                }
+            ]
+        }
+    ]
+}

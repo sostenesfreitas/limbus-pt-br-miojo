@@ -1,0 +1,10 @@
+{"dataList":[
+{"key":"Q1001","description":"Voltar ao banheiro"},
+{"key":"Q1011","title":"Explorar o Grand Magasin","description":"Que estranho. Voltamos ao banheiro, todos agem como se não se lembrassem de nada e Meursault não está em lugar nenhum. Não pode ter sido tudo um sonho. Por ora, vamos dar uma olhada no Grand Magasin.","steps":[{"index":0,"goalDescription1":"Explorar o Grand Magasin"}]},
+{"key":"Q1013","title":"Ir ao Pavilhão Casual","description":"Ainda bem que não parece ter sido um sonho. Por ora, vamos seguir em frente. O primeiro passo é achar Meursault, que deve estar em algum lugar. Quem sabe naquela mesma loja da última vez?","steps":[{"index":0,"goalDescription1":"Ir ao Pavilhão Casual"}]},
+{"key":"Q1021","title":"Encontrar Meursault","description":"Meursault deve estar em algum lugar por aqui. Vamos encontrá-lo e falar com ele.","steps":[{"index":0,"goalDescription1":"Falar com Meursault"}]},
+{"key":"Q1022","title":"A Saída dos Manequins","description":"Para levar Meursault conosco, precisamos atender ao pedido de Mimosa, do Pavilhão Casual. Vamos acabar logo com os Manequins e sair daqui.","steps":[{"index":0,"goalDescription1":"Procurar os Manequins"}]},
+{"key":"Q1023","title":"A Saída dos Manequins 2","description":"Não há por que esticar mais a conversa. Vamos fazer os Manequins se retirarem logo.","steps":[{"index":0,"goalDescription1":"Fazer os Manequins se retirarem"},{"index":1,"goalDescription1":"Voltar até Mimosa"}]},
+{"key":"Q1031","title":"Sair do 1º andar","description":"Felizmente, a situação está melhor do que da primeira vez. Agora precisamos chegar a outro resultado. A prioridade é sair do 1º andar. Vamos deixar logo o Pavilhão Casual e ir à próxima loja.","steps":[{"index":0,"goalDescription1":"Sair do Pavilhão Casual"}]},
+{"key":"Q1064","title":"Pegar a escada rolante para o 2º andar","description":"Encontramos um tal de Dubois, que já tinha falado conosco da última vez. Mas não há tempo para uma conversa longa. Vamos logo ao próximo andar.","steps":[{"index":0,"goalDescription1":"Pegar a escada rolante para o 2º andar"}]}
+]}

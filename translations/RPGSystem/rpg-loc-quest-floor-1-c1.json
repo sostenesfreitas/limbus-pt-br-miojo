@@ -1,0 +1,103 @@
+﻿{
+    "dataList": [
+        {
+            "key": "Q1000",
+            "title": "오프닝",
+            "description": "로딩 직후 오프닝 연출(S1001B) 재생용 숨김 퀘스트",
+            "steps": [
+                {
+                    "index": 0
+                }
+            ]
+        },
+        {
+            "key": "Q1011",
+            "title": "Aceitar o que está para acontecer no Pavilhão de Beleza",
+            "description": "O desfecho não mudou. O que faremos agora? Saí do banheiro sem pensar.\nPreciso aceitar o que está para acontecer e achar Meursault depressa.",
+            "steps": [
+                {
+                    "index": 0
+                }
+            ]
+        },
+        {
+            "key": "Q1012",
+            "title": "일행 합류",
+            "description": "크로머 조우 컷씬",
+            "steps": [
+                {
+                    "index": 0,
+                    "goalDescription1": "크로머와의 조우"
+                }
+            ]
+        },
+        {
+            "key": "Q1014",
+            "title": "???",
+            "description": "Parece que há algo escondido.",
+            "steps": [
+                {
+                    "index": 0,
+                    "goalDescription1": "???"
+                }
+            ]
+        },
+        {
+            "key": "Q1015",
+            "title": "???",
+            "description": "Parece que há algo escondido.",
+            "steps": [
+                {
+                    "index": 0,
+                    "goalDescription1": "???"
+                }
+            ]
+        },
+        {
+            "key": "Q1016",
+            "title": "???",
+            "description": "Parece que há algo escondido.",
+            "steps": [
+                {
+                    "index": 0,
+                    "goalDescription1": "???"
+                }
+            ]
+        },
+        {
+            "key": "Q1017",
+            "title": "???",
+            "description": "Parece que há algo escondido.",
+            "steps": [
+                {
+                    "index": 0,
+                    "goalDescription1": "???"
+                }
+            ]
+        },
+        {
+            "key": "Q1064",
+            "title": "Para o 2º andar",
+            "steps": [
+                {
+                    "index": 0,
+                    "goalDescription1": "Chegar ao 2º andar"
+                }
+            ]
+        },
+        {
+            "key": "Q1018",
+            "title": "???",
+            "description": "(히든) 못 획득 시 대화",
+            "steps": [
+                {
+                    "index": 0
+                }
+            ]
+        },
+        {
+            "key": "Q1001",
+            "title": "퀘스트1 - 시작"
+        }
+    ]
+}

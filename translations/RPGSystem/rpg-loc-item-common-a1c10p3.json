@@ -1,0 +1,51 @@
+﻿{
+    "dataList": [
+        {
+            "key": "I990931",
+            "displayName": "Cachecol",
+            "statText": "<color=#fe4b48>Dano</color> dos ataques no Simbólico +350\nNo Simbólico, os <color=#00ff9c>PV</color> não caem abaixo de 1",
+            "description": "Cachecol entregue pela mulher de azul que se parece com Demian. Quem o traz consigo se sente protegido de tudo.\n\nNão dá para saber se é compaixão pelo fracasso ou incentivo pelo percurso, mas sente-se nele um calor como o do mar.\n\nO mar assusta, porque não se conhece sua profundidade, e, ainda assim, parece capaz de acolher tudo."
+        },
+        {
+            "key": "I990430",
+            "displayName": "Broche Gasto",
+            "statText": "Em combate no Sombrio, quando um aliado se torna alvo do Peso de Ataque de um inimigo, concede a ele, imediatamente antes do golpe, Escudo equivalente a 15% dos <color=#00ff9c>PV</color> máximos\n- 2 vezes por Encontro\n\nEm combate no Sombrio, quando um aliado ou inimigo morre, inflige 2 de <color=#F8C200>Restrição</color> em todos os inimigos no próximo turno\n- 1 vez por turno",
+            "description": "Criado por um ser que, como qualquer outro, entrou pelo 1º andar como estrangeiro, tornou-se cliente e, ao fim de muito tempo, virou Gerente de Andar.\n\nÉ o resquício de quem suportou os anos e as eras, suportou e suportou, até enfim se tornar capaz de suportar."
+        },
+        {
+            "key": "I990502",
+            "displayName": "Autoridade",
+            "statText": "Em combate no Sombrio, ao iniciar um Embate contra um alvo de Velocidade maior que a própria, inflige 1 de <color=#F8C200>Restrição</color> no alvo no próximo turno\n- 1 vez por turno\n\nEm combate no Sombrio, <color=#fe4b48>Dano</color> causado a alvos de Velocidade menor que a própria +10%",
+            "description": "Havia um papel, um trabalho que lhe foi atribuído.\n\nO trabalho era manualizado e padronizado: bater ponto na Torre Sisyphe, repetir as mesmas falas e fazer as transmissões.\n\nComo qualquer empregado, ele espera a hora de ir embora.\n\nMas tinha uma convicção: a de que o Sistema Sisyphe precisava ser mantido, de verdade, pelo bem da N Corp. e da Cidade.\n\nComo aquele que haveria de cravar os pregos e o encarregado do martelo, o pavio dessa convicção era firme."
+        },
+        {
+            "key": "I990503",
+            "displayName": "Ingestão",
+            "statText": "Em combate no Sombrio, ao vencer um Embate, <color=#00ff9c>recupera PV</color> equivalentes a (Poder Final da Habilidade x 1,5) (1 vez por turno por Identidade)\n- Para Habilidades de E.G.O, aplica-se 1 em vez de 1,5 (arredondado para baixo)\n- A Identidade que ativou esta <color=#00ff9c>recuperação</color> ganha 1 de <color=#fe4b48>Dano</color> Aumentado no próximo turno (1 vez por turno por Identidade)",
+            "description": "Come, come, e continua com fome. É assim com todos; só muda o grau. Mesmo satisfeito agora, volta-se a ter fome.\n\nPara esta criança, só que esse intervalo é anormalmente curto. Nasceu para ter fome.\n\nNasceu pregada como um deus de quem se espera que continue comendo."
+        },
+        {
+            "key": "I990003",
+            "displayName": "Corda",
+            "description": "Corda. A corda fixa o alvo de um modo diferente do prego. Há muita diferença entre cravar e amarrar."
+        },
+        {
+            "key": "I990005",
+            "displayName": "Imobilidade",
+            "statText": "No Simbólico, o <color=#F8C200>tempo de carga do Garde</color> de nível 3 passa a ser igual ao do Garde de nível 1\n- Ao completar a carga, o <color=#F8C200>Garde</color> sempre é ativado no <color=#F8C200>nível 3</color>\n\nNo Simbólico, o alcance do <color=#F8C200>2º golpe do combo</color> aumenta em 1 casa para a esquerda e para a direita\n- Esse alcance lateral adicional não é afetado por efeitos de aumento de alcance\n\nEm combate no Simbólico, quando o Carcereiro invoca o jogador para um local específico,\n- os candelabros que caem no local podem ser danificados e destruídos (ao destruir um candelabro, <color=#00ff9c>recupera 1 PV</color>)\n- <color=#fe4b48>Dano</color> sofrido do Carcereiro nesse combate no Simbólico -25%",
+            "description": "Só existe desacelerar infinitamente; a parada completa não existe. Nem como ideia ela pode ser imaginada. É essa a estrutura do ser humano.\n\nO poder do Carcereiro torna isso concreto. Para.\n\n\"Não, não é assim. As palavras 'comigo não é assim' querem irromper de dentro de mim.\"\n\nEle há de quebrar o que está parado e resistir.\nPorque essa sensação veio à tona."
+        },
+        {
+            "key": "I990935",
+            "displayName": "Leque Gasto pelo Tempo",
+            "statText": "Em combate no Sombrio, <color=#fe4b48>Dano</color> causado aos inimigos por Identidades afiliadas a Sisyphe +10%",
+            "description": "Este suportou o tempo junto com o desgaste do Grand Magasin, costurando suas cicatrizes com pano.\n\nEis o símbolo de que se derrotou quem suportou esse tempo e desmoronou."
+        },
+        {
+            "key": "I990936",
+            "displayName": "Sapatos de Flores Tingidos de Vermelho",
+            "statText": "Em combate no Sombrio, no Início de Turno, entre as Identidades em Atordoamento, a 1 com a menor proporção de PV <color=#F8C200>se recupera do Atordoamento</color> e <color=#00ff9c>recupera PV</color> equivalentes a 20% dos seus PV máximos. Se for afiliada à Le Rouge, em vez de recuperar PV, recebe 2 de <color=#fe4b48>Poder de Ataque Aumentado</color> (até 2 vezes por Encontro)",
+            "description": "Os sapatos de flores em que pairava o aroma residual da primavera parecem já não ser os mesmos, cobertos pelo abjeto.\n\nMas estes sapatos, que ainda sopram uma leve brisa primaveril do meio daquela viscosidade…\n\nguardam o aroma residual dos dias em que caminhamos com Pwie."
+        }
+    ]
+}

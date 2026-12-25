@@ -1,0 +1,639 @@
+﻿{
+    "dataList": [
+        {
+            "id": 0,
+            "place": "Sala Iluminada, 7º andar",
+            "model": "싱클레어",
+            "content": "Se este é o último andar… onde está o Ramo Dourado…?"
+        },
+        {
+            "id": 1,
+            "model": "로쟈",
+            "content": "Pois é. Esta sala… tá completamente vazia."
+        },
+        {
+            "id": 2,
+            "model": "파우스트",
+            "content": "Dante."
+        },
+        {
+            "id": 3,
+            "model": "단테",
+            "content": "<Sinto a presença do Ramo Dourado… <i>muito</i> perto daqui.>"
+        },
+        {
+            "id": 4,
+            "model": "단테",
+            "content": "<Só que… não sei em que direção…>"
+        },
+        {
+            "id": 5,
+            "model": "잔느",
+            "content": "O Ramo Dourado está… muito perto e, ao mesmo tempo, longe."
+        },
+        {
+            "id": 6,
+            "model": "잔느",
+            "content": "Lá fora… do Grand Magasin Sisyphe. Não neste espaço mental, mas naquele prédio material… onde sonham os condenados à Pena de Sisyphe."
+        },
+        {
+            "id": 7,
+            "model": "이스마엘",
+            "content": "Então, desde o começo, nunca houve um jeito de levar o Ramo Dourado daqui? Esse padrão me parece familiar…"
+        },
+        {
+            "id": 8,
+            "model": "뫼르소",
+            "content": "......."
+        },
+        {
+            "id": 9,
+            "model": "잔느",
+            "content": "…Eu avisei, ma puce."
+        },
+        {
+            "id": 10,
+            "model": "잔느",
+            "content": "Que o desfecho não mudaria."
+        },
+        {
+            "id": 11,
+            "model": "단테",
+            "content": "<Então… que lugar é este?>"
+        },
+        {
+            "id": 12,
+            "model": "단테",
+            "content": "<Todos os andares do Grand Magasin… tinham uma função, fosse ela qual fosse.>"
+        },
+        {
+            "id": 13,
+            "model": "뫼르소",
+            "content": "O Gerente… observa que todos os andares do Grand Magasin… tinham uma função, fosse ela qual fosse, e por isso se pergunta o que é este lugar."
+        },
+        {
+            "id": 14,
+            "model": "잔느",
+            "content": "Huhu."
+        },
+        {
+            "id": 15,
+            "model": "잔느",
+            "content": "Uns três dias depois de cair no Grand Magasin Sisyphe… a maioria dos clientes começa a se adaptar ao ambiente."
+        },
+        {
+            "id": 16,
+            "model": "잔느",
+            "content": "Passada uma semana, fazem compras, vestem roupas, começam a juntar olhos…"
+        },
+        {
+            "id": 17,
+            "model": "잔느",
+            "content": "Lá pela segunda semana, entram para a Le Rouge ou para a Le Noir, ou seguem a moda sem pensar muito."
+        },
+        {
+            "id": 18,
+            "model": "잔느",
+            "content": "E, assim… pouco a pouco, deixam de ser estrangeiros."
+        },
+        {
+            "id": 19,
+            "model": "잔느",
+            "content": "Eu me lembro de quando vocês entraram aqui pela primeira vez. Desnorteados… questionando tudo, estranhando tudo."
+        },
+        {
+            "id": 20,
+            "model": "잔느",
+            "content": "Por que essa gente cata olhos do chão? Por que não podemos tocar em nada? O que é essa Le Rouge, e o que é essa Le Noir? Por que são tão obcecados por roupas… por que se prendem tanto ao brilho dourado…"
+        },
+        {
+            "id": 21,
+            "model": "잔느",
+            "content": "Que esquisito. Por que este lugar é assim?"
+        },
+        {
+            "id": 22,
+            "model": "잔느",
+            "content": "E agora vocês estão nesta sala, tateando atrás dos vestígios do Grand Magasin… Ma puce, parece que os seus novos colegas de trabalho… se tornaram excelentes clientes."
+        },
+        {
+            "id": 23,
+            "model": "오티스",
+            "content": "…O que queremos saber é sobre este lugar."
+        },
+        {
+            "id": 24,
+            "model": "오티스",
+            "content": "Um espaço deste tamanho não existiria sem razão alguma."
+        },
+        {
+            "id": 25,
+            "model": "잔느",
+            "content": "Ai, que sufoco. Nada existe sem razão, <i>é claro</i>. Essa ideia que vocês acham tão natural…"
+        },
+        {
+            "id": 26,
+            "model": "잔느",
+            "content": "Essa expectativa de que, é claro, há uma razão para existir… é justamente a maldição."
+        },
+        {
+            "id": 27,
+            "model": "잔느",
+            "content": "Este lugar que vocês acabaram vendo… bem, é o meu quarto. O terraço do Grand Magasin, um lugar que não era <i>nada</i>."
+        },
+        {
+            "id": 28,
+            "model": "잔느",
+            "content": "No Grand Magasin Sisyphe há uma infinidade de coisas pregadas, mas… só este lugar eu deixei livre."
+        },
+        {
+            "id": 29,
+            "model": "잔느",
+            "content": "A minha origem, que olhar algum jamais conteve. Um domínio do nada, que <i>não é</i> coisa alguma que se possa imaginar."
+        },
+        {
+            "id": 30,
+            "model": "잔느",
+            "content": "Claro que isso agora vai virar história antiga. Pregado pelos olhares que você trouxe, este quarto vai ser definido como <i>alguma coisa</i>. Num quarto em que entrou a luz… sempre se forma sombra, não é?"
+        },
+        {
+            "id": 31,
+            "model": "히스클리프",
+            "content": "…Fala sério, não fui só eu que não entendi, né?"
+        },
+        {
+            "id": 32,
+            "model": "그레고르",
+            "content": "Tirando que isto aqui é uma sala vazia… e iluminada, eu não entendi nada…"
+        },
+        {
+            "id": 33,
+            "model": "잔느",
+            "content": "Tudo bem. Não falei esperando que me compreendessem."
+        },
+        {
+            "id": 34,
+            "model": "잔느",
+            "content": "Mas… você compreendeu, não é, ma puce?"
+        },
+        {
+            "id": 35,
+            "model": "잔느",
+            "content": "Porque nós dois… vivemos dentro desse medo há muito, muito tempo."
+        },
+        {
+            "id": 36,
+            "model": "뫼르소",
+            "content": "…Sim."
+        },
+        {
+            "id": 37,
+            "model": "홍루",
+            "content": "Medo… do que a senhora está falando?"
+        },
+        {
+            "id": 38,
+            "model": "잔느",
+            "content": "…Então é daí que eu preciso começar. Que longe."
+        },
+        {
+            "id": 39,
+            "model": "잔느",
+            "content": "Mas… está bem. Aos clientes que vão ficar por muito tempo neste Grand Magasin, a vocês que querem pregar no lugar a pessoa que me compreende…"
+        },
+        {
+            "id": 40,
+            "model": "잔느",
+            "content": "eu vou contar. Sobre o meu mundo. E sobre o mundo de ma puce."
+        },
+        {
+            "id": 41,
+            "content": "Jeanne dá uma volta sobre si mesma e contempla o vazio. O quarto, que era todo branco, começa a se colorir como um novo espaço."
+        },
+        {
+            "id": 42,
+            "model": "잔느",
+            "content": "Desde os oito anos, eu já vivia cansada."
+        },
+        {
+            "id": 43,
+            "model": "잔느",
+            "content": "Muitas vezes eu pensava que o mundo me amarrava com força demais."
+        },
+        {
+            "id": 44,
+            "place": "Globo de Neve, 7º andar",
+            "model": "잔느",
+            "content": "Até que, um dia, meus olhos se encontraram com um globo de neve exposto do outro lado de uma vitrine."
+        },
+        {
+            "id": 45,
+            "model": "잔느",
+            "content": "Dentro da esfera de vidro transparente, nevava numa cidadezinha…"
+        },
+        {
+            "id": 46,
+            "model": "잔느",
+            "content": "e uma pessoinha que morava numa casinha… olhava para um bonequinho de neve."
+        },
+        {
+            "id": 47,
+            "model": "잔느",
+            "content": "Fiquei olhando um bom tempo e, de repente, me veio um pensamento."
+        },
+        {
+            "id": 48,
+            "model": "잔느",
+            "content": "Aquela criancinha… será que ela sabe o que significa o boneco de neve à sua frente? E os flocos?"
+        },
+        {
+            "id": 49,
+            "model": "잔느",
+            "content": "Será que ela sabe que, do outro lado do vidro transparente… um gigante a observa?"
+        },
+        {
+            "id": 50,
+            "model": "잔느",
+            "content": "E então desviei o olhar e observei o que havia ao meu redor…"
+        },
+        {
+            "id": 51,
+            "model": "잔느",
+            "content": "E uma vertigem insuportável pousou no meu corpo inteiro, como neve em flocos grossos, acredita?"
+        },
+        {
+            "id": 52,
+            "model": "잔느",
+            "content": "Acho que foi a partir daí. Meu vestido azul, o poste de luz piscando, a pasta de trabalho que esbarrou em mim ao passar…"
+        },
+        {
+            "id": 53,
+            "model": "잔느",
+            "content": "As pessoas que passavam, e tudo o que havia crescido neste mundo horrível… Comecei a achar tudo aquilo <i>nauseante</i>."
+        },
+        {
+            "id": 54,
+            "model": "잔느",
+            "content": "Até os quinze anos, passei por uma infinidade de hospitais."
+        },
+        {
+            "id": 55,
+            "model": "잔느",
+            "content": "Que experiência tinha me feito mal, que órgão do meu corpo estava com defeito, que remédio e que experiência eu precisava tomar pra sarar…"
+        },
+        {
+            "id": 56,
+            "model": "잔느",
+            "content": "Mas… foi inútil. Vieram as noites manchadas de medo, de pavor e de insônia… e os longos dias de exílio só continuaram."
+        },
+        {
+            "id": 57,
+            "model": "잔느",
+            "content": "O problema não era esse. Essa sensação… desde o começo, não era algo que os outros pudessem diagnosticar."
+        },
+        {
+            "id": 58,
+            "model": "잔느",
+            "content": "Foi então que, de súbito, e para sempre, eu caí em desespero. Sabe por quê?"
+        },
+        {
+            "id": 59,
+            "model": "뫼르소",
+            "content": "Porque o mundo… não havia mudado em nada."
+        },
+        {
+            "id": 60,
+            "model": "잔느",
+            "content": "Isso. O mundo continuava no mesmo lugar. A única coisa diferente era eu."
+        },
+        {
+            "id": 61,
+            "model": "잔느",
+            "content": "Depois daquilo, a parede continuou sendo sempre parede, e a cadeira, sempre cadeira. As pessoas continuaram conversando, a Cidade continuou girando no seu ritmo regular…"
+        },
+        {
+            "id": 62,
+            "model": "잔느",
+            "content": "E só eu achava tudo aquilo estranho, tão estranho que me tirava o ar."
+        },
+        {
+            "id": 63,
+            "model": "잔느",
+            "content": "Por isso… decidi guardar só para mim. A vertigem, o medo, a existência, <i>tudo</i>."
+        },
+        {
+            "id": 64,
+            "model": "뫼르소",
+            "content": "......."
+        },
+        {
+            "id": 65,
+            "model": "뫼르소",
+            "content": "Foi por isso, Jeanne, que você pôde se tornar um Gigante."
+        },
+        {
+            "id": 66,
+            "model": "잔느",
+            "content": "Foi. Virei um Gigante. E sabe de uma coisa? A sala onde eu trabalho… é parecida com este quarto."
+        },
+        {
+            "id": 67,
+            "model": "잔느",
+            "content": "A sala dos Gigantes, que constroem e vigiam este imenso Grand Magasin… é vazia assim. Para que nada possa nos pregar."
+        },
+        {
+            "id": 68,
+            "model": "뫼르소",
+            "content": "…Eu sei. Você me contou, e minha mãe também."
+        },
+        {
+            "id": 69,
+            "model": "돈키호테",
+            "content": "Numa sala vazia como esta… de que modo podeis trabalhar?"
+        },
+        {
+            "id": 70,
+            "model": "잔느",
+            "content": "Os Gigantes chegam ao trabalho todo dia, sentam-se na sala… e leem o manual. Com as nossas Vozes, instigamos todo tipo de conflito e de atitude, para que os clientes do Grand Magasin produzam experiências de qualidade."
+        },
+        {
+            "id": 71,
+            "model": "잔느",
+            "content": "Depois… na Torre Sisyphe, passam nessas experiências uma camada grossa de superfície, oca e difusa… e elas viram Experiências Enlatadas, distribuídas pela N Corp. e pela Cidade."
+        },
+        {
+            "id": 72,
+            "model": "잔느",
+            "content": "No mercado, no cinema, no parque, em casa, no Grand Magasin… as pessoas comem as experiências feitas aqui."
+        },
+        {
+            "id": 73,
+            "place": -1,
+            "model": "잔느",
+            "content": "É assim que definimos a vida delas, a alegria, a raiva, a tristeza e o prazer… Colando só uma superfície convincente."
+        },
+        {
+            "id": 74,
+            "place": "???",
+            "model": "단테",
+            "content": "<O lugar mudou de novo.>"
+        },
+        {
+            "id": 75,
+            "place": "Torre Sisyphe da N Corp.",
+            "model": "뫼르소",
+            "content": "…Esta é a Torre Sisyphe… onde eu trabalhava."
+        },
+        {
+            "id": 76,
+            "model": "잔느",
+            "content": "Isso. Aqui você cravava pregos, com afinco, numa infinidade de experiências."
+        },
+        {
+            "id": 77,
+            "model": "잔느",
+            "content": "Eu já tinha ouvido muito sobre você. O filho do Gigante, a maior elite da Torre Sisyphe, o próximo diretor da fábrica, o mais jovem dos Que Cravam Pregos… Mas nada disso me despertou interesse."
+        },
+        {
+            "id": 78,
+            "model": "뫼르소",
+            "content": "O que atraiu o seu olhar… não foi essa avaliação dos outros… mas a afinidade que sentiu quando os nossos olhos se cruzaram."
+        },
+        {
+            "id": 79,
+            "model": "잔느",
+            "content": "O estranhamento que eu sinto e o que você sente… são diferentes na raiz… e, ainda assim, podíamos nos compreender."
+        },
+        {
+            "id": 80,
+            "model": "잔느",
+            "content": "Eu me lembro bem da sua expressão: mesmo empilhando as latas com todo o cuidado… você franzia a testa, como se não compreendesse."
+        },
+        {
+            "id": 81,
+            "model": "뫼르소",
+            "content": "…Por mais que se disponham as coisas em ordem, elas não convergem para um único significado."
+        },
+        {
+            "id": 82,
+            "model": "뫼르소",
+            "content": "Pelo contrário… na indiferença de umas pelas outras, o estranhamento de cada uma se revelava ainda mais."
+        },
+        {
+            "id": 83,
+            "model": "뫼르소",
+            "content": "A regularidade nunca me trouxe paz."
+        },
+        {
+            "id": 84,
+            "model": "잔느",
+            "content": "…Porque você não sabia por que a regra existia. Regras, verdades… essas coisas insistem em nos empurrar para algum lugar… mas os motivos são sempre uma coleção de inutilidades."
+        },
+        {
+            "id": 85,
+            "model": "잔느",
+            "content": "Entre os que são como nós, só o Padre deve conseguir sustentar a vida com isso. Buscar paz diante de regras, de verdades, de algo absoluto… é o jeito dele de se debater."
+        },
+        {
+            "id": 86,
+            "model": "잔느",
+            "content": "Ma puce, eu não consigo entender de jeito nenhum em nome do que você quer fazer, de novo, uma escolha inútil."
+        },
+        {
+            "id": 87,
+            "model": "잔느",
+            "content": "…Se é para se deixar levar assim, melhor seria se entregar à luz do sol."
+        },
+        {
+            "id": 88,
+            "model": "뫼르소",
+            "content": "…Jeanne, então você também ouvia."
+        },
+        {
+            "id": 89,
+            "model": "잔느",
+            "content": "Ouço. Aquela voz cálida… e maravilhosa. Neste exato momento, inclusive."
+        },
+        {
+            "id": 90,
+            "model": "잔느",
+            "content": "…Por isso quero saber. O que a luz do sol sussurra para você."
+        },
+        {
+            "id": 91,
+            "model": "뫼르소",
+            "content": "A luz do sol… me diz que posso ficar assim, como estou."
+        },
+        {
+            "id": 92,
+            "model": "뫼르소",
+            "content": "Que, sem ser aprisionado pelos olhares, mesmo com incontáveis correntes enroladas no corpo… ela pode me ajudar a viver em silêncio… numa terna indiferença."
+        },
+        {
+            "id": 93,
+            "model": "잔느",
+            "content": "Mas você insiste em recusar a luz do sol. Será que… por causa da sua mãe?"
+        },
+        {
+            "id": 94,
+            "model": "뫼르소",
+            "content": "......."
+        },
+        {
+            "id": 95,
+            "model": "잔느",
+            "content": "Você continua calado, hein?"
+        },
+        {
+            "id": 96,
+            "model": "잔느",
+            "content": "Mas você também sabe. A luz do sol…"
+        },
+        {
+            "id": 97,
+            "model": "잔느",
+            "content": "nos <i>compreende</i>."
+        },
+        {
+            "id": 98,
+            "place": "Passado, Sala Iluminada, 7º andar",
+            "model": "잔느",
+            "content": "E pensar que, neste Grand Magasin… alguém consegue fazer com que nós, os Gigantes, ouçamos a sua voz."
+        },
+        {
+            "id": 99,
+            "model": "잔느",
+            "content": "A Voz das Vozes. Será que você… é algum deus sábio, que sabe de tudo?"
+        },
+        {
+            "id": 100,
+            "model": "카르멘",
+            "content": "<color=#E1B643>Eu não sou uma deusa. Muito menos sábia.</color>"
+        },
+        {
+            "id": 101,
+            "model": "카르멘",
+            "content": "<color=#E1B643>Eu só… sou uma pessoa sincera com os próprios sentimentos e que tem um objetivo claro. Nada mais.</color>"
+        },
+        {
+            "id": 102,
+            "model": "잔느",
+            "content": "Você… é uma <i>pessoa?</i>"
+        },
+        {
+            "id": 103,
+            "model": "카르멘",
+            "content": "<color=#E1B643>Apesar da forma, sou uma pessoa, sim.</color>"
+        },
+        {
+            "id": 104,
+            "model": "카르멘",
+            "content": "<color=#E1B643>Por isso sou imperfeita e tremo de ansiedade.</color>"
+        },
+        {
+            "id": 105,
+            "model": "카르멘",
+            "content": "<color=#E1B643>E se houver alguém que a minha voz não alcance… Penso nisso.</color>"
+        },
+        {
+            "id": 106,
+            "model": "카르멘",
+            "content": "<color=#E1B643>Este Grand Magasin Sisyphe foi tão bem projetado, sefiroticamente falando, que não havia como alcançá-lo.</color>"
+        },
+        {
+            "id": 107,
+            "model": "잔느",
+            "content": "…Mas acabou alcançando. Infiltrou-se pelas rachaduras do Grand Magasin que desmorona."
+        },
+        {
+            "id": 108,
+            "model": "카르멘",
+            "content": "<color=#E1B643>Jeanne. Você ainda deve ter medo.\nMedo de precisar voltar a um mundo que insiste em pregá-la no lugar, em que você não pode ser você.</color>"
+        },
+        {
+            "id": 109,
+            "model": "잔느",
+            "content": "…Mas eu preciso voltar. Porque este mundo não existe de verdade."
+        },
+        {
+            "id": 110,
+            "model": "카르멘",
+            "content": "<color=#E1B643>O importante é ser como você é. No fim, o que importa é <i>você</i>.</color>"
+        },
+        {
+            "id": 111,
+            "model": "카르멘",
+            "content": "<color=#E1B643>A culpa, a missão, a responsabilidade… Um dia elas me esmagaram, e agora esmagam você.</color>"
+        },
+        {
+            "id": 112,
+            "model": "카르멘",
+            "content": "<color=#E1B643>Esses sentimentos não são <i>seus</i>, Jeanne. São valores padronizados que esta Cidade fabricou, sacrificando e esmagando você como bem entendeu.</color>"
+        },
+        {
+            "id": 113,
+            "place": "Sala Iluminada, 7º andar",
+            "model": "잔느",
+            "content": "Um eu moldado como ferramenta… o mínimo de morfemas para se comunicar… Já quebrei a cabeça com essas coisas também, mas…"
+        },
+        {
+            "id": 114,
+            "model": "잔느",
+            "content": "a Voz tem razão. Eu só quero ser eu. Não quero me recortar para caber no mundo deles."
+        },
+        {
+            "id": 115,
+            "model": "잔느",
+            "content": "Então, se você insiste em escolhas inúteis, em esperar uma diferença que nem existe, em ficar distorcendo o roteiro…"
+        },
+        {
+            "id": 116,
+            "model": "잔느",
+            "content": "vou ter que lhe mostrar, nem que seja no confronto."
+        },
+        {
+            "id": 117,
+            "model": "잔느",
+            "content": "Que nós podemos deixar de ter medo."
+        },
+        {
+            "id": 118,
+            "model": "잔느변신",
+            "content": "Que podemos ficar assim, como estamos."
+        },
+        {
+            "id": 119,
+            "model": "뫼르소엄마",
+            "teller": "Mãe",
+            "content": "Este sol que me olha, que me persegue! Esta voz!"
+        },
+        {
+            "id": 120,
+            "model": "뫼르소엄마",
+            "teller": "Mãe",
+            "content": "Eu a ouço desde que atravessei aquele dia longo e escuro, aquela noite longa e clara… E agora, neste instante, eu a sinto, sem parar!"
+        },
+        {
+            "id": 121,
+            "model": "검사",
+            "content": "Réu Meursault… por que matou a sua mãe?… Responda!"
+        },
+        {
+            "id": 122,
+            "place": -1,
+            "model": "카르멘",
+            "content": "<color=#E1B643>Sem ter de agradar a ninguém, sem se importar com o que ninguém pensa…\nvocê poderia <i>ser</i> simplesmente você… e <i>viver</i> apenas como você.</color>"
+        },
+        {
+            "id": 123,
+            "model": "카르멘",
+            "content": "<color=#E1B643>Eu ajudo você. Mesmo que ninguém compreenda, mesmo que seja uma cor só sua…\npara que possa pintar com ela o mundo inteiro…</color>"
+        },
+        {
+            "id": 124,
+            "place": "Sala Iluminada, 7º andar",
+            "model": "뫼르소",
+            "content": "…Que calor."
+        }
+    ]
+}

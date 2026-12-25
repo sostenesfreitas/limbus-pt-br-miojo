@@ -1,0 +1,212 @@
+﻿{
+    "dataList": [
+        {
+            "key": "Q-2000",
+            "title": "Explorar o Subsolo 2",
+            "description": "Chegamos ao Subsolo 2. Vamos seguir em frente.",
+            "steps": [
+                {
+                    "index": 0,
+                    "goalDescription1": "Explorar o Subsolo 2"
+                }
+            ]
+        },
+        {
+            "key": "Q-2001",
+            "title": "Ir ao Ninho de Novelos",
+            "description": "Descemos ao Subsolo 2. A irmã mais velha de Kromer nos falou de um lugar chamado Ninho de Novelos. Vamos para a esquerda.",
+            "steps": [
+                {
+                    "index": 0,
+                    "goalDescription1": "Ir ao Ninho de Novelos, à esquerda"
+                }
+            ]
+        },
+        {
+            "key": "Q-2002",
+            "title": "Sair do banheiro",
+            "description": "Íamos ao Ninho de Novelos, mas um monstro enorme e desconhecido veio atrás de nós e nos matou. Parece que foi por causa do Casulo Dourado que carregamos. Por ora, vamos sair do banheiro e procurar uma solução.",
+            "steps": [
+                {
+                    "index": 0,
+                    "goalDescription1": "Sair do banheiro"
+                }
+            ]
+        },
+        {
+            "key": "Q-2003",
+            "title": "Ir ao Ninho de Novelos 2",
+            "description": "Felizmente, parece que o monstro se ausentou por um momento. Vamos aproveitar a brecha e tentar ir ao Ninho de Novelos mais uma vez.",
+            "steps": [
+                {
+                    "index": 0,
+                    "goalDescription1": "Ir de novo ao Ninho de Novelos"
+                }
+            ]
+        },
+        {
+            "key": "Q-2004",
+            "title": "Conversar com a Gerente do Subsolo 2",
+            "description": "Chegamos em segurança ao Ninho de Novelos. Vejo a Gerente do Subsolo 2. Vamos perguntar se ela consegue fazer o Novelo Dourado a partir do Casulo Dourado.",
+            "steps": [
+                {
+                    "index": 0,
+                    "goalDescription1": "Falar com a Gerente do Subsolo 2"
+                }
+            ]
+        },
+        {
+            "key": "Q-2005",
+            "title": "Ir à Tinturaria",
+            "description": "A Gerente de Andar disse que, para fazer o Novelo Dourado, é preciso Tintura Dourada. Parece que dá para consegui-la com uma tal de Palette, da Tinturaria. Vamos à Tinturaria. É só sair para o corredor e seguir para cima.",
+            "steps": [
+                {
+                    "index": 0,
+                    "goalDescription1": "Ir à Tinturaria"
+                }
+            ]
+        },
+        {
+            "key": "Q-2006",
+            "title": "소문 수집/미사용",
+            "description": "Vamos coletar boatos escutando a conversa dos clientes que trabalham.",
+            "steps": [
+                {
+                    "index": 0,
+                    "goalDescription1": "Escutar a conversa dos clientes que trabalham"
+                },
+                {
+                    "index": 1,
+                    "goalDescription1": "Perguntar a um cliente que trabalha"
+                }
+            ]
+        },
+        {
+            "key": "Q-2007",
+            "title": "Encontrar Naked e negociar",
+            "description": "Para conseguir a Tintura Dourada, é preciso esperar uma fila absurda. Dizem que um Noir chamado Naked tem a senha mais próxima. Vamos encontrar Naked e negociar para ver se dá para comprar a Tintura Dourada.",
+            "steps": [
+                {
+                    "index": 0,
+                    "goalDescription1": "Encontrar Naked e negociar"
+                }
+            ]
+        },
+        {
+            "key": "Q-2008",
+            "title": "깊은 바다 염료 소문 수집/미사용",
+            "description": "",
+            "steps": [
+                {
+                    "index": 0,
+                    "goalDescription1": "Perguntar a um Noir em Espera"
+                }
+            ]
+        },
+        {
+            "key": "Q-2009",
+            "title": "Pedir a Palette a tintura L'Incolore",
+            "description": "Pelo visto, Naked não vai entregar a Tintura Dourada de mão beijada. Mas disse que a troca por uma tintura chamada L'Incolore, se a levarmos. Vamos voltar até Palette e perguntar se dá para conseguir L'Incolore.",
+            "steps": [
+                {
+                    "index": 0,
+                    "goalDescription1": "Pedir a Palette a tintura L'Incolore"
+                }
+            ]
+        },
+        {
+            "key": "Q-2010",
+            "title": "Estourar as lágrimas no depósito de tintura",
+            "description": "Felizmente, Palette disse que pode fazer L'Incolore na hora. Em troca, quer que a gente estoure lágrimas de cada cor. Parece que elas ficam no depósito de tintura, à direita. Vamos juntar 2 Tinturas Amarelas, 2 Tinturas Vermelhas e 2 Tinturas Azuis e levá-las a Palette.",
+            "steps": [
+                {
+                    "index": 0,
+                    "goalDescription1": "Juntar Tintura Amarela",
+                    "goalDescription2": "Juntar Tintura Vermelha",
+                    "goalDescription3": "Juntar Tintura Azul"
+                },
+                {
+                    "index": 1,
+                    "goalDescription1": "Entregar as tinturas a Palette"
+                }
+            ]
+        },
+        {
+            "key": "Q-2011",
+            "title": "Receber a Tintura Dourada de Naked",
+            "description": "Conseguimos a tintura L'Incolore com Palette. Aos meus olhos, não tem cor nenhuma, mas… por ora, vamos levá-la a Naked e perguntar se dá para trocá-la pela Tintura Dourada.",
+            "steps": [
+                {
+                    "index": 0,
+                    "goalDescription1": "Ir até Naked e trocar L'Incolore pela Tintura Dourada"
+                }
+            ]
+        },
+        {
+            "key": "Q-2012",
+            "title": "황금염료/미사용",
+            "description": "Vamos receber a Tintura Dourada de Palette.",
+            "steps": [
+                {
+                    "index": 0,
+                    "goalDescription1": "Receber a Tintura Dourada de Palette"
+                }
+            ]
+        },
+        {
+            "key": "Q-2013",
+            "title": "Ir até a Gerente do Subsolo 2",
+            "description": "Graças à atuação de Outis, Naked nos cedeu a Tintura Dourada. Agora vamos levá-la à Gerente do Subsolo 2.",
+            "steps": [
+                {
+                    "index": 0,
+                    "goalDescription1": "Ir até a Gerente do Subsolo 2"
+                }
+            ]
+        },
+        {
+            "key": "Q-2014",
+            "title": "Conter os invasores do Corredor",
+            "description": "Enquanto o fio era espremido do Casulo Dourado, ouviu-se algo vindo do corredor. Deve ser alguém que cobiça o Novelo Dourado. Até que ele seja feito em segurança, precisamos conter, na entrada do corredor, os que vêm em massa.",
+            "steps": [
+                {
+                    "index": 0,
+                    "goalDescription1": "Conter os invasores do corredor"
+                }
+            ]
+        },
+        {
+            "key": "Q-2015",
+            "title": "Receber o Novelo Dourado pronto",
+            "description": "Derrotamos o monstro desconhecido. Vamos voltar à Gerente do Subsolo 2 e receber o Novelo Dourado.",
+            "steps": [
+                {
+                    "index": 0,
+                    "goalDescription1": "Voltar à Gerente do Subsolo 2 e receber o Novelo Dourado pronto"
+                }
+            ]
+        },
+        {
+            "key": "Q-2016A",
+            "title": "Sair do Subsolo 2",
+            "description": "Conseguimos receber o Novelo Dourado, feito em segurança. Parece que terminamos o que havia para fazer no Subsolo 2. Vamos sair daqui.",
+            "steps": [
+                {
+                    "index": 0,
+                    "goalDescription1": "Sair do Subsolo 2"
+                }
+            ]
+        },
+        {
+            "key": "Q-2017",
+            "title": "Subir ao 3º andar",
+            "description": "Agora vamos subir ao 3º andar e ver se dá para fazer o Tecido Dourado com o Novelo Dourado.",
+            "steps": [
+                {
+                    "index": 0,
+                    "goalDescription1": "Pegar a escada rolante para o 3º andar"
+                }
+            ]
+        }
+    ]
+}

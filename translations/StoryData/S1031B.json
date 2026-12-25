@@ -1,0 +1,524 @@
+﻿{
+    "dataList": [
+        {
+            "id": 0,
+            "place": "Pavilhão de Beleza, 1º andar",
+            "model": "크로머언니",
+            "content": "Desta vez era você que estava ansioso me esperando?"
+        },
+        {
+            "id": 1,
+            "model": "이상",
+            "content": "…É a nós que te diriges?"
+        },
+        {
+            "id": 2,
+            "model": "단테",
+            "content": "<…Essa é a irmã mais velha de Kromer. E também se chama Kromer, igual à caçula.>"
+        },
+        {
+            "id": 3,
+            "model": "싱클레어",
+            "content": "...!"
+        },
+        {
+            "id": 4,
+            "model": "싱클레어",
+            "content": "Essa sensação… Sim, não há dúvida."
+        },
+        {
+            "id": 5,
+            "content": "Ao ver aquela pessoa me encarar toda sorridente… percebi mais uma coisa."
+        },
+        {
+            "id": 6,
+            "content": "Então é isso. Ela…"
+        },
+        {
+            "id": 7,
+            "content": "Ela conhece esta repetição. Conhece o vazio que sinto."
+        },
+        {
+            "id": 8,
+            "content": "Avancei a passos largos até parar bem na frente dela. Ouvi o grito alarmado de Outis e a respiração assustada de Sinclair, mas não me importei."
+        },
+        {
+            "id": 9,
+            "model": "크로머언니",
+            "content": "Uau… Não tá chegando perto demais, não? E se eu perder o juízo, como a minha irmãzinha, e ficar obcecada em arrebentar você?"
+        },
+        {
+            "id": 10,
+            "model": "홍루",
+            "content": "Ué? Com licença… aquele não é o Meursault?"
+        },
+        {
+            "id": 11,
+            "content": "Onde Hong Lu apontava… estava Meursault, que já não se encontrava amarrado no Pavilhão Casual e viera correndo até aqui."
+        },
+        {
+            "id": 12,
+            "model": "단테",
+            "content": "<…Meursault.>"
+        },
+        {
+            "id": 13,
+            "model": "뫼르소",
+            "content": "Gerente."
+        },
+        {
+            "id": 14,
+            "model": "단테",
+            "content": "<Desta vez você não estava no Pavilhão Casual.>"
+        },
+        {
+            "id": 15,
+            "model": "뫼르소",
+            "content": "Não. Desta vez, recusei-me a ficar guardado."
+        },
+        {
+            "id": 16,
+            "model": "단테",
+            "content": "<…Meursault, pergunte uma coisa a ela.>"
+        },
+        {
+            "id": 17,
+            "model": "단테",
+            "content": "<Se ela souber como parar isto, que nos diga.>"
+        },
+        {
+            "id": 18,
+            "model": "싱클레어",
+            "content": "Do que o senhor está falando? Parar o quê?"
+        },
+        {
+            "id": 19,
+            "model": "단테",
+            "content": "<Ela sabe coisas sobre este lugar, Sinclair. E… não acho que vá se negar a nos ajudar.>"
+        },
+        {
+            "id": 20,
+            "content": "Não sei por quê, mas ela parecia desejar que seguíssemos em frente, da forma que fosse. De fato, chegou a nos ajudar no Subsolo 2."
+        },
+        {
+            "id": 21,
+            "model": "뫼르소",
+            "content": "…Se conhece outro meio…"
+        },
+        {
+            "id": 22,
+            "model": "뫼르소",
+            "content": "solicito que nos diga."
+        },
+        {
+            "id": 23,
+            "model": "크로머언니",
+            "content": "…Que decepção. Vocês precisam mesmo que eu fale pra se tocarem?"
+        },
+        {
+            "id": 24,
+            "model": "크로머언니",
+            "content": "Já falei mil vezes, mas, se a minha irmãzinha perdeu pra uma empresa deste nível… fizeram bem em matá-la. Mais tarde ela só ia me atrapalhar."
+        },
+        {
+            "id": 25,
+            "model": "싱클레어",
+            "content": "......."
+        },
+        {
+            "id": 26,
+            "model": "크로머언니",
+            "content": "Ainda não entenderam?"
+        },
+        {
+            "id": 27,
+            "model": "크로머언니",
+            "content": "Mudança de mentalidade!"
+        },
+        {
+            "id": 28,
+            "model": "크로머언니",
+            "content": "…é disso que vocês precisam agora."
+        },
+        {
+            "id": 29,
+            "model": "크로머언니",
+            "content": "Andar bem comportadinho só pelo caminho que o Grand Magasin traçou… e depois reclamar que nada muda. Não é muita petulância?"
+        },
+        {
+            "id": 30,
+            "model": "단테",
+            "content": "<O caminho que o Grand Magasin traçou…>"
+        },
+        {
+            "id": 31,
+            "model": "크로머언니",
+            "content": "Se existe uma regra, primeiro é preciso quebrá-la. Só então dá pra falar em mudar o Grand Magasin, não acham?"
+        },
+        {
+            "id": 32,
+            "model": "크로머언니",
+            "content": "Então quebrem tudo, com gosto. Como fizeram com a minha irmãzinha."
+        },
+        {
+            "id": 33,
+            "model": "크로머언니",
+            "content": "Como os que se escondem por aqui, esperando a hora certa."
+        },
+        {
+            "id": 34,
+            "model": "단테",
+            "content": "<.......>"
+        },
+        {
+            "id": 35,
+            "model": "단테",
+            "content": "<Então o Gigante da Le Néant é você.>"
+        },
+        {
+            "id": 36,
+            "model": "단테",
+            "content": "<Um dos quatro Gigantes que carregam o Grand Magasin nas costas.>"
+        },
+        {
+            "id": 37,
+            "model": "크로머언니",
+            "content": "Haha! Quem é que entende o que isso aí diz?"
+        },
+        {
+            "id": 38,
+            "model": "크로머언니",
+            "content": "Vou entender como \"sua graça é infinita, por se dignar a ajudar uma mera prótese\", tá?"
+        },
+        {
+            "id": 39,
+            "model": "크로머언니",
+            "content": "Nosso próximo encontro… fica pra depois que vocês quebrarem lindamente as regras do Grand Magasin…"
+        },
+        {
+            "id": 40,
+            "model": "크로머언니",
+            "content": "Aí a gente se vê de novo."
+        },
+        {
+            "id": 41,
+            "model": "크로머언니",
+            "content": "Bom, mas, se mesmo assim continuarem perdidos…"
+        },
+        {
+            "id": 42,
+            "model": "크로머언니",
+            "content": "…então fiquem por aqui… apodreçam bem gordinhos e virem ingrediente de Experiências Enlatadas. Uma N Corp. como a de hoje devia mais é morrer devagarinho. Uma eutanásia."
+        },
+        {
+            "id": 43,
+            "model": "싱클레어",
+            "content": "Gerente… desde quando o senhor conhece essa pessoa?"
+        },
+        {
+            "id": 44,
+            "model": "단테",
+            "content": "<Desde que entrei aqui. Eu a vi pela primeira vez no mesmo momento que vocês.>"
+        },
+        {
+            "id": 45,
+            "model": "단테",
+            "content": "<Mas… existem coisas que todos nós vivemos e que só eu e Meursault lembramos.>"
+        },
+        {
+            "id": 46,
+            "model": "오티스",
+            "content": "…O senhor quer dizer que nossas memórias foram apagadas, ou que sofremos algum procedimento equivalente?"
+        },
+        {
+            "id": 47,
+            "model": "단테",
+            "content": "<…Isso.>"
+        },
+        {
+            "id": 48,
+            "content": "Contei aos Pecadores, em linhas gerais, como funciona o sistema do Grand Magasin Sisyphe e no que tinham dado as tentativas até ali."
+        },
+        {
+            "id": 49,
+            "content": "No começo, senti alguns olhares preocupados, de quem se perguntava se eu tinha enlouquecido, mas…"
+        },
+        {
+            "id": 50,
+            "content": "Quando terminei de contar tudo, o que havia nos olhos dos Pecadores era confiança."
+        },
+        {
+            "id": 51,
+            "model": "홍루",
+            "content": "…O senhor passou por maus bocados, Dante."
+        },
+        {
+            "id": 52,
+            "model": "오티스",
+            "content": "Não ter sido útil num assunto de tamanha gravidade… Não tenho palavras para me desculpar."
+        },
+        {
+            "id": 53,
+            "model": "이스마엘",
+            "content": "Se o que aquela mulher do banheiro… quer dizer, da Fonte, disse for verdade, isso era pra ser segredo até pra nós, não era?"
+        },
+        {
+            "id": 54,
+            "model": "이스마엘",
+            "content": "O senhor pensou em algum outro plano?"
+        },
+        {
+            "id": 55,
+            "model": "단테",
+            "content": "<Não, isso não…>"
+        },
+        {
+            "id": 56,
+            "model": "단테",
+            "content": "<Mesmo assim, precisamos procurar outro jeito e tentar.>"
+        },
+        {
+            "id": 57,
+            "content": "Vivemos incontáveis mortes no Grand Magasin, mas…"
+        },
+        {
+            "id": 58,
+            "content": "também ceifamos a vida de incontáveis outros que estavam nele."
+        },
+        {
+            "id": 59,
+            "content": "E, de vez em quando… surgia alguém, como se não desejasse a morte de certas pessoas."
+        },
+        {
+            "id": 60,
+            "model": "단테",
+            "content": "<Toda vez que tentávamos sair do caminho traçado…>"
+        },
+        {
+            "id": 61,
+            "model": "단테",
+            "content": "<…havia alguém que nos punha de volta no lugar.>"
+        },
+        {
+            "id": 62,
+            "model": "뫼르소",
+            "content": "Refere-se… ao Carcereiro."
+        },
+        {
+            "id": 63,
+            "content": "Nenhum dos Pecadores se lembrava do Carcereiro. Dele, especificamente, ninguém."
+        },
+        {
+            "id": 64,
+            "content": "Isso não quer dizer que morrer pelas mãos do Carcereiro… não é diferente dos dois desfechos que eu vi?"
+        },
+        {
+            "id": 65,
+            "model": "단테",
+            "content": "<Tudo voltou ao lugar. O alcance pode ter sido outro, mas aquilo…>"
+        },
+        {
+            "id": 66,
+            "model": "파우스트",
+            "content": "…Parece semelhante à tal Liquidação de que o Gerente nos falou."
+        },
+        {
+            "id": 67,
+            "model": "오티스",
+            "content": "Pelo que o senhor Gerente Executivo relatou, a Liquidação parece ser uma espécie de reinicialização total, executada quando a produção de latas do Grand Magasin fica abaixo da meta…"
+        },
+        {
+            "id": 68,
+            "model": "오티스",
+            "content": "E algo parecido ocorre até com a morte de certos indivíduos… Que coisa sinistra."
+        },
+        {
+            "id": 69,
+            "model": "단테",
+            "content": "<O caminho que o Grand Magasin traçou…>"
+        },
+        {
+            "id": 70,
+            "model": "단테",
+            "content": "<Se for possível derrotar o Carcereiro…>"
+        },
+        {
+            "id": 71,
+            "model": "단테",
+            "content": "<…talvez aquelas pequenas Liquidações deixem de acontecer, e nós possamos fazer outra escolha.>"
+        },
+        {
+            "id": 72,
+            "model": "뫼르소",
+            "content": "Não será um combate fácil."
+        },
+        {
+            "id": 73,
+            "model": "단테",
+            "content": "<…….>"
+        },
+        {
+            "id": 74,
+            "model": "단테",
+            "content": "<E se esta escolha… também não for a resposta?>"
+        },
+        {
+            "id": 75,
+            "model": "뫼르소",
+            "content": "……."
+        },
+        {
+            "id": 76,
+            "content": "Meursault pareceu hesitar por um instante, sem saber o que responder."
+        },
+        {
+            "id": 77,
+            "model": "뫼르소",
+            "content": "Gerente."
+        },
+        {
+            "id": 78,
+            "model": "뫼르소",
+            "content": "Está com medo?"
+        },
+        {
+            "id": 79,
+            "model": "단테",
+            "content": "<…Estou. Claro que estou.>"
+        },
+        {
+            "id": 80,
+            "model": "단테",
+            "content": "<Nunca houve um momento em que não estivesse.>"
+        },
+        {
+            "id": 81,
+            "model": "단테",
+            "content": "<E acho que vai continuar assim.>"
+        },
+        {
+            "id": 82,
+            "model": "뫼르소",
+            "content": "Entendo."
+        },
+        {
+            "id": 83,
+            "model": "단테",
+            "content": "<Você não sente medo, Meursault?>"
+        },
+        {
+            "id": 84,
+            "model": "뫼르소",
+            "content": "O medo advém de se avaliar o presente. Portanto, se deixarmos de julgar se o agora é certo ou errado, se não tivermos certezas…"
+        },
+        {
+            "id": 85,
+            "model": "뫼르소",
+            "content": "…mesmo com medo, é possível suportar."
+        },
+        {
+            "id": 86,
+            "model": "뫼르소",
+            "content": "E, assim, é possível concentrar-se unicamente no que está diante dos olhos."
+        },
+        {
+            "id": 87,
+            "model": "단테",
+            "content": "<Mas, se a gente faz isso, um dia não acaba…>"
+        },
+        {
+            "id": 88,
+            "content": "Eu não sabia o que responder ao Meursault que dizia aquilo."
+        },
+        {
+            "id": 89,
+            "model": "단테",
+            "content": "<…sem perceber nem que está doendo?>"
+        },
+        {
+            "id": 90,
+            "model": "뫼르소",
+            "content": "As correntes envolvem meus punhos com firmeza. Por isso, mesmo ferido, posso sentir menos dor."
+        },
+        {
+            "id": 91,
+            "model": "뫼르소",
+            "content": "É também por essa razão que me cubro de correntes, como uma armadura, Gerente."
+        },
+        {
+            "id": 92,
+            "content": "A atitude de Meursault, sem sombra de medo ou de conflito…"
+        },
+        {
+            "id": 93,
+            "content": "às vezes me parecia estranha, e às vezes me dava inveja."
+        },
+        {
+            "id": 94,
+            "content": "Afinal, quem não tem medo cumpre qualquer operação com facilidade, e até parecia viver mais leve."
+        },
+        {
+            "id": 95,
+            "content": "Mas…"
+        },
+        {
+            "id": 96,
+            "content": "nem por isso vivemos sempre mergulhados no medo."
+        },
+        {
+            "id": 97,
+            "content": "Quando uma operação enfim dava certo, quando superávamos a provação e conseguíamos chegar ao fim… comemorávamos todos juntos, dividíamos a vitória e nos preparávamos para aceitar a próxima provação, que sempre vinha."
+        },
+        {
+            "id": 98,
+            "content": "E, em todos esses momentos, Meursault estivera sempre um passo atrás."
+        },
+        {
+            "id": 99,
+            "content": "Sem partilhar nem a breve alegria, nem o descanso."
+        },
+        {
+            "id": 100,
+            "model": "단테",
+            "content": "<Eu… quando é difícil, sinto que é difícil,>"
+        },
+        {
+            "id": 101,
+            "model": "단테",
+            "content": "<e, quando tenho medo, digo que tenho medo.>"
+        },
+        {
+            "id": 102,
+            "model": "단테",
+            "content": "<E vou… continuar assim.>"
+        },
+        {
+            "id": 103,
+            "model": "뫼르소",
+            "content": "Esse tipo de conduta… provocou alguma mudança significativa?"
+        },
+        {
+            "id": 104,
+            "model": "단테",
+            "content": "<…Não.>"
+        },
+        {
+            "id": 105,
+            "content": "Foi uma resposta miserável."
+        },
+        {
+            "id": 106,
+            "model": "뫼르소",
+            "content": "……."
+        },
+        {
+            "id": 107,
+            "model": "단테",
+            "content": "<Por enquanto… vamos para o 2º andar.>"
+        },
+        {
+            "id": 108,
+            "content": "Mas, mesmo que nada mudasse, tínhamos que continuar subindo."
+        }
+    ]
+}

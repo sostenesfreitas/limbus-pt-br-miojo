@@ -1,0 +1,80 @@
+﻿{
+    "dataList": [
+        {
+            "id": 0,
+            "place": "Ateliê de Costura, 3º andar",
+            "model": "싱클레어",
+            "content": "Ah… olá."
+        },
+        {
+            "id": 1,
+            "model": "3층가위",
+            "content": "…A linha do ombro caiu um pouco, e a manga está um palmo curta. Sim, um cliente com muita coisa para consertar. O que você veio ajustar?"
+        },
+        {
+            "id": 2,
+            "model": "뫼르소",
+            "content": "…Vim perguntar se é possível obter uma tesoura."
+        },
+        {
+            "id": 3,
+            "model": "싱클레어",
+            "content": "…Hã? Uma tesoura?"
+        },
+        {
+            "id": 4,
+            "model": "3층가위",
+            "content": "…Minha tesoura não é artigo de vitrine. Eu não entrego minha lâmina a qualquer um."
+        },
+        {
+            "id": 5,
+            "model": "3층가위",
+            "content": "Só a entrego a clientes que trazem nos olhos a vontade de cortar alguma coisa. Como os Noir, por exemplo, meus clientes de longa data, que me procuram para que eu lhes teça o pano."
+        },
+        {
+            "id": 6,
+            "model": "싱클레어",
+            "content": "A senhora conhece bem os… Noir?"
+        },
+        {
+            "id": 7,
+            "model": "3층가위",
+            "content": "Digamos que temos uma parceria. De tempos em tempos, eu teço e lhes forneço o tecido."
+        },
+        {
+            "id": 8,
+            "model": "3층가위",
+            "content": "Ultimamente eles andavam bem ocupados. Diziam que os vermelhos estavam agindo de modo suspeito, e espalhavam e pescavam boatos com afinco."
+        },
+        {
+            "id": 9,
+            "model": "3층가위",
+            "content": "Mas em vocês ainda não vejo esse anseio. Em vez dela, posso oferecer outra coisa."
+        },
+        {
+            "id": 10,
+            "model": "단테",
+            "content": "<Será que é porque a gente já chegou pedindo a tesoura? Está diferente da outra vez…>"
+        },
+        {
+            "id": 11,
+            "model": "뫼르소",
+            "content": "A tesoura… que tal tentarmos obtê-la em outra oportunidade?"
+        },
+        {
+            "id": 12,
+            "model": "단테",
+            "content": "<Vamos fazer isso.>"
+        },
+        {
+            "id": 13,
+            "model": "싱클레어",
+            "content": "Mas… por que a gente precisa de uma tesoura?"
+        },
+        {
+            "id": 14,
+            "model": "오티스",
+            "content": "Porque uma tesoura bem-feita pode ser uma arma excelente. O senhor Gerente Executivo certamente tem suas razões."
+        }
+    ]
+}

@@ -1,0 +1,210 @@
+﻿{
+    "dataList": [
+        {
+            "key": "Q1000",
+            "title": "오프닝",
+            "description": "로딩 직후 오프닝 연출(S1001B) 재생 처리용 숨겨진 퀘스트",
+            "steps": [
+                {
+                    "index": 0
+                }
+            ]
+        },
+        {
+            "key": "Q1011",
+            "title": "Olhar os arredores",
+            "description": "Viemos parar num lugar chamado Grand Magasin Sisyphe. Onde estará Meursault? Por ora, acho melhor olhar os arredores.",
+            "steps": [
+                {
+                    "index": 0,
+                    "goalDescription1": "Olhar os arredores"
+                }
+            ]
+        },
+        {
+            "key": "Q1012",
+            "title": "Voltar ao banheiro",
+            "description": "Encontramos a irmã mais velha de Kromer no Grand Magasin Sisyphe. Por ora, vamos voltar ao banheiro e nos reorganizar.",
+            "steps": [
+                {
+                    "index": 0,
+                    "goalDescription1": "Voltar ao banheiro"
+                }
+            ]
+        },
+        {
+            "key": "Q1013",
+            "title": "Em busca de Meursault",
+            "description": "Meursault parece estar em algum lugar do Grand Magasin. Dava para ver um carpete no chão e roupas expostas na frente. Vamos explorar o lugar e procurar onde há roupas em exposição.",
+            "steps": [
+                {
+                    "index": 0,
+                    "goalDescription1": "Explorar o Grand Magasin"
+                }
+            ]
+        },
+        {
+            "key": "Q1014",
+            "title": "???",
+            "description": "Parece que há algo escondido.",
+            "steps": [
+                {
+                    "index": 0,
+                    "goalDescription1": "???"
+                }
+            ]
+        },
+        {
+            "key": "Q1021",
+            "title": "Em busca de Meursault 2",
+            "description": "Acho que Meursault está em algum lugar por aqui. Vamos procurá-lo.",
+            "steps": [
+                {
+                    "index": 0,
+                    "goalDescription1": "Procurar Meursault"
+                }
+            ]
+        },
+        {
+            "key": "Q1022",
+            "title": "A proposta de Meursault",
+            "description": "Decidir se aceita a proposta de Meursault\n→ Ao aceitar, inicia-se a missão de caça; se adiar, é possível falar de novo com o atendente do Pavilhão Casual",
+            "steps": [
+                {
+                    "index": 0
+                },
+                {
+                    "index": 1
+                }
+            ]
+        },
+        {
+            "key": "Q1023",
+            "title": "A Saída dos Manequins",
+            "description": "Para termos Meursault de volta, parece que é preciso fazer 3 dos chamados Manequins se retirarem. Depois de derrotá-los, vamos voltar até Mimosa, que parece ser dona da loja.",
+            "steps": [
+                {
+                    "index": 0,
+                    "goalDescription1": "Fazer os Manequins se retirarem"
+                },
+                {
+                    "index": 1,
+                    "goalDescription1": "Voltar até Mimosa"
+                }
+            ]
+        },
+        {
+            "key": "Q1031",
+            "title": "Explorar o Grand Magasin Sisyphe",
+            "description": "Meursault nos explicou sobre o Grand Magasin Sisyphe. Não entendi tudo, mas não parece haver uma saída de verdade aqui. Por ora, vamos continuar explorando.",
+            "steps": [
+                {
+                    "index": 0,
+                    "goalDescription1": "Explorar o Grand Magasin"
+                }
+            ]
+        },
+        {
+            "key": "Q1032",
+            "title": "Explorar o Grand Magasin Sisyphe 2",
+            "description": "Encontramos um tal de Dubois. Como nós, ele também parece ter entrado há pouco no Grand Magasin Sisyphe. Vamos continuar explorando para achar um jeito de subir.",
+            "steps": [
+                {
+                    "index": 0,
+                    "goalDescription1": "Explorar o Grand Magasin"
+                }
+            ]
+        },
+        {
+            "key": "Q1041",
+            "title": "Ver as roupas em exposição",
+            "description": "Chegamos a uma tal loja contemporânea. O funcionário daqui não puxa conversa conosco. Pode ser uma boa ideia ver as roupas expostas.",
+            "steps": [
+                {
+                    "index": 0,
+                    "goalDescription1": "Ver as roupas"
+                }
+            ]
+        },
+        {
+            "key": "Q1042",
+            "title": "Conter o funcionário Noir hostil",
+            "description": "",
+            "steps": [
+                {
+                    "index": 0
+                }
+            ]
+        },
+        {
+            "key": "Q1051",
+            "title": "Ir à loja dos Rouge",
+            "description": "Um funcionário Noir nos falou da Resina Dourada. Agora vamos à loja contemporânea dos Rouge, logo acima.",
+            "steps": [
+                {
+                    "index": 0,
+                    "goalDescription1": "Ir à loja contemporânea Le Rouge"
+                }
+            ]
+        },
+        {
+            "key": "Q1052",
+            "title": "Conseguir uma agulha enorme",
+            "description": "Quillian, funcionário da loja contemporânea Le Rouge, nos pediu para trazer uma agulha enorme. Vamos procurar o Manequim que está com ela, pegar a agulha e voltar até Quillian.",
+            "steps": [
+                {
+                    "index": 0,
+                    "goalDescription1": "Conseguir a agulha enorme com o Manequim e voltar até Quillian"
+                }
+            ]
+        },
+        {
+            "key": "Q1061",
+            "title": "Comprar roupas",
+            "description": "Parece que, para ir ao andar de cima, primeiro é preciso acumular histórico de compras. Vamos comprar roupas com o funcionário da loja e continuar procurando um jeito de subir.",
+            "steps": [
+                {
+                    "index": 0,
+                    "goalDescription1": "Comprar roupas com Quillian"
+                }
+            ]
+        },
+        {
+            "key": "Q1062",
+            "title": "Ir à escada rolante",
+            "description": "Achamos a escada rolante que leva ao próximo andar. Dubois, que encontramos há pouco, também está ali. Acho melhor falar com ele.",
+            "steps": [
+                {
+                    "index": 0,
+                    "goalDescription1": "Falar com Dubois"
+                }
+            ]
+        },
+        {
+            "key": "Q1064",
+            "title": "Pegar a escada rolante",
+            "description": "A escada rolante está funcionando direitinho. Acho que agora dá para subir ao 2º andar.",
+            "steps": [
+                {
+                    "index": 0,
+                    "goalDescription1": "Pegar a escada rolante para o 2º andar"
+                }
+            ]
+        },
+        {
+            "key": "Q1018",
+            "title": "???",
+            "description": "(히든) 못 획득 시 대화",
+            "steps": [
+                {
+                    "index": 0
+                }
+            ]
+        },
+        {
+            "key": "Q1001",
+            "title": "퀘스트1 - 시작",
+            "description": "미사용"
+        }
+    ]
+}

@@ -1,0 +1,180 @@
+﻿{
+    "dataList": [
+        {
+            "key": "Q-2000",
+            "title": "가리기 - 지하 2층 도착",
+            "steps": [
+                {
+                    "index": 0,
+                    "goalDescription1": "지하 2층 방적장 진입용"
+                },
+                {
+                    "index": 1,
+                    "goalDescription1": "방직장 컷씬"
+                }
+            ]
+        },
+        {
+            "key": "Q-2000A",
+            "title": "가리기 - 바늘이 대화 파트",
+            "steps": [
+                {
+                    "index": 0,
+                    "goalDescription1": "줄 선 바늘이 대화"
+                }
+            ]
+        },
+        {
+            "key": "Q-2001",
+            "title": "Explorar o Subsolo 2",
+            "description": "Chegamos ao Subsolo 2. Vejo uma fila compacta à espera da Tintura Dourada. Vamos falar com Naked, com quem negociamos da última vez.",
+            "steps": [
+                {
+                    "index": 0,
+                    "goalDescription1": "Falar com Naked"
+                }
+            ]
+        },
+        {
+            "key": "Q-2002",
+            "title": "Falar com Naked",
+            "description": "Chegamos ao Subsolo 2. Vejo uma fila compacta à espera da Tintura Dourada. Vamos falar com Naked, com quem negociamos da última vez.",
+            "steps": [
+                {
+                    "index": 0,
+                    "goalDescription1": "Falar com Naked"
+                },
+                {
+                    "index": 1,
+                    "goalDescription1": "Repelir o bando de Noir que nos ataca"
+                },
+                {
+                    "index": 2,
+                    "goalDescription1": "Pôr a situação em ordem depois do combate"
+                }
+            ]
+        },
+        {
+            "key": "Q-2003",
+            "title": "Ir à Tinturaria",
+            "description": "Os Noir começaram a nos atacar. Por ora, precisamos achar um jeito de descer ainda mais. Vamos perguntar o caminho a Palette, na Tinturaria.",
+            "steps": [
+                {
+                    "index": 0,
+                    "goalDescription1": "Ir à Tinturaria"
+                }
+            ]
+        },
+        {
+            "key": "Q-2004",
+            "title": "Ir à Tinturaria",
+            "description": "Os Noir começaram a nos atacar. Por ora, precisamos achar um jeito de descer ainda mais. Vamos perguntar o caminho a Palette, na Tinturaria.",
+            "steps": [
+                {
+                    "index": 0,
+                    "goalDescription1": "Ir à Tinturaria"
+                }
+            ]
+        },
+        {
+            "key": "Q-2004A",
+            "title": "Ir ao Ninho de Novelos",
+            "description": "Parece que Palette quer o Novelo Colorido que está com a Gerente do Subsolo 2. Vamos ao Ninho de Novelos atender ao pedido de Palette.",
+            "steps": [
+                {
+                    "index": 0,
+                    "goalDescription1": "Ir ao Ninho de Novelos"
+                }
+            ]
+        },
+        {
+            "key": "Q-2005",
+            "title": "Derrotar os Noir",
+            "description": "",
+            "steps": [
+                {
+                    "index": 0,
+                    "goalDescription1": "Derrotar os Noir"
+                }
+            ]
+        },
+        {
+            "key": "Q-2006",
+            "title": "Derrotar os Noir 2",
+            "description": "Os Noir continuam bloqueando o caminho. Vamos seguir em frente, derrotando-os.",
+            "steps": [
+                {
+                    "index": 0,
+                    "goalDescription1": "Continuar derrotando os Noir"
+                }
+            ]
+        },
+        {
+            "key": "Q-2007",
+            "title": "Seguir para o Ninho de Novelos",
+            "description": "Derrotamos todos os Noir que bloqueavam o caminho. Agora vamos chegar ao Ninho de Novelos.",
+            "steps": [
+                {
+                    "index": 0,
+                    "goalDescription1": "Seguir para o Ninho de Novelos"
+                }
+            ]
+        },
+        {
+            "key": "Q-2008",
+            "title": "Falar com a Gerente do Subsolo 2",
+            "description": "Chegamos ao Ninho de Novelos. Vamos falar com a Gerente do Subsolo 2.",
+            "steps": [
+                {
+                    "index": 0,
+                    "goalDescription1": "Falar com a Gerente do Subsolo 2"
+                },
+                {
+                    "index": 1,
+                    "goalDescription1": "Derrotar a Gerente do Subsolo 2"
+                },
+                {
+                    "index": 2,
+                    "goalDescription1": "Obter o Novelo Colorido"
+                }
+            ]
+        },
+        {
+            "key": "Q-2009",
+            "title": "Entregar o novelo a Palette",
+            "description": "Conseguimos o Novelo Colorido com a Gerente do Subsolo 2. Agora vamos voltar à Tinturaria e entregá-lo a Palette.",
+            "steps": [
+                {
+                    "index": 0,
+                    "goalDescription1": "Entregar o novelo a Palette"
+                }
+            ]
+        },
+        {
+            "key": "Q-2010",
+            "title": "Ir à escada rolante do Subsolo 3",
+            "description": "Palette cumpriu a promessa e nos disse onde fica a escada rolante que desce ao Subsolo 3. Vamos até lá.",
+            "steps": [
+                {
+                    "index": 0,
+                    "goalDescription1": "Ir à escada rolante do Subsolo 3"
+                }
+            ]
+        },
+        {
+            "key": "Q-2010A",
+            "title": "Descer ao Subsolo 3",
+            "description": "Chegamos à escada rolante que leva ao Subsolo 3. Vamos ao Subsolo 3.",
+            "steps": [
+                {
+                    "index": 0,
+                    "goalDescription1": "Descer ao Subsolo 3"
+                },
+                {
+                    "index": 1,
+                    "goalDescription1": "Explorar o Subsolo 3"
+                }
+            ]
+        }
+    ]
+}

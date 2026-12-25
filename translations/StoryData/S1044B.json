@@ -1,0 +1,871 @@
+﻿{
+    "dataList": [
+        {
+            "id": 0,
+            "place": "N Corp., em frente à Máquina Automática de Suicídio",
+            "model": "단테",
+            "content": "<Todo mundo está bem?>"
+        },
+        {
+            "id": 1,
+            "model": "히스클리프",
+            "content": "O corpo tá meio travado… e a cabeça tá meio aérea, mas…"
+        },
+        {
+            "id": 2,
+            "model": "홍루",
+            "content": "Ninguém se machucou, não."
+        },
+        {
+            "id": 3,
+            "content": "Quando saímos… vimos ali os membros da Nova Liga dos Nove Literatos, cada um vestindo seu equipamento E.G.O."
+        },
+        {
+            "id": 4,
+            "content": "De vez em quando se vê algum passante, ou gente que parece ser funcionária da N Corp. bisbilhotando por ali… mas eles passam por nós como se não nos enxergassem."
+        },
+        {
+            "id": 5,
+            "content": "Será o efeito de um novo E.G.O desenvolvido pela N Corp.? Ou então…"
+        },
+        {
+            "id": 6,
+            "model": "에고가환",
+            "content": "Hah, saíram."
+        },
+        {
+            "id": 7,
+            "model": "에고가환",
+            "content": "Até que enfim esse serviço maçante de escolta vai acabar."
+        },
+        {
+            "id": 8,
+            "model": "파우스트",
+            "content": "…Os arredores mudaram consideravelmente."
+        },
+        {
+            "id": 9,
+            "model": "넬리2",
+            "content": "Muita coisa aconteceu nestes três meses."
+        },
+        {
+            "id": 10,
+            "model": "그레고르",
+            "content": "Hãã. Ah, entendi… Peraí, quê… três meses?"
+        },
+        {
+            "id": 11,
+            "model": "로쟈",
+            "content": "A gente ficou lá <i>esse tempo todo?!</i>"
+        },
+        {
+            "id": 12,
+            "model": "에고구보",
+            "content": "Os funcionários tiveram muito trabalho para segurar essas vidas insignificantes de vocês."
+        },
+        {
+            "id": 13,
+            "model": "단테",
+            "content": "<.......>"
+        },
+        {
+            "id": 14,
+            "model": "오티스",
+            "content": "…Os arredores estão agitados. De vez em quando se ouvem gritos… e, sobretudo, que fumaça é aquela?"
+        },
+        {
+            "id": 15,
+            "model": "아세아",
+            "title": "N Corp. - Nova Liga dos Nove Literatos",
+            "content": "Acabamos de receber um contato da diretora Hermann. Aquele homem, o Padre, enfim apertou o botão."
+        },
+        {
+            "id": 16,
+            "model": "돈키호테",
+            "content": "Mas de que diabos falais…"
+        },
+        {
+            "id": 17,
+            "model": "에고가환",
+            "content": "Se quiserem ficar aí nessa moleza, não vou impedir… mas, desse jeito, só vão chegar a tempo de ver o cadáver do colega de vocês."
+        },
+        {
+            "id": 18,
+            "model": "에고가환",
+            "content": "Ah, como dá para voltar atrás, tanto faz, não é?"
+        },
+        {
+            "id": 19,
+            "model": "단테",
+            "content": "<Primeiro vamos salvar o Meursault. O que aconteceu aqui fora, podemos descobrir depois.>"
+        },
+        {
+            "id": 20,
+            "content": "Algum tempo depois…"
+        },
+        {
+            "id": 21,
+            "place": "Interior da Torre Sisyphe da N Corp.",
+            "model": "싱클레어",
+            "content": "Então este é… o lado de fora do Grand Magasin Sisyphe…"
+        },
+        {
+            "id": 22,
+            "model": "이상",
+            "content": "Todos adormecidos em cápsulas… ou, quiçá, em celas."
+        },
+        {
+            "id": 23,
+            "content": "Em meio à fumaça que subia lentamente, Meursault saiu da fábrica a pé, carregando alguém nos braços."
+        },
+        {
+            "id": 24,
+            "model": "단테",
+            "content": "<Meursault!>"
+        },
+        {
+            "id": 25,
+            "model": "뫼르소",
+            "content": "Gerente. O Ramo Dourado foi assegurado."
+        },
+        {
+            "id": 26,
+            "content": "Enquanto ele falava, o Ramo Dourado emitia um brilho tênue em uma de suas mãos."
+        },
+        {
+            "id": 27
+        },
+        {
+            "id": 28,
+            "model": "그레고르",
+            "content": "Essa pessoa é… a Jeanne, não é?"
+        },
+        {
+            "id": 29,
+            "model": "뫼르소",
+            "content": "Um Gigante que sofre grande carga mental dentro do Sistema Sisyphe, como a morte do avatar, fica muito tempo sem poder se mover. Por isso eu a trouxe comigo."
+        },
+        {
+            "id": 30,
+            "model": "이스마엘",
+            "content": "E dá pra sair carregando uma Gigante… quer dizer, uma pessoa, assim na marra?"
+        },
+        {
+            "id": 31,
+            "model": "뫼르소",
+            "content": "A senha da sala não havia mudado, então não foi difícil."
+        },
+        {
+            "id": 32,
+            "model": "단테",
+            "content": "<Mas, falando nisso… que fogo é esse? E essa fumaça…>"
+        },
+        {
+            "id": 33,
+            "model": "단테",
+            "content": "<Espera, essa presença…>"
+        },
+        {
+            "id": 34,
+            "content": "A luz do sol se derrama por entre a fumaça."
+        },
+        {
+            "id": 35,
+            "content": "De repente, sou tomado por uma dor de cabeça e uma pressão que parecem me tirar o fôlego."
+        },
+        {
+            "id": 36,
+            "content": "Uma pressão que faz gritar todos os sentidos que possuo: olfato, tato, visão, paladar, audição."
+        },
+        {
+            "id": 37,
+            "content": "Dali… seres conhecidos e, ao mesmo tempo, estranhos começam a sair rastejando."
+        },
+        {
+            "id": 38,
+            "content": "Os clientes do Grand Magasin, que cumpriam a Pena de Sisyphe, aprisionados…"
+        },
+        {
+            "id": 39,
+            "content": "Eu sinto. Uma quantidade descomunal de algo esmagador."
+        },
+        {
+            "id": 40,
+            "content": "Isto é… talvez…"
+        },
+        {
+            "id": 41,
+            "content": "As incontáveis Distorções dentro do Grand Magasin, todas as 300 milhões…"
+        },
+        {
+            "id": 42,
+            "model": "이스마엘",
+            "content": "Os Manequins estão… saindo aos montes."
+        },
+        {
+            "id": 43,
+            "model": "단테",
+            "content": "<Será que… as Distorções que estavam no Grand Magasin vão todas sair para cá?>"
+        },
+        {
+            "id": 44,
+            "content": "Os que estavam mortos em algum canto da loja, os que viraram roupa, os que eram Manequins, tudo aquilo que formava o Grand Magasin…"
+        },
+        {
+            "id": 45,
+            "model": "르루주브랜드디렉터",
+            "content": "…Para onde foi o nosso Berço? O que fazemos neste lado de fora, do qual nem temos lembrança…?"
+        },
+        {
+            "id": 46,
+            "model": "파우스트",
+            "content": "Também há rostos familiares. O que significa que…"
+        },
+        {
+            "id": 47,
+            "model": "크로머언니진짜",
+            "content": "Que a festa já, já vai começar."
+        },
+        {
+            "id": 48,
+            "model": "크로머언니진짜",
+            "content": "Com 300 milhões de Distorções virando a N Corp. do avesso… nós vamos recuperar a nossa glória."
+        },
+        {
+            "id": 49,
+            "model": "크로머언니진짜",
+            "content": "Jacob. E o pessoal, ainda não chegou?"
+        },
+        {
+            "id": 50,
+            "model": "야코프",
+            "content": "Logo estarão aqui. Vamos subjugar todos e depois conduzir… os exames, mas já avisei que, para as coisas com próteses repugnantes, está liberado o julgamento sumário."
+        },
+        {
+            "id": 51,
+            "model": "크로머언니진짜",
+            "content": "Os duvidosos é que são importantes. Afinal, é para eles que existe o verdadeiro julgamento."
+        },
+        {
+            "id": 52,
+            "model": "크로머언니진짜",
+            "content": "Ué."
+        },
+        {
+            "id": 53,
+            "model": "크로머언니진짜",
+            "content": "Aquela fumaça… não é só fumaça de um defeito qualquer…"
+        },
+        {
+            "id": 54,
+            "model": "뫼르소",
+            "content": "......."
+        },
+        {
+            "id": 55,
+            "model": "뫼르소",
+            "content": "O senhor precisa evacuar, Gerente."
+        },
+        {
+            "id": 56,
+            "model": "뫼르소",
+            "content": "Alguém apertou o botão de descarte."
+        },
+        {
+            "id": 57,
+            "content": "…Cambaleando, alguém surge à nossa frente."
+        },
+        {
+            "id": 58,
+            "model": "신부진짜",
+            "content": "Prisioneiro, prisioneiro Meursault!"
+        },
+        {
+            "id": 59,
+            "model": "단테",
+            "content": "<…O Padre!>"
+        },
+        {
+            "id": 60,
+            "model": "신부진짜",
+            "content": "Fui eu. Eu acionei o incinerador da Torre Sisyphe!"
+        },
+        {
+            "id": 61,
+            "model": "신부진짜",
+            "content": "Você também viu tudo aquilo que havia no Grand Magasin, não viu? Aquilo não é <i>humano</i>. Se for solto, a N Corp. não vai dar conta e vai ruir."
+        },
+        {
+            "id": 62,
+            "model": "신부진짜",
+            "content": "Antes disso, é preciso queimar tudo. Sem deixar nada!"
+        },
+        {
+            "id": 63,
+            "model": "신부진짜",
+            "content": "Vocês também, detenham os que estão escapando!"
+        },
+        {
+            "id": 64,
+            "model": "신부진짜",
+            "content": "Isso, contratar… vou contratar vocês agora mesmo. Ouvi dizer que são especialistas em dar cabo de Distorç… ngh…!"
+        },
+        {
+            "id": 65,
+            "model": "크로머언니진짜",
+            "content": "Como se atreve?! Como você se atreve?!!!"
+        },
+        {
+            "id": 66,
+            "content": "As cápsulas começam a arder."
+        },
+        {
+            "id": 67,
+            "content": "O ar se enche dos berros daquelas coisas que gritam, cantam e cospem palavras incompreensíveis."
+        },
+        {
+            "id": 68,
+            "model": "크로머언니진짜",
+            "content": "Aaaah!"
+        },
+        {
+            "id": 69,
+            "model": "크로머언니진짜",
+            "content": "Como… como isso pode acontecer?!"
+        },
+        {
+            "id": 70,
+            "model": "크로머언니진짜",
+            "content": "Quantas vidas havia ali dentro. Havia gente que sangrava, gente de carne e osso, à vontade…! As lágrimas não param… Era só separar e tirar dali as coisas com prótese…"
+        },
+        {
+            "id": 71,
+            "model": "크로머언니진짜",
+            "content": "Seu padre charlatão desgraçado!!!"
+        },
+        {
+            "id": 72,
+            "model": "야코프",
+            "content": "......."
+        },
+        {
+            "id": 73,
+            "content": "Kromer berra a plenos pulmões, derramando lágrimas de rancor."
+        },
+        {
+            "id": 74,
+            "model": "뫼르소",
+            "content": "A prioridade é sair daqui, Gerente. <i>Agora.</i>"
+        },
+        {
+            "id": 75,
+            "place": "Exterior da Torre Sisyphe da N Corp.",
+            "content": "A Torre Sisyphe, onde as pessoas estavam presas, no começo parecia um farol, mas agora parece uma chaminé."
+        },
+        {
+            "id": 76,
+            "content": "São tantas pessoas, tantas Distorções queimando ao mesmo tempo que uma fumaça negra jorra sem fim da chaminé que se ergue até o alto do céu."
+        },
+        {
+            "id": 77,
+            "content": "A fumaça que encheu o céu da N Corp. jorrava sem dar sinal de fim, como se quisesse se estender pelo céu da Cidade inteira."
+        },
+        {
+            "id": 78,
+            "content": "E então, por fim, choveu. Uma chuva impregnada de fumaça negra e vermelha."
+        },
+        {
+            "id": 79,
+            "model": "그레고르",
+            "content": "…Cheiro de gente."
+        },
+        {
+            "id": 80,
+            "content": "Gregor estremece e deixa cair o cigarro."
+        },
+        {
+            "id": 81,
+            "model": "오티스",
+            "content": "Gerente Executivo."
+        },
+        {
+            "id": 82,
+            "model": "오티스",
+            "content": "Daqui em diante, muita coisa vai acontecer por causa do dia de hoje."
+        },
+        {
+            "id": 83,
+            "content": "Diante da fumaça agourenta que sobe sem fim, cada Pecador murmura o que sente."
+        },
+        {
+            "id": 84,
+            "content": "Entre eles, Meursault também olha para a fumaça, com a mesma expressão indecifrável de sempre."
+        },
+        {
+            "id": 85,
+            "model": "단테",
+            "content": "<…O que você acha, Meursault? De tudo isso que está acontecendo.>"
+        },
+        {
+            "id": 86,
+            "model": "뫼르소",
+            "content": "…Creio sentir horror, desolação e… tristeza."
+        },
+        {
+            "id": 87,
+            "content": "O que Meursault está olhando, e se o horror de que ele fala é igual ao nosso, eu continuo sem saber, mas…"
+        },
+        {
+            "id": 88,
+            "content": "Só por essa resposta honesta, sinto que algo em Meursault ficou um pouco mais livre."
+        },
+        {
+            "id": 89,
+            "model": "뫼르소",
+            "content": "As correntes… não são algo que se possa romper; elas continuarão a me apertar."
+        },
+        {
+            "id": 90,
+            "content": "Por força da fumaça, o sol vai se pondo."
+        },
+        {
+            "id": 91,
+            "content": "Juntos, sentimos o desespero."
+        },
+        {
+            "id": 92,
+            "content": "Juntos, com medo, olhamos para a rocha que vai rolar ladeira abaixo."
+        },
+        {
+            "id": 93,
+            "content": "Mas Meursault, que deseja olhar, Meursault, que sabe que logo o dia vai terminar…"
+        },
+        {
+            "id": 94,
+            "place": "Interior do Mephistopheles",
+            "model": "베르길리우스",
+            "content": "O Pecador nº 5, que não deveria ter voltado."
+        },
+        {
+            "id": 95,
+            "model": "베르길리우스",
+            "content": "Seja bem-vindo de volta."
+        },
+        {
+            "id": 96,
+            "model": "카론",
+            "content": "De novo, vrum. E vrum."
+        },
+        {
+            "id": 97,
+            "model": "뫼르소",
+            "content": "Mas, agora…"
+        },
+        {
+            "id": 98,
+            "model": "뫼르소",
+            "content": "Mesmo que esperemos pela noite terrível que virá para todos nós…"
+        },
+        {
+            "id": 99,
+            "model": "뫼르소",
+            "content": "Creio que poderemos suportar juntos o momento em que o sol se põe."
+        },
+        {
+            "id": 100,
+            "place": -1,
+            "content": "Ele caminha para a frente, rumo ao vazio sem fim à vista."
+        },
+        {
+            "id": 101
+        },
+        {
+            "id": 102,
+            "place": "Algum lugar da N Corp.",
+            "teller": "Funcionário da N Corp.",
+            "title": "N Corp.",
+            "content": "As Experiências Enlatadas, o negócio que sustentava a N Corp., tornaram-se difíceis de produzir."
+        },
+        {
+            "id": 103,
+            "model": "크로머언니진짜",
+            "content": "Mas todo mundo precisa da experiência das Experiências Enlatadas, não precisa?"
+        },
+        {
+            "id": 104,
+            "model": "크로머언니진짜",
+            "content": "Todo mundo aqui sabe que os cidadãos da N Corp. não aguentam nem dois dias sem as latas."
+        },
+        {
+            "id": 105,
+            "teller": "Funcionário da N Corp.",
+            "title": "N Corp.",
+            "content": "…Mas então, como é que…"
+        },
+        {
+            "id": 106,
+            "model": "크로머언니진짜",
+            "content": "Ah, que é isso, gente? Já esqueceram? Vocês sabem. Dá pra conseguir a Sopa de Experiência mesmo sem o Sistema Sisyphe! Do jeito antigo!"
+        },
+        {
+            "id": 107,
+            "model": "크로머언니진짜",
+            "content": "Tirando a Sopa de Experiência <i>direto</i> do cérebro."
+        },
+        {
+            "id": 108,
+            "model": "크로머언니진짜",
+            "content": "A experiência mais fresca e mais estimulante. A experiência mais <i>humana!</i>"
+        },
+        {
+            "id": 109,
+            "teller": "Funcionário da N Corp.",
+            "title": "N Corp.",
+            "content": "Mesmo assim… esse método é…"
+        },
+        {
+            "id": 110,
+            "model": "크로머언니진짜",
+            "content": "Qual é o problema?"
+        },
+        {
+            "id": 111,
+            "model": "크로머언니진짜",
+            "content": "Vocês estão com medo daquele Padre cheio de frescura, é?"
+        },
+        {
+            "id": 112,
+            "model": "야코프머리",
+            "content": "......."
+        },
+        {
+            "id": 113,
+            "model": "크로머언니진짜",
+            "content": "Olha só, quando foi que trouxeram ele?"
+        },
+        {
+            "id": 114,
+            "model": "크로머언니진짜",
+            "content": "Pronto, resolvido, né? Já que agarrei o prego e dei o julgamento!"
+        },
+        {
+            "id": 115,
+            "teller": "Funcionário da N Corp.",
+            "title": "N Corp.",
+            "content": "......."
+        },
+        {
+            "id": 116,
+            "model": "크로머언니진짜",
+            "content": "Peraí, vamos fazer um minuto de luto. 1… 2… 3."
+        },
+        {
+            "id": 117,
+            "model": "크로머언니진짜",
+            "content": "Bom, então vamos começar a extrair? Do cérebro de um Gigante, a experiência mais humana de todas…"
+        },
+        {
+            "id": 118,
+            "model": "헤르만",
+            "title": "N Corp. - Nova Liga dos Nove Literatos",
+            "content": "Aquilo… vocês trouxeram?"
+        },
+        {
+            "id": 119,
+            "model": "에고구보",
+            "content": "Trouxemos, sem dificuldade. Bastou recolher algo que rastejava devagar."
+        },
+        {
+            "id": 120,
+            "teller": "???",
+            "title": "???",
+            "content": "......."
+        },
+        {
+            "id": 121,
+            "model": "아세아",
+            "title": "N Corp. - Nova Liga dos Nove Literatos",
+            "content": "Dois olhos. O cérebro ligado a eles e a casca que envolve esse cérebro. Trouxe exatamente o que devia."
+        },
+        {
+            "id": 122,
+            "model": "헤르만",
+            "title": "N Corp. - Nova Liga dos Nove Literatos",
+            "content": "A massa do Morro dos Ventos Uivantes, o Verme Xianhuang de Hongyuan e, agora, este <i>humano</i> obtido no Grand Magasin."
+        },
+        {
+            "id": 123,
+            "model": "헤르만",
+            "title": "N Corp. - Nova Liga dos Nove Literatos",
+            "content": "Já reunimos muitas pistas. A aparência da Primeira Pessoa. Perto disso, até a queda da N Corp. sai em conta."
+        },
+        {
+            "id": 124,
+            "place": "Exterior da Torre Sisyphe da N Corp.",
+            "teller": "Funcionário da N Corp.",
+            "title": "N Corp.",
+            "content": "Espere… este aqui é…"
+        },
+        {
+            "id": 125,
+            "teller": "Inquisidor",
+            "title": "Prego e Martelo",
+            "content": "Eliminar. Purificar…!"
+        },
+        {
+            "id": 126,
+            "model": "르루주브랜드디렉터다침",
+            "content": "Como ousam… queimar os Rouge…"
+        },
+        {
+            "id": 127,
+            "teller": "Mandatário Intrigado",
+            "title": "???",
+            "content": "Mas que monstros são esses…?"
+        },
+        {
+            "id": 128,
+            "teller": "Mandatário Preocupado",
+            "title": "???",
+            "content": "…São Distorções."
+        },
+        {
+            "id": 129,
+            "place": "Algum lugar da N Corp.",
+            "model": "넬리2",
+            "content": "Está chovendo."
+        },
+        {
+            "id": 130,
+            "model": "에고가환",
+            "content": "Hah… não dá para distinguir. Quem é humano e quem é Distorção."
+        },
+        {
+            "id": 131,
+            "model": "헤르만",
+            "title": "N Corp. - Nova Liga dos Nove Literatos",
+            "content": "Nelly, me conte a situação."
+        },
+        {
+            "id": 132,
+            "model": "넬리2",
+            "content": "As Distorções que não chegaram a ser incineradas na Torre Sisyphe se soltaram e estão atacando os becos e até o Ninho."
+        },
+        {
+            "id": 133,
+            "model": "넬리2",
+            "content": "Kromer… convocou de novo o conselho de diretores, mas parece que, por enquanto, vai ser difícil controlar a situação."
+        },
+        {
+            "id": 134,
+            "model": "헤르만",
+            "title": "N Corp. - Nova Liga dos Nove Literatos",
+            "content": "Nada diferente do previsto."
+        },
+        {
+            "id": 135,
+            "model": "아세아",
+            "title": "N Corp. - Nova Liga dos Nove Literatos",
+            "content": "Hum."
+        },
+        {
+            "id": 136,
+            "model": "아세아",
+            "title": "N Corp. - Nova Liga dos Nove Literatos",
+            "content": "Há Distorções de aparência mecânica e também de aparência biológica, à imagem das feras."
+        },
+        {
+            "id": 137,
+            "model": "아세아",
+            "title": "N Corp. - Nova Liga dos Nove Literatos",
+            "content": "Não será nada fácil distingui-las de quem usa prótese."
+        },
+        {
+            "id": 138,
+            "model": "에고구보",
+            "content": "Vão ter que viver sob suspeita constante de serem ou não Distorções."
+        },
+        {
+            "id": 139,
+            "model": "넬리2",
+            "content": "Mas também não vão poder eliminá-los sem critério… Há interesses demais envolvidos para hostilizar quem usa prótese só por suspeita de Distorção."
+        },
+        {
+            "id": 140,
+            "model": "에고가환",
+            "content": "Mandatários e Sindicatos à parte, há várias Alas profundamente enredadas na raiz do negócio de próteses. A não ser que enlouqueçam, não deveriam mexer com isso à toa, mas…"
+        },
+        {
+            "id": 141,
+            "model": "넬리2",
+            "content": "Os preparativos para mobilizar o Malleus Maleficarum também já estavam todos concluídos. Basta uma ordem para que entrem em combate a qualquer momento."
+        },
+        {
+            "id": 142,
+            "model": "헤르만",
+            "title": "N Corp. - Nova Liga dos Nove Literatos",
+            "content": "Agora que sumiram três dos Que Cravam Pregos, que os mantinham presos à Torre Sisyphe, não deve haver na N Corp. meio nem razão para deter Os Que Agarram."
+        },
+        {
+            "id": 143,
+            "model": "아세아",
+            "title": "N Corp. - Nova Liga dos Nove Literatos",
+            "content": "…Talvez fosse justamente este o quadro que eles desejavam."
+        },
+        {
+            "id": 144,
+            "model": "아세아",
+            "title": "N Corp. - Nova Liga dos Nove Literatos",
+            "content": "A violência indiscriminada e o medo causados pelas Distorções soltas."
+        },
+        {
+            "id": 145,
+            "model": "아세아",
+            "title": "N Corp. - Nova Liga dos Nove Literatos",
+            "content": "Só assim surge o pretexto de que, doravante, será preciso provar ainda mais a própria humanidade, a fim de filtrar as Distorções."
+        },
+        {
+            "id": 146,
+            "model": "에고가환",
+            "content": "Kromer e Jacob… a voz desses dois vai crescer sem que ninguém consiga conter."
+        },
+        {
+            "id": 147,
+            "model": "헤르만",
+            "title": "N Corp. - Nova Liga dos Nove Literatos",
+            "content": "Sim. Afinal, a chuva que cairá daquela fumaça é a chuva que o Malleus Maleficarum tanto esperava."
+        },
+        {
+            "id": 148,
+            "model": "에고구보",
+            "content": "Não sei se a incineração dará conta, sozinha, das Distorções que estavam no Grand Magasin Sisyphe. O número parecia considerável."
+        },
+        {
+            "id": 149,
+            "model": "아세아",
+            "title": "N Corp. - Nova Liga dos Nove Literatos",
+            "content": "Bem… ao menos é possível prever que chuva cairá daquela incomensurável fumaça negra e vermelha, não acha?"
+        },
+        {
+            "id": 150,
+            "model": "헤르만",
+            "title": "N Corp. - Nova Liga dos Nove Literatos",
+            "content": "Já tem gente chamando isso de Chuva de Sisyphe… Estou curiosa para saber que nome vai pegar."
+        },
+        {
+            "id": 151,
+            "model": "헤르만",
+            "title": "N Corp. - Nova Liga dos Nove Literatos",
+            "content": "Aquela nuvem é uma fumaça de Distorções misturadas. Quando a chuva cair e a fumaça assentar na terra, as Distorções do Grand Magasin Sisyphe também vão renascer, uma a uma."
+        },
+        {
+            "id": 152,
+            "model": "헤르만",
+            "title": "N Corp. - Nova Liga dos Nove Literatos",
+            "content": "Kromer lamentou de coração as Distorções incineradas na Torre Sisyphe, mas, para Jacob… até isso fazia parte do plano."
+        },
+        {
+            "id": 153,
+            "model": "에고가환",
+            "content": "As coisas vão correr como a senhora disse, diretora. As Distorções agora vão surgir na Cidade como um fenômeno… e não será difícil para ele usar como pretexto uma ameaça tão visível."
+        },
+        {
+            "id": 154,
+            "model": "헤르만",
+            "title": "N Corp. - Nova Liga dos Nove Literatos",
+            "content": "Sim, com esta fumaça… vai estourar uma guerra."
+        },
+        {
+            "id": 155,
+            "model": "헤르만",
+            "title": "N Corp. - Nova Liga dos Nove Literatos",
+            "content": "E nós, nesse inferno, vamos aproveitar a confusão e agarrar a nossa oportunidade."
+        },
+        {
+            "id": 156,
+            "model": "넬리2",
+            "content": "Ah, era só uma pancada de chuva. Já parou."
+        },
+        {
+            "id": 157,
+            "model": "넬리2",
+            "content": "…Hum?"
+        },
+        {
+            "id": 158,
+            "model": "헤르만",
+            "title": "N Corp. - Nova Liga dos Nove Literatos",
+            "content": "O que foi, viu alguma coisa?"
+        },
+        {
+            "id": 159,
+            "model": "넬리2",
+            "content": "Nossos olhares se cruzaram por um instante, e acho que era… uma criança. Tinha um olhar parecido com o de uma criança de quem eu cuidei, e a altura também…"
+        },
+        {
+            "id": 160,
+            "model": "넬리2",
+            "content": "Entrou nos becos mancando, coberta com uma espécie de trapo… Estava encharcado e puído, então não tenho certeza, mas… a cor lembrava a do Ramo Dourado."
+        },
+        {
+            "id": 161,
+            "model": "헤르만",
+            "title": "N Corp. - Nova Liga dos Nove Literatos",
+            "content": "Se for verdade, tomara que volte bem para casa."
+        },
+        {
+            "id": 162,
+            "model": "넬리2",
+            "content": "Hum… Não sei nem se vai conseguir sobreviver no meio deste caos. "
+        },
+        {
+            "id": 163,
+            "model": "넬리2",
+            "content": "…Ainda mais sem ninguém para cuidar dela."
+        },
+        {
+            "id": 164,
+            "place": "???",
+            "model": "카르멘진짜",
+            "content": "<color=#E1B643>Obrigada por cuidar daquelas crianças.</color>"
+        },
+        {
+            "id": 165,
+            "model": "카르멘진짜",
+            "content": "<color=#E1B643>Acho que foi graças à Fonte que a mente de todos não desmoronou lá dentro do Grand Magasin.</color>"
+        },
+        {
+            "id": 166,
+            "model": "푸른여인",
+            "content": "<color=#4457b1>Porque é preciso… voltar… para a estrela…</color>"
+        },
+        {
+            "id": 167,
+            "model": "카르멘진짜",
+            "content": "<color=#E1B643>Sinto muito mesmo pelo que aconteceu antes. Sei que um pedido de desculpas não basta…</color>"
+        },
+        {
+            "id": 168,
+            "model": "카르멘진짜",
+            "content": "<color=#E1B643>Mas como é que vocês conseguem ficar dentro da Cidade?</color>"
+        },
+        {
+            "id": 169,
+            "model": "카르멘진짜",
+            "content": "<color=#E1B643>Vocês… não são humanos, são?</color>"
+        },
+        {
+            "id": 170,
+            "model": "푸른여인",
+            "content": "<color=#4457b1>.......</color>"
+        },
+        {
+            "id": 171,
+            "model": "푸른여인",
+            "content": "<color=#4457b1>…E você?</color>"
+        },
+        {
+            "id": 172
+        }
+    ]
+}

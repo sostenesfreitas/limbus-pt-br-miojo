@@ -1,0 +1,44 @@
+﻿{
+    "dataList": [
+        {
+            "id": 1114,
+            "panicName": "Le Désir",
+            "lowMoraleDescription": "Nível Ofensivo +3, Nível Defensivo +3",
+            "panicDescription": "Nível Ofensivo +5, Nível Defensivo +5",
+            "flavor": "Não conheço nenhuma dessas palavras. Elas só vieram de algum lugar.\nSurgem sozinhas, se gravam sozinhas… São só palavras bonitas que vieram de fora. Eu não conheço essas palavras, nem um pouco.\n\n…E, mesmo assim, eu entendo."
+        },
+        {
+            "id": 1116,
+            "panicName": "Erro de Sincronização",
+            "lowMoraleDescription": "- Recebe +12,5% de dano\n- Velocidade Mín. e Máx. -1\n- Habilidades que consomem [ChargeNoir] causam -15% de dano",
+            "panicDescription": "- Recebe +20% de dano\n- Velocidade Mín. e Máx. -2\n- Habilidades que consomem [ChargeNoir] causam -25% de dano"
+        },
+        {
+            "id": 1117,
+            "panicName": "Sentimento de Culpa",
+            "lowMoraleDescription": "- Velocidade Mín. e Máx. -1\n- Recebe +10% de dano de alvos com Velocidade maior que a própria",
+            "panicDescription": "- Velocidade Mín. e Máx. -2\n- Recebe +15% de dano de alvos com Velocidade maior que a própria",
+            "flavor": "\"Você sentiu o pecado subir pelas suas costas.\""
+        },
+        {
+            "id": 1118,
+            "panicName": "Deus Negro - Gigante da Le Noir - Padre - Les Marteaux",
+            "lowMoraleDescription": "Não observável",
+            "panicDescription": "Não observável",
+            "flavor": "O tempo dentro do Sistema Sisyphe flui extremamente rápido, sem resistência material, mas os Gigantes, cada um por meio da própria perspectiva, conseguem se sincronizar com o tempo interno do sistema e dispor de momentos de comunicação com os clientes.\n\nEntre eles, o Gigante que representa Les Marteaux controla as memórias e o tempo dentro do sistema e pode, ainda que parcialmente, reiniciar o estoque por decisão própria."
+        },
+        {
+            "id": 1120,
+            "panicName": "Ainda Mais Fora do Couro!",
+            "lowMoraleDescription": "Nível Defensivo -2, Nível Ofensivo +2",
+            "panicDescription": "Nível Defensivo -5, Nível Ofensivo +3"
+        },
+        {
+            "id": 1122,
+            "panicName": "La Nausée",
+            "lowMoraleDescription": "Causa -10% de dano",
+            "panicDescription": "Poder Base -1, causa -10% de dano",
+            "flavor": "Asco e náusea diante do mundo. Este mundo simplesmente existe. Nada possui significado; tudo está posto diante dos olhos como mero produto do acaso.\n\nÉ só acaso. Tudo."
+        }
+    ]
+}

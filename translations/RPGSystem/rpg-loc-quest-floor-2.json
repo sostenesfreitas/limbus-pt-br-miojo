@@ -1,0 +1,59 @@
+﻿{
+    "dataList": [
+        {
+            "key": "Q2001",
+            "title": "Explorar o 2º andar",
+            "description": "Enfim conseguimos chegar ao 2º andar. É um lugar vermelho, escuro e com um clima nada normal. Por ora, vamos olhar os arredores.",
+            "steps": [
+                {
+                    "index": 0,
+                    "goalDescription1": "Explorar o 2º andar"
+                }
+            ]
+        },
+        {
+            "key": "Q2002",
+            "title": "Ir ao 2º andar",
+            "description": "Flannel e Felt ficaram emocionadíssimos ao ver a arma que conseguimos. Eles nos pediram para deter o que os Rouge estão fazendo no Pavilhão de Luxo, no 2º andar. Será que a reforma de lá já acabou? É hora de descer.",
+            "steps": [
+                {
+                    "index": 0,
+                    "goalDescription1": "Ir ao 2º andar"
+                }
+            ]
+        },
+        {
+            "key": "Q2003",
+            "title": "Entrar no Pavilhão de Luxo",
+            "description": "O massacre continuava no 2º andar. O Noir que bloqueava a entrada do Pavilhão de Luxo viu nosso Prego Dourado e abriu caminho. Ele nos pediu para eliminar o falso deus que os Rouge estão criando. O que haverá lá dentro? Vamos entrar no Pavilhão de Luxo.",
+            "steps": [
+                {
+                    "index": 0,
+                    "goalDescription1": "Entrar no Pavilhão de Luxo"
+                }
+            ]
+        },
+        {
+            "key": "Q2011",
+            "title": "Derrotar a leva de Rouge",
+            "description": "Parece que precisamos entrar no véu que há no Pavilhão de Luxo. Vamos ajudar os Noir a derrotar a leva de Rouge e eliminar a Diretora de Marca da Le Rouge que guarda o véu.",
+            "steps": [
+                {
+                    "index": 0,
+                    "goalDescription1": "Derrotar a Diretora de Marca da Le Rouge"
+                }
+            ]
+        },
+        {
+            "key": "Q2004",
+            "title": "Entrar no véu",
+            "description": "Eliminamos os Rouge que guardavam o Pavilhão de Luxo. Agora vamos seguir Meursault para dentro do véu.",
+            "steps": [
+                {
+                    "index": 0,
+                    "goalDescription1": "Entrar no véu"
+                }
+            ]
+        }
+    ]
+}

@@ -10,17 +10,22 @@ if (!name) { console.error("Uso: node scripts/build-file.mjs <name>"); process.e
 const EN = "C:/Program Files (x86)/Steam/steamapps/common/Limbus Company/LimbusCompany_Data/Assets/Resources_moved/Localize/en";
 const rd = (p) => JSON.parse(fs.readFileSync(p, "utf8").replace(/^\uFEFF/, ""));
 const dir = path.dirname(name), file = path.basename(name);
-const base = rd(path.join(EN, dir, "EN_" + file + ".json"));
+// arquivo que ainda não tem EN oficial: base = KR
+const enPath = path.join(EN, dir, "EN_" + file + ".json");
+const basePath = fs.existsSync(enPath) ? enPath : path.join(EN.replace(/en$/, "kr"), dir, "KR_" + file + ".json");
+const base = rd(basePath);
 const patch = rd(path.join("scripts", "data", name + ".json"));
 
 const keyOf = (e) => e && typeof e === "object" ? (e.id ?? e.key ?? e.level ?? e.index) : undefined;
 let applied = 0;
 function overlay(b, p) {
   if (Array.isArray(b) && Array.isArray(p)) {
+    const used = new Set(); // chaves repetidas no mesmo array casam na ordem
     p.forEach((pe, i) => {
       const k = keyOf(pe);
-      const be = k === undefined ? b[i] : b.find((x) => String(keyOf(x)) === String(k));
+      const be = k === undefined ? b[i] : (b.find((x) => !used.has(x) && String(keyOf(x)) === String(k)) ?? b.find((x) => String(keyOf(x)) === String(k)));
       if (be === undefined) { console.warn(`!! sem correspondência: ${JSON.stringify(pe).slice(0, 80)}`); return; }
+      used.add(be);
       overlay(be, pe);
     });
   } else if (b && typeof b === "object" && p && typeof p === "object") {
@@ -34,7 +39,7 @@ overlay(base, patch);
 
 // aviso: strings que continuam iguais ao EN (só campos de texto)
 const TXT = new Set(["name", "desc", "content", "title", "dlg", "text", "flavor", "summary", "displayName", "description", "panicName", "lowMoraleDescription", "panicDescription"]);
-const en = rd(path.join(EN, dir, "EN_" + file + ".json"));
+const en = rd(basePath);
 let same = 0;
 (function cmp(a, b) {
   if (Array.isArray(a)) return a.forEach((x, i) => cmp(x, b[i]));
